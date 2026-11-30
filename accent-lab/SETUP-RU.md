@@ -91,12 +91,12 @@ Settings → Speech checking → **Automatic** (или **Azure pronunciation ass
 ### 3.2. База данных (dash.cloudflare.com)
 
 1. Слева **Storage & Databases** → **D1 SQL Database** → **Create** → имя `fluentwren` → **Create**.
-2. Откройте базу → вкладка **Console**. Вставьте весь текст файла `server/accounts-schema.sql` (https://raw.githubusercontent.com/mashunkapetrova92-cmd/accent-lab/source/server/accounts-schema.sql) и нажмите **Execute**. Появятся таблицы `codes`, `users`, `sessions`, `attempts`.
+2. Откройте базу → вкладка **Console**. Вставьте весь текст файла `server/accounts-schema.sql` (https://raw.githubusercontent.com/mashunkapetrova92-cmd/accent-lab/source/accent-lab/server/accounts-schema.sql) и нажмите **Execute**. Появятся таблицы `codes`, `users`, `sessions`, `attempts`.
 
 ### 3.3. Сервер аккаунтов
 
 1. **Workers & Pages** → **Create application** → **Start with Hello World!** → имя `fluentwren-api` → **Deploy**.
-2. **Edit code** → удалите всё → вставьте весь текст файла `server/accounts-worker.js` (https://raw.githubusercontent.com/mashunkapetrova92-cmd/accent-lab/source/server/accounts-worker.js) → **Deploy**.
+2. **Edit code** → удалите всё → вставьте весь текст файла `server/accounts-worker.js` (https://raw.githubusercontent.com/mashunkapetrova92-cmd/accent-lab/source/accent-lab/server/accounts-worker.js) → **Deploy**.
 3. **Settings → Bindings → Add → D1 database**: имя переменной `DB`, база `fluentwren` → **Deploy**.
 4. **Settings → Variables and Secrets → Add**, затем **Deploy**:
    * `ADMIN_PASSWORD`, тип **Secret**: придумайте длинный пароль для админки (он не должен совпадать с другими вашими паролями);
