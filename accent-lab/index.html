@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Vowelfox</title>
-    <meta name="description" content="Vowelfox: learn American English sound by sound. Pronunciation, reading aloud with feedback, and words for every level from A1 to C2." />
+    <title>Foxaloud</title>
+    <meta name="description" content="Foxaloud: learn American English out loud. Pronunciation, reading aloud with feedback, and words for every level from A1 to C2." />
     <meta name="theme-color" content="#ECEEF4" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Vowelfox" />
+    <meta name="apple-mobile-web-app-title" content="Foxaloud" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
@@ -71,7 +71,7 @@
         </div>
         <section class="w-hero">
           <div class="w-mark" aria-hidden="true">æ</div>
-                    <h1>Vowelfox</h1>
+                    <h1>Foxaloud</h1>
           <p class="w-tag" data-i18n="tag"></p>
         </section>
         <div class="w-actions">
@@ -89,8 +89,8 @@
   if(/^#\/admin/.test(location.hash)){close();return}
   if(theme)theme.content="#1E2048";
   var T={
-    en:{tag:"Build your pronunciation, sound by sound.",register:"Registration",start:"Start",soon:"Registration opens soon."},
-    ru:{tag:"Постройте своё произношение: звук за звуком.",register:"Регистрация",start:"Старт",soon:"Регистрация скоро откроется."}
+    en:{tag:"American English, out loud.",register:"Registration",start:"Start",soon:"Registration opens soon."},
+    ru:{tag:"Американский английский вслух.",register:"Регистрация",start:"Старт",soon:"Регистрация скоро откроется."}
   };
   var KEY="accentlab.lang",lang;
   try{lang=localStorage.getItem(KEY)}catch(e){}
@@ -118,7 +118,7 @@
   apply(lang);
 })();
     </script>
-    <noscript>Vowelfox needs JavaScript.</noscript>
+    <noscript>Foxaloud needs JavaScript.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

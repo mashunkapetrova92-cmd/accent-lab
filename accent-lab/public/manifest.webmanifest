@@ -1,7 +1,7 @@
 {
-  "name": "Vowelfox: American English",
-  "short_name": "Vowelfox",
-  "description": "American English pronunciation, reading and vocabulary, sound by sound.",
+  "name": "Foxaloud: American English",
+  "short_name": "Foxaloud",
+  "description": "American English pronunciation, reading aloud and vocabulary.",
   "start_url": "./#/home",
   "scope": "./",
   "display": "standalone",

@@ -1,4 +1,4 @@
-/* Vowelfox service worker: offline shell, saved lessons and recordings, and the speech-model runtime. */
+/* Foxaloud service worker: offline shell, saved lessons and recordings, and the speech-model runtime. */
 const VERSION = '__VERSION__';
 const SHELL = 'shell-' + VERSION;
 const DATA = 'data-' + VERSION;
