@@ -1,6 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import '@fontsource-variable/source-sans-3/wght.css';
+import '@fontsource-variable/bricolage-grotesque/opsz.css';
 import './styles.css';
 import App from './App';
 import { audioBusy } from './lib/audio';
