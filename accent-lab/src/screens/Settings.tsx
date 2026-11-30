@@ -9,6 +9,7 @@ import { engineLabel } from '../assess';
 import { loadLibrary, url } from '../data/load';
 import { LEVELS, type Level } from '../data/types';
 import { back } from '../router';
+import { ACCOUNTS_ON, deleteAccount, errorText, fmtDate, removeDevice, signOut, useAccount } from '../lib/account';
 
 type Files = { files: [string, number][]; levels?: Record<string, string[]> };
 type Dl = { done: number; total: number; bytes: number; err?: string; group?: string };
@@ -66,6 +67,8 @@ export default function Settings() {
   return (
     <div className="screen">
       <div className="topbar"><button className="icon-btn" onClick={() => back('/sounds')} aria-label="Back"><Icon name="back" /></button><div className="title-sm">Settings</div></div>
+
+      {ACCOUNTS_ON && <Account />}
 
       <h2 className="section-title" style={{ marginTop: 6 }}>Speech checking</h2>
       <div className="stack" role="radiogroup" aria-label="Speech checking">
@@ -174,5 +177,50 @@ export default function Settings() {
         <p>Version {__BUILD__}</p>
       </div>
     </div>
+  );
+}
+
+function Account() {
+  const { me } = useAccount();
+  const [busy, setBusy] = useState('');
+  const [err, setErr] = useState('');
+  const [del, setDel] = useState(false);
+  const [pw, setPw] = useState('');
+  if (!me) return null;
+  const act = async (key: string, f: () => Promise<void>) => {
+    setBusy(key); setErr('');
+    try { await f(); } catch (e) { setErr(errorText(e)); } finally { setBusy(''); }
+  };
+  return (
+    <>
+      <h2 className="section-title" style={{ marginTop: 6 }}>Account</h2>
+      <div className="card stack">
+        <div>
+          <b style={{ wordBreak: 'break-all' }}>{me.email}</b>
+          <div className="small muted">{me.school ? `${me.school} · ` : ''}{me.access.active ? `access until ${fmtDate(me.access.until)}${me.access.trial ? ' (free week)' : ''}` : 'no access'}</div>
+        </div>
+        <div>
+          <div className="small" style={{ fontWeight: 750, marginBottom: 6 }}>Signed in on {me.devices.length} of {me.maxDevices} devices</div>
+          {me.devices.map(d => (
+            <div key={d.id} className="acct-row">
+              <span className="grow">{d.device}<br /><span className="small muted">{d.current ? 'This device' : `Last used ${fmtDate(d.lastSeen)}`}</span></span>
+              {!d.current && <button className="btn small" disabled={!!busy} onClick={() => act(d.id, () => removeDevice(d.id))}>{busy === d.id ? '…' : 'Sign out'}</button>}
+            </div>
+          ))}
+        </div>
+        {err && <div className="notice bad">{err}</div>}
+        <button className="btn" disabled={!!busy} onClick={() => act('out', signOut)}>Sign out on this device</button>
+        {!del ? <button className="btn ghost" onClick={() => setDel(true)}>Delete my account</button> : (
+          <div className="stack">
+            <p className="small">This deletes your e-mail and account from the server. Progress on this device stays until you reset it below.</p>
+            <input className="input" type="password" placeholder="Your password" autoComplete="current-password" value={pw} onChange={e => setPw(e.target.value)} />
+            <div className="row">
+              <button className="btn" style={{ background: 'var(--bad)', color: '#fff', boxShadow: 'none' }} disabled={!pw || !!busy} onClick={() => act('del', () => deleteAccount(pw))}>Delete account</button>
+              <button className="btn ghost" onClick={() => { setDel(false); setPw(''); }}>Cancel</button>
+            </div>
+          </div>
+        )}
+      </div>
+    </>
   );
 }

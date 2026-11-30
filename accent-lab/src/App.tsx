@@ -14,6 +14,9 @@ import { setDurations, stop } from './lib/audio';
 import { loadDurations } from './data/load';
 import { AudioToast } from './components/ui';
 import ErrorBoundary from './components/ErrorBoundary';
+import Auth, { Expired } from './screens/Auth';
+import Admin from './screens/Admin';
+import { ACCOUNTS_ON, hasAccess, refresh, useAccount } from './lib/account';
 
 export default function App() {
   const route = useRoute();
@@ -21,7 +24,19 @@ export default function App() {
   useEffect(() => { init(); loadDurations().then(setDurations).catch(() => {}); }, []);
   useEffect(() => { stop(); }, [route.join('/')]);
   useActivityClock();
+  const acc = useAccount();
+  // check the account when the app opens and whenever it comes back to the screen
+  useEffect(() => {
+    if (!ACCOUNTS_ON) return;
+    refresh();
+    const h = () => { if (!document.hidden) refresh(); };
+    document.addEventListener('visibilitychange', h);
+    return () => document.removeEventListener('visibilitychange', h);
+  }, []);
   const [top, id] = route;
+  if (top === 'admin') return <main><Admin /></main>;
+  if (ACCOUNTS_ON && !acc.token) return <main><Auth /></main>;
+  if (ACCOUNTS_ON && acc.me && !hasAccess(acc.me)) return <main><Expired me={acc.me} /></main>;
   let screen;
   if (!ready) screen = <div className="screen" />;
   else if (top === 'sounds' && id) screen = <SoundPage key={id} id={id} />;

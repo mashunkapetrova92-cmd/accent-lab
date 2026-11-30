@@ -87,6 +87,7 @@
   var el=document.getElementById("welcome"),theme=document.querySelector('meta[name="theme-color"]');
   function close(){el.remove();if(theme)theme.content="#F3F5F8"}
   try{if(sessionStorage.getItem("accentlab.started")){close();return}}catch(e){}
+  if(/^#\/admin/.test(location.hash)){close();return}
   if(theme)theme.content="#107C86";
   var T={
     en:{tag:"Build your pronunciation, sound by sound.",register:"Registration",start:"Start",soon:"Registration opens soon."},
@@ -103,14 +104,18 @@
   }
   el.querySelectorAll("[data-lang]").forEach(function(b){b.addEventListener("click",function(){apply(b.dataset.lang)})});
   var toast=document.getElementById("w-toast"),timer;
+  var api="%VITE_API_URL%",accounts=!!api&&api.indexOf("%")<0;
+  function go(mode){
+    try{sessionStorage.setItem("accentlab.started","1");sessionStorage.setItem("accentlab.authmode",mode)}catch(e){}
+    location.hash="#/home";close();
+    window.dispatchEvent(new CustomEvent("accentlab-authmode",{detail:mode}));
+  }
   document.getElementById("w-register").addEventListener("click",function(){
+    if(accounts){go("up");return}
     toast.textContent=T[lang].soon;toast.classList.add("on");
     clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove("on")},2400);
   });
-  document.getElementById("w-start").addEventListener("click",function(){
-    try{sessionStorage.setItem("accentlab.started","1")}catch(e){}
-    location.hash="#/home";close();
-  });
+  document.getElementById("w-start").addEventListener("click",function(){go("in")});
   apply(lang);
 })();
     </script>
