@@ -41,7 +41,7 @@ export default function Home() {
   return (
     <div className="screen home">
       <div className="topbar">
-        <div className="home-brand"><span className="home-dot" aria-hidden="true">æ</span>Accent Lab</div>
+        <div className="home-brand"><span className="home-dot" aria-hidden="true">æ</span>Vowelfox</div>
         <button className="icon-btn" aria-label="Settings" onClick={() => go('/settings')}><Icon name="gear" /></button>
       </div>
       <h1 className="home-title">What shall we practice today?</h1>

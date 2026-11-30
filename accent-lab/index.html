@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Accent Lab</title>
-    <meta name="description" content="Train General American pronunciation: every sound, 500 reading texts from A1 to C2, real recording and feedback." />
-    <meta name="theme-color" content="#F3F5F8" />
+    <title>Vowelfox</title>
+    <meta name="description" content="Vowelfox: learn American English sound by sound. Pronunciation, reading aloud with feedback, and words for every level from A1 to C2." />
+    <meta name="theme-color" content="#ECEEF4" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Accent Lab" />
+    <meta name="apple-mobile-web-app-title" content="Vowelfox" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
@@ -27,16 +27,16 @@
   <body>
     <div id="root"></div>
     <style id="welcome-style">
-#welcome{position:fixed;inset:0;z-index:9999;overflow:auto;color:#fff;font-family:"Source Sans 3 Variable","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:linear-gradient(180deg,#107C86 0%,#0F6377 45%,#14345B 100%);-webkit-font-smoothing:antialiased}
+#welcome{position:fixed;inset:0;z-index:9999;overflow:auto;color:#fff;font-family:"Source Sans 3 Variable","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:radial-gradient(120% 70% at 85% 0%,#2B3A7A 0%,#1E2048 55%,#15173A 100%);-webkit-font-smoothing:antialiased}
 #welcome *{box-sizing:border-box;margin:0}
 #welcome .w-page{min-height:100%;max-width:440px;margin:0 auto;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 16px) 24px calc(env(safe-area-inset-bottom,0px) + 28px)}
 #welcome .w-top{display:flex;justify-content:flex-end}
 #welcome .w-lang{display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(255,255,255,.14)}
 #welcome .w-lang svg{width:18px;height:18px;margin:0 6px 0 8px;opacity:.85}
 #welcome .w-lang button{font:inherit;font-weight:650;font-size:15px;letter-spacing:.04em;color:#fff;background:none;border:0;min-width:48px;min-height:40px;border-radius:999px;cursor:pointer;opacity:.75}
-#welcome .w-lang button[aria-pressed="true"]{background:#fff;color:#14345B;opacity:1}
+#welcome .w-lang button[aria-pressed="true"]{background:#fff;color:#1E2048;opacity:1}
 #welcome .w-hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 0}
-#welcome .w-mark{font-weight:750;font-size:176px;line-height:.8;letter-spacing:-.02em;padding-bottom:18px}
+#welcome .w-mark{font-family:"Bricolage Grotesque Variable","Source Sans 3 Variable",system-ui,sans-serif;font-weight:700;font-size:176px;line-height:.8;letter-spacing:-.04em;padding-bottom:18px;color:#FF8A3D}
 #welcome .w-bars{display:flex;align-items:center;gap:11px;height:52px;margin-top:22px}
 #welcome .w-bars i{display:block;width:12px;border-radius:6px;background:#FFD27A}
 #welcome .w-bars i:nth-child(1),#welcome .w-bars i:nth-child(5){height:12px}
@@ -48,15 +48,15 @@
 #welcome .w-bars i:nth-child(3){animation-delay:.3s}
 @keyframes w-pulse{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.62)}}
 }
-#welcome h1{font-size:34px;font-weight:700;letter-spacing:-.01em;margin-top:34px;color:#fff}
+#welcome h1{font-family:"Bricolage Grotesque Variable","Source Sans 3 Variable",system-ui,sans-serif;font-size:40px;font-weight:650;letter-spacing:-.035em;margin-top:30px;color:#fff}
 #welcome .w-tag{font-size:18px;line-height:1.4;opacity:.86;margin-top:8px;max-width:19em;text-wrap:balance}
 #welcome .w-actions{display:flex;flex-direction:column;gap:12px}
 #welcome .w-btn{font:inherit;font-size:19px;font-weight:650;min-height:56px;border-radius:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .12s ease}
 #welcome .w-btn:active{transform:scale(.98)}
 #welcome .w-ghost{color:#fff;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.55)}
-#welcome .w-solid{color:#14345B;background:#fff;border:0;box-shadow:0 10px 30px rgba(8,24,48,.28)}
-#welcome :focus-visible{outline:3px solid #FFD27A;outline-offset:3px}
-#welcome .w-toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 172px);transform:translate(-50%,8px);background:#fff;color:#14345B;font-weight:600;font-size:16px;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(8,24,48,.3);opacity:0;pointer-events:none;transition:.25s;width:max-content;max-width:calc(100% - 48px);text-align:center}
+#welcome .w-solid{color:#1E2048;background:#FF8A3D;border:0;box-shadow:0 10px 30px rgba(255,138,61,.3)}
+#welcome :focus-visible{outline:3px solid #FF8A3D;outline-offset:3px}
+#welcome .w-toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 172px);transform:translate(-50%,8px);background:#fff;color:#1E2048;font-weight:600;font-size:16px;padding:12px 18px;border-radius:14px;box-shadow:0 10px 30px rgba(8,24,48,.3);opacity:0;pointer-events:none;transition:.25s;width:max-content;max-width:calc(100% - 48px);text-align:center}
 #welcome .w-toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-height:640px){#welcome .w-mark{font-size:128px}#welcome h1{margin-top:22px}}
     </style>
@@ -71,8 +71,7 @@
         </div>
         <section class="w-hero">
           <div class="w-mark" aria-hidden="true">æ</div>
-          <div class="w-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-          <h1>Accent Lab</h1>
+                    <h1>Vowelfox</h1>
           <p class="w-tag" data-i18n="tag"></p>
         </section>
         <div class="w-actions">
@@ -88,7 +87,7 @@
   function close(){el.remove();if(theme)theme.content="#F3F5F8"}
   try{if(sessionStorage.getItem("accentlab.started")){close();return}}catch(e){}
   if(/^#\/admin/.test(location.hash)){close();return}
-  if(theme)theme.content="#107C86";
+  if(theme)theme.content="#1E2048";
   var T={
     en:{tag:"Build your pronunciation, sound by sound.",register:"Registration",start:"Start",soon:"Registration opens soon."},
     ru:{tag:"Постройте своё произношение: звук за звуком.",register:"Регистрация",start:"Старт",soon:"Регистрация скоро откроется."}
@@ -119,7 +118,7 @@
   apply(lang);
 })();
     </script>
-    <noscript>Accent Lab needs JavaScript.</noscript>
+    <noscript>Vowelfox needs JavaScript.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

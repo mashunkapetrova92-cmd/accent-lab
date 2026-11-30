@@ -1,5 +1,5 @@
 /**
- * Accent Lab — Azure Speech token server (Cloudflare Worker).
+ * Vowelfox — Azure Speech token server (Cloudflare Worker).
  *
  * Keeps your Azure Speech key secret. The app calls this URL and receives a
  * temporary token (valid for 10 minutes) that works only for speech requests.

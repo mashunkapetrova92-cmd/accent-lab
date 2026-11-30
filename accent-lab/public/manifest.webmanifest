@@ -1,13 +1,13 @@
 {
-  "name": "Accent Lab \u2014 American Pronunciation",
-  "short_name": "Accent Lab",
-  "description": "General American pronunciation training: sounds, reading practice and progress.",
+  "name": "Vowelfox: American English",
+  "short_name": "Vowelfox",
+  "description": "American English pronunciation, reading and vocabulary, sound by sound.",
   "start_url": "./#/home",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F3F5F8",
-  "theme_color": "#F3F5F8",
+  "background_color": "#ECEEF4",
+  "theme_color": "#ECEEF4",
   "lang": "en-US",
   "icons": [
     {

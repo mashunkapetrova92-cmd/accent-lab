@@ -1,4 +1,4 @@
-/* Accent Lab design system.
+/* Vowelfox design system.
    Layout: one mobile column (max 560px) with a fixed bottom tab bar; screens scroll above it.
    One typeface (Source Sans 3, variable) with full IPA coverage; hierarchy through weight and size. */
 :root {
@@ -10,9 +10,9 @@
   --ink: #161A33;
   --ink-2: #3E4466;
   --muted: #6B7090;
-  --accent: #0B7F86;
-  --accent-ink: #0A5E66;
-  --accent-soft: #E3F3F4;
+  --accent: #E0570F;
+  --accent-ink: #A9410A;
+  --accent-soft: #FDEBDD;
   --gold: #D4952A;
   --gold-soft: #FCF1DD;
   --good: #23935F;
@@ -98,7 +98,7 @@ p { margin: 0; }
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-weight: 700; font-size: 16.5px; background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line-2); transition: transform .12s, background .2s; white-space: nowrap; }
 .btn:active { transform: scale(.97); }
 .btn svg { width: 20px; height: 20px; flex: none; }
-.btn.primary { background: var(--accent); color: #fff; box-shadow: 0 4px 14px rgba(14, 124, 134, .28); }
+.btn.primary { background: var(--accent); color: #fff; box-shadow: 0 6px 18px rgba(224, 87, 15, .28); }
 .btn.dark { background: var(--ink); color: #fff; box-shadow: none; }
 .btn.ghost { background: transparent; box-shadow: none; color: var(--accent-ink); padding: 0 12px; }
 .btn.small { min-height: 38px; padding: 0 14px; font-size: 15px; }
@@ -426,7 +426,7 @@ mark { background: none; color: inherit; }
 .level-progress span { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* ---------- home hub: six tiles on one screen ---------- */
-.home-dot { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(160deg, #0F8A8F, #1E2048); color: #fff; font-family: var(--display); font-size: 22px; font-weight: 650; line-height: 1; padding-bottom: 3px; }
+.home-dot { width: 34px; height: 34px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(160deg, #2B3A7A, #1E2048); color: #FF8A3D; font-family: var(--display); font-size: 22px; font-weight: 650; line-height: 1; padding-bottom: 3px; }
 .screen.home {
   display: flex; flex-direction: column; padding-bottom: 12px;
   height: calc(100dvh - var(--safe-t) - var(--nav-h) - var(--nav-gap) * 2 - var(--safe-b));
@@ -437,7 +437,7 @@ mark { background: none; color: inherit; }
 .home-title { font-size: clamp(23px, 6.4vw, 30px); font-weight: 650; letter-spacing: -.03em; line-height: 1.08; margin: 4px 2px 12px; }
 .home-resume { flex: none; display: flex; align-items: center; gap: 10px; text-align: left; min-height: 46px; padding: 5px 16px 5px 5px; margin: 0 0 10px; border-radius: 999px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); transition: transform .12s; min-width: 0; }
 .home-resume:active { transform: scale(.985); }
-.home-resume-go { width: 36px; height: 36px; border-radius: 50%; flex: none; display: grid; place-items: center; background: var(--ink); color: #FFD27A; }
+.home-resume-go { width: 36px; height: 36px; border-radius: 50%; flex: none; display: grid; place-items: center; background: var(--ink); color: #FF8A3D; }
 .home-resume-go svg { width: 17px; height: 17px; margin-left: 2px; }
 .home-resume-label { flex: none; font-size: 14px; font-weight: 700; color: var(--muted); }
 .home-resume-name { flex: 1; min-width: 0; font-size: 15.5px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -468,7 +468,7 @@ mark { background: none; color: inherit; }
 .home-tile.soon { cursor: default; }
 
 /* the flagship tile: dark, with the sound it is all about */
-.t-phonetics { grid-area: phonetics; --c: #FFD27A; --tint: #1E2048; color: #fff; background: radial-gradient(120% 90% at 100% 0%, #2B3A7A 0%, #1E2048 60%); }
+.t-phonetics { grid-area: phonetics; --c: #FF8A3D; --tint: #1E2048; color: #fff; background: radial-gradient(120% 90% at 100% 0%, #2B3A7A 0%, #1E2048 60%); }
 .t-phonetics .home-tile-glyph { font-size: min(46cqh, 84cqw); top: 14px; right: 14px; }
 .t-phonetics .home-tile-title { font-size: 22px; }
 .t-phonetics .home-tile-text { color: #fff; opacity: .72; }

@@ -53,7 +53,7 @@ export default function Auth() {
   return (
     <div className="auth">
       <div className="auth-card">
-        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Accent Lab</div>
+        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Vowelfox</div>
         <h1 className="auth-title">{mode === 'up' ? 'Create your account' : 'Welcome back'}</h1>
         <p className="lead auth-lead">{mode === 'up' ? 'Use the access code from your school. The first 7 days are free.' : 'Sign in to continue practicing.'}</p>
 
@@ -120,7 +120,7 @@ export function Expired({ me }: { me: Me }) {
   return (
     <div className="auth">
       <div className="auth-card">
-        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Accent Lab</div>
+        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Vowelfox</div>
         <h1 className="auth-title">{off ? 'Access is paused' : me.access.trial ? 'Your free week has ended' : 'Your access has ended'}</h1>
         <p className="lead auth-lead">
           {off ? 'Your school has paused access for now.' : `Access ended on ${fmtDate(me.access.until)}.`} Your school renews access every month.
