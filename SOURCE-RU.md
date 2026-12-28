@@ -8,6 +8,7 @@
 | --- | --- |
 | `src/`, `index.html`, `public/`, `scripts/` | само приложение (Vite, React, TypeScript) и сборка service worker |
 | `server/token-worker.js` | сервер-посредник для Azure (Cloudflare Worker) |
+| `content/grammar/` | курс грамматики B1–C2: тексты тем и `build_grammar.py` (собирает `public/data/grammar`) |
 | `content/` | тексты, описания звуков, транскрипции и скрипты генерации: `gen_audio2.py` (озвучка через edge-tts), `build_data2.py` (данные уроков), `apply_checks.py` (какие слова проверяются автоматически) |
 | `qa/` | калибровка распознавания слов (`calib2.mjs`, `calib2m.mjs`) и её результаты |
 | `tests/` | автоматические проверки в Chromium, WebKit, Firefox и эмуляции iPhone (Playwright) |

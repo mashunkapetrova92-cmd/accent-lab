@@ -10,6 +10,8 @@ import Progress from './screens/Progress';
 import Settings from './screens/Settings';
 import Home from './screens/Home';
 import Words from './screens/Words';
+import GrammarHome, { GrammarGame } from './screens/grammar/GrammarHome';
+import GrammarLesson from './screens/grammar/Lesson';
 import { setDurations, stop } from './lib/audio';
 import { loadDurations } from './data/load';
 import { AudioToast } from './components/ui';
@@ -33,7 +35,7 @@ export default function App() {
     document.addEventListener('visibilitychange', h);
     return () => document.removeEventListener('visibilitychange', h);
   }, []);
-  const [top, id] = route;
+  const [top, id, sub, scope] = route;
   if (top === 'admin') return <main><Admin /></main>;
   if (ACCOUNTS_ON && !acc.token) return <main><Auth /></main>;
   if (ACCOUNTS_ON && acc.me && !hasAccess(acc.me)) return <main><Expired me={acc.me} /></main>;
@@ -46,10 +48,13 @@ export default function App() {
   else if (top === 'settings') screen = <Settings />;
   else if (top === 'sounds') screen = <SoundMap />;
   else if (top === 'words') screen = <Words />;
+  else if (top === 'grammar' && id === 'game') screen = <GrammarGame key={`${sub}/${scope}`} game={sub} scope={scope} />;
+  else if (top === 'grammar' && id) screen = <GrammarLesson key={id} id={id} />;
+  else if (top === 'grammar') screen = <GrammarHome />;
   else screen = <Home />;
-  const tab = top === 'reading' ? 'reading' : top === 'progress' ? 'progress' : top === 'sounds' ? 'sounds' : top === 'settings' || top === 'words' ? '' : 'home';
+  const tab = top === 'reading' ? 'reading' : top === 'progress' ? 'progress' : top === 'sounds' ? 'sounds' : top === 'settings' || top === 'words' || top === 'grammar' ? '' : 'home';
   return (
-    <div className={`app${(top === 'sounds' || top === 'reading') && id ? ' lesson' : ''}`}>
+    <div className={`app${(top === 'sounds' || top === 'reading' || top === 'grammar') && id ? ' lesson' : ''}`}>
       <main><ErrorBoundary resetKey={route.join('/')}>{screen}</ErrorBoundary></main>
       <AudioToast />
       <nav className="nav" aria-label="Main">

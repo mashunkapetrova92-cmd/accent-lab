@@ -3,7 +3,8 @@ import Icon from '../components/Icon';
 import { Loading } from '../components/ui';
 import { loadLibrary, loadSounds } from '../data/load';
 import { PH_NODE } from '../assess/feedback';
-import { dayKey, useAsync, useStore } from '../lib/store';
+import { GRAMMAR_PASS, dayKey, useAsync, useStore } from '../lib/store';
+import { loadGrammarIndex } from '../lib/grammar';
 import { go } from '../router';
 import { LEVELS, type SoundNode } from '../data/types';
 
@@ -21,6 +22,7 @@ function streak(act: Record<string, number>): number {
 export default function Progress() {
   const { data: sounds } = useAsync(loadSounds, []);
   const { data: lib } = useAsync(loadLibrary, []);
+  const { data: gidx } = useAsync(loadGrammarIndex, []);
   const st = useStore(s => s);
   const nodes = sounds?.nodes || [];
   const byId = useMemo(() => Object.fromEntries(nodes.map(n => [n.id, n])), [nodes]);
@@ -94,6 +96,8 @@ export default function Progress() {
         <div className="stat"><div className="k">Remaining</div><div className="v">{nodes.length - stats.mastered}</div></div>
         <div className="stat"><div className="k">Average score</div><div className="v">{stats.avg ?? '–'}{stats.avg !== null && <small> /100</small>}</div></div>
         <div className="stat"><div className="k">Texts read aloud</div><div className="v">{stats.texts} <small>/ {lib?.length ?? 500}</small></div></div>
+        <div className="stat"><div className="k">Grammar rules mastered</div><div className="v">{Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length} <small>/ {gidx ? Object.values(gidx).flat().length : 91}</small></div></div>
+        <div className="stat"><div className="k">Words known</div><div className="v">{Object.keys(st.known).length.toLocaleString('en-US')}</div></div>
       </div>
       {lib && stats.texts > 0 && (
         <div className="level-progress" aria-label="Texts read by level">

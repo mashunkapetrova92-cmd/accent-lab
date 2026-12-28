@@ -1,0 +1,583 @@
+=== c2-inversion | Inversion for effect | So great was the noise... | Emphasis
+> Beyond never and rarely: inversion as a tool of style.
+# So and such
+|Pattern|Example|
+|*So* + adj / adv + auxiliary + subject (+ *that*)|*So loud was the music that* the walls shook.|
+|*Such* + be + noun (+ *that*)|*Such was his fame that* he wore a disguise.|
+! So was loud the music that we left. >> So loud was the music that we left.
+? ___ her anger that nobody dared to speak. | *Such was | So was | Such had :: Such + be + noun.
+# Place and movement
+After an expression of *place or direction*, the *whole verb* can come before a *noun* subject. No do / did, and not with pronouns.
++ *On the hill stood a castle.*
++ *Down came the rain.* / but: Down *it came*.
++ *Attached is my report.*
+! In the corner did sit an old man. >> In the corner sat an old man.
+? Round the corner ___ . | *came a huge dog | did a huge dog come | a huge dog did :: Direction + verb + noun subject.
+# as, than, neither, nor
++ She was exhausted, *as were* the others. (formal)
++ City people earn more *than do* people in the country.
++ He didn't apologize, *nor did he* explain.
+? I have no money, nor ___ any prospect of getting some. | *do I have | I have | have I do :: nor + auxiliary + subject.
+%
+c So convincing ___ that nobody doubted him. | *was his story | his story was | did his story be :: So + adjective + be + subject.
+c Here ___ the bus! Run! | *comes | does come | is come :: Here + verb + noun subject.
+c She worked in advertising, as ___ most of her friends. | *did | were | had done :: as + auxiliary + subject.
+c Not a word ___ during the whole dinner. | *did he say | he said | said he did :: Not a ... + inversion.
+t Such ___ (be) the demand for tickets last night that the website crashed. = was :: Such + be.
+t She didn't call, nor ___ (she / write). Use the past simple. = did she write :: nor + did + subject.
+t So rarely ___ (he / smile) that people take photos when it happens. Use the present. = does he smile :: So + adverb + inversion.
+f Into the room {did walk>walked} three men in dark suits. :: No "do" after a place expression.
+f Away {ran he>he ran} before I could thank him. :: Pronouns stay before the verb.
+f So badly {he was injured>was he injured} that he never played again. :: So + adverb + inversion.
+o Such was the heat that the road melted. :: Such + be + noun + that.
+o Nowhere in the contract does it mention a fee. :: Nowhere + does + subject.
+d Writing a gothic novel. You and a friend are co-writing chapter one. It has to be dramatic.
+- First line. Setting. | *On the cliff stood a lonely house. | On the cliff did stand a lonely house. | On the cliff a lonely house did it stand. :: Place + verb + noun.
+- Good. Weather? | *So thick was the fog that no one saw the sea. | So thick the fog was that no one saw the sea. | So was thick the fog that no one saw the sea. :: So + adjective + be.
+- Now the hero. | *In came a man with one shoe. | In did come a man with one shoe. | In came he with one shoe, a man. :: Direction + verb + noun.
+- Does he speak? | *Not a sound did he make. | Not a sound he made. | Not a sound he did make. :: Not a ... + inversion.
+
+=== c2-fronting | Fronting | Strange as it may seem | Emphasis
+> Move something to the front to connect, contrast or surprise.
+# Objects and complements first
+Put what you're *contrasting or connecting* first. The subject and verb stay in *normal order*.
++ *That I can't* forgive. / *Coffee I love*, tea I can't stand.
++ *What he'll do next*, nobody knows.
++ *Even more surprising was* her answer. (comparative + be: inversion)
+? Some of the applicants were good. Most ___ within a minute. | *we rejected | rejected we | did we reject :: Object first, normal word order after it.
+# adjective + as / though
+|Pattern|Example|
+|adj + *as / though* + subject + verb|*Rich as* he is, he never pays.|
+|verb + *as + subject + might / may*|*Try as I might*, I couldn't open it.|
+|noun + *though / that*|*Fool that* I was, I believed him.|
+? Hard ___ I tried, I couldn't stop laughing. | *though | despite | however :: adverb + though / as + clause.
+# Verbs first
+In stories and spoken English, a repeated verb can come first.
++ They said she would win, and *win she did*.
++ *Sitting in the front row was* my old teacher.
+? He promised to come back, and ___ . | *come back he did | did come back he | he came did back :: Verb first, then subject + auxiliary.
+%
+c ___ as it may sound, I miss my old boss. | *Odd | Oddly | However odd it :: adjective + as + clause.
+c Try as she ___, she couldn't remember his name. | *might | did it | must :: Fixed pattern: try as ... might.
+c More important than the money ___ the respect. | *is | it is | does be :: Comparative first + be + subject.
+c Gone ___ the days when a letter took a month. | *are | have | is being :: Participle first: Gone are the days.
+t Much ___ I respect him, I disagree. = as :: Much as.
+t They told him to rest, and rest he ___ . = did :: Verb first + subject + did.
+t Standing at the door ___ (be) two police officers. The story is in the past. = were :: Officers: plural.
+f Young {despite>though} she is, she runs the whole company. :: adjective + though / as.
+f This book {have I>I have} read three times, but that one I've never opened. :: No inversion after a fronted object.
+f {However he may try as>Try as he may}, he can't whistle. :: Try as he may.
+o Gone are the days of free parking. :: Participle first.
+o Talented as she is she still gets nervous. :: adjective + as + clause.
+d The toast. You're the best man at a wedding. You've had one glass too many.
+- Your turn! Say something! | *Strange as it may seem, I introduced them. | Strangely as it may seem, I introduced them. | Strange despite it may seem, I introduced them. :: adjective + as + clause.
+- How did it go? | *I said he'd fall in love, and fall he did. | I said he'd fall in love, and fall did he it. | I said he'd fall in love, and he fell did. :: Verb first + subject + did.
+- And the bride's cooking? | *That I'd rather not discuss. | That rather I'd not discuss. | That would I rather not discuss. :: Object first, normal order.
+- Any advice for the couple? | *Try as you might, you'll never win an argument. | Try as might you, you'll never win an argument. | Try although you might, you'll never win an argument. :: Try as you might.
+
+=== c2-conditional | Conditions in disguise | If it weren't for..., Suppose... | Conditionals
+> A condition doesn't always start with if.
+# Other ways to say if
+|Expression|Example|
+|*suppose / supposing / imagine / say*|*Say* you won. What then?|
+|*otherwise / or else*|Leave now. *Otherwise* you'll be late.|
+|*given*|*Given* more time, I'd do it better.|
+|*with / without*|*Without* you, I'd have quit.|
+|imperative + *and / or*|*Touch* it *and* you'll be sorry.|
+? I was sick. ___, I'd have come to your show. | *Otherwise | Unless | Provided :: = If I hadn't been sick.
+# will, would and should after if
+Normally there's no *will* after *if*. But it's correct for *willingness*, *insistence* and *politeness*.
++ If you*'ll* follow me, I'll show you to your table. (polite)
++ If you *WILL eat* so fast, of course you'll feel sick. (insist on it)
++ If you *should* see her, say hello. (by any chance)
+? If you ___ just sign here, please, we'll be finished. | *would | had to | would to :: Polite request.
+# if any, if not, if anything
+|Expression|Meaning|
+|*few, if any*|perhaps none|
+|*hundreds, if not thousands*|perhaps even thousands|
+|*If anything,* it got worse.|it certainly didn't get better|
+|*a good, if expensive,* hotel|although expensive|
+? There's little, ___, chance of finding them alive. | *if any | if some | if not none :: little, if any = perhaps none.
+%
+c ___ the choice, I'd live on a boat. | *Given | Giving | Give :: = If I were given the choice.
+c One more word ___ I'm leaving! | *and | if | unless :: Phrase + and = condition.
+c He didn't calm down. If ___, he got angrier. | *anything | not | something :: If anything = the opposite, in fact.
+c ___ they refuse to pay. What do we do then? | *Suppose | Unless | Otherwise :: = What if.
+t It was an interesting, ___ not brilliant, performance. = if :: if not = though perhaps not.
+t He seldom, if ___, admits he's wrong. = ever :: seldom, if ever.
+t Move ___ I'll call security! (one word) = or :: Imperative + or = if you don't.
+f {Without your help is>Without your help}, we would never have finished. :: Without + noun.
+f If you {will to>will} take a seat, the doctor won't be long. :: Polite "will" + base verb.
+f She must have left. {If not>Otherwise}, the lights would be on. :: Unreal opposite of a fact: otherwise.
+o Few if any of the guests noticed the mistake. :: few, if any.
+o But for the seat belt he would have died. :: but for = if it hadn't been for.
+d The movie pitch. You're selling an idea to a producer who has thirty seconds.
+- Go. | *Imagine you woke up as a pigeon. | Imagine you would woke up as a pigeon. | Imagine if you had wake up as a pigeon. :: Imagine + past form.
+- A pigeon. Why would I watch that? | *Given a chance, everyone would love to fly. | Giving a chance, everyone would love to fly. | Given to a chance, everyone would love to fly. :: = If they were given a chance.
+- Has anyone done this before? | *Few, if any, films have tried. | Few, if none, films have tried. | Few, if some any, films have tried. :: few, if any.
+- I don't know... | *Say yes and you'll be rich by summer. | Say yes if you'll be rich by summer. | Saying yes and you'll be rich by summer. :: Imperative + and = condition.
+
+=== c2-formulaic | Fossils: old subjunctives and set phrases | Be that as it may | Emphasis
+> Old grammar that survives in living phrases.
+# Frozen subjunctives
+|Phrase|Meaning|
+|*be that as it may*|even if that's true|
+|*come what may*|whatever happens|
+|*far be it from me to* ...|I don't want to criticize, but|
+|*suffice it to say*|it's enough to say|
+|*so be it*|I accept it|
+|*as it were*|in a way (after a metaphor)|
+|*God forbid / heaven forbid*|I hope it never happens|
+? I'll be on your side, come ___ may. | *what | that | it :: Fixed: come what may.
+# as if, though and were
++ He treats me *as though I were* made of glass.
++ *If need be*, I'll sleep on the floor.
++ It's as if time *had stood* still.
+? If need ___, we can always hire someone. | *be | is | were it :: Fixed: if need be.
+# let alone, much less, to say nothing of
+After a *negative*, *let alone / much less* = and even less likely.
++ He can't boil water, *let alone cook* dinner.
++ The hotel was dirty, *to say nothing of* the price.
+! He can cook dinner, let alone boil water. >> He can't boil water, let alone cook dinner.
+? I can't afford a bicycle, ___ a car. | *let alone | leave alone | not to alone :: Negative + let alone + something bigger.
+%
+c ___ be it from me to tell you what to do, but that's a terrible idea. | *Far | Long | Away :: Fixed: far be it from me to.
+c Suffice ___ to say, she never invited him again. | *it | that | me :: Fixed: suffice it to say.
+c If you want to throw away your career, so ___ it. | *be | is | let :: Fixed: so be it.
+c Be ___ as it may, the money is still missing. | *that | this | it :: Fixed: be that as it may.
+t He talks as though he ___ (be) the king of France. Use the formal form. = were :: Unreal: were.
+t What if, heaven ___ (forbid), the engine fails? = forbid :: Subjunctive: no -s.
+t He's a walking library, as it ___ (be). = were :: Fixed: as it were.
+f She couldn't walk, {let alone to run>let alone run}. :: Same form: walk ... run.
+f Come {whatever>what} may, we'll stay together. :: Fixed phrase.
+f {Far it be>Far be it} from me to interfere. :: Fixed order.
+o Suffice it to say that we never went back. :: suffice it to say.
+o I would not lend him my umbrella let alone my car. :: Negative + let alone.
+d The family lawyer. Your eccentric uncle has left everything to his parrot.
+- The parrot inherits the house. | *Be that as it may, we'd like to read the will. | Be it that as may, we'd like to read the will. | That be as it may is, we'd like to read the will. :: Fixed phrase.
+- Your uncle was quite clear. | *He couldn't find his glasses, let alone write a will! | He couldn't find his glasses, let alone to writing a will! | He could find his glasses, let alone write a will! :: Negative + let alone.
+- Are you saying he wasn't well? | *Far be it from me to say so, but yes. | Far be it to me from say so, but yes. | Far is it from me to say so, but yes. :: far be it from me to.
+- We could go to court. | *If need be, we will. | If need is, we will. | If needs to be it, we will. :: if need be.
+
+=== c2-hedging | Hedging and distance | It would appear that... | Modals
+> The art of not being too sure.
+# Verbs and patterns that soften
+|Direct|Hedged|
+|This is wrong.|This *would appear / seem to be* wrong.|
+|People don't care.|People *tend not to* care.|
+|It's a mistake.|*Arguably*, it's a mistake. / It *may well be* a mistake.|
+|I think...|*I would argue / suggest / imagine* that...|
+? It ___ that the figures are incorrect. | *would appear | would appearing | will be appeared :: would + appear = a careful statement.
+# Polite distance
+Past forms, *would*, *might* and negatives make requests lighter.
++ I *was hoping you might be able to* help.
++ *I don't suppose you'd have* a spare pen?
++ *Would you mind if I opened* the window?
++ *You wouldn't happen to know* the time, would you?
+! Would you mind if I will sit here? >> Would you mind if I sat here?
+? I don't ___ you could give me a ride home? | *suppose | hope | doubt :: A fixed way to ask indirectly.
+# Softening the negative
+Move the *not* to *think / believe / seem / expect*.
++ I *don't think* that's right. (better than: I think that's not right)
++ She *doesn't seem to* understand.
+*not + un-* gives a careful positive: *not uncommon, not entirely unexpected*.
+? It's not ___ for tourists to get lost here. | *uncommon | common that | incommon :: not uncommon = quite common.
+%
+c Would you mind if I ___ a quick question? | *asked | will ask | asking :: Polite past form.
+c You wouldn't happen ___ a charger, would you? | *to have | having | have :: happen to + verb.
+c ___, this was the band's best album, though some fans would disagree. | *Arguably | Arguing | Without argument for :: arguably = one can argue.
+c Children tend ___ what they see. | *to copy | copying | copy to :: tend to + verb.
+t I would ___ (think) that most people would agree. = think ; have thought :: I would think / would have thought.
+t The results seem ___ (suggest) a different explanation. = to suggest :: seem to + verb.
+t There would seem ___ (be) some confusion here. = to be :: would seem to be.
+f I was wondering if you {can>could} possibly help me. :: Past forms keep the distance.
+f It is {not usual that not>not unusual} to feel tired after a flight. :: not + un- = careful positive.
+f The company {tends not make>tends not to make} mistakes. :: tend not to + verb.
+o You would not happen to know his number. :: happen to: a soft question.
+o It would seem that we have a problem. :: A careful statement.
+d Giving feedback. A young poet has asked for your honest opinion. The poem is about cheese.
+- So... is it good? | *It would seem to need a little more work. | It would seem need a little more work. | It would seems to need a little more work. :: would seem to + verb.
+- What exactly? | *I'd suggest that the word "cheese" appears rather often. | I'd suggest you the word "cheese" appears rather often. | I'd suggesting that the word "cheese" appears rather often. :: I'd suggest that.
+- But it's the theme! | *Readers might not fully share your passion. | Readers might not to fully share your passion. | Readers mightn't fully to share your passion. :: might not + verb.
+- Should I give up? | *I wouldn't go that far. | I wouldn't went that far. | I would go not that far. :: A soft "no".
+
+=== c2-concession | No matter what: concession | Try as I might, whatever you say | Clauses
+> Admit one thing, insist on another.
+# whatever, however, no matter
+|Form|Example|
+|*however* + adj / adv|*However rich* he is, I won't marry him.|
+|*whatever / whoever / wherever* + clause|*Whatever you decide*, I'm with you.|
+|*no matter + wh-*|*No matter how* hard I work, ...|
+|*regardless of / irrespective of* + noun|*regardless of* the cost|
+! However he is rich, I won't marry him. >> However rich he is, I won't marry him.
+? ___ much I explain it, he never understands. | *However | Whatever | No matter :: However + much.
+# Formal contrast
+|Word|Use|
+|*notwithstanding* + noun (or after it)|*Notwithstanding the rain* / *The rain notwithstanding*|
+|*for all* + noun|*For all his money*, he's lonely.|
+|*granted (that)*|*Granted*, it's expensive, but it's good.|
+|*while / whilst* first|*While I agree* with you, I see problems.|
+? ___ all her talent, she never became famous. | *For | By | Although :: for all = despite.
+# and yet, at the same time, that said
++ He's 80, *and yet* he runs every day.
++ The food was awful. *That said*, the view was lovely.
++ It's *small but perfectly* formed.
+?- The job is badly paid. ___, I love it. | *That said | That saying | Saying that all :: That said = in spite of what I've just said.
+%
+c ___ of age, everyone must pay. | *Regardless | Despite | However :: regardless of.
+c I'll find you, ___ you go. | *wherever | however far | no matter :: wherever + clause.
+c Their differences ___, they've been friends for forty years. | *notwithstanding | regardless of | despite :: noun + notwithstanding.
+c ___, he apologized, but he didn't mean it. | *Granted | Granting to | Grant that :: Granted = I admit that.
+t No matter ___ (what / how) many times I call, she doesn't answer. = how :: no matter how many.
+t ___ (While / During) I understand your anger, violence is never the answer. = While :: While = although.
+t For all I ___ (know), he could be a spy. = know :: Fixed: for all I know = I really don't know.
+f No matter {how you say>what you say}, I won't change my mind. :: You say *what*.
+f {Regardless the>Regardless of the} weather, the game will go on. :: regardless of.
+f However {hardly>hard} he works, he's always broke. :: hard = with effort.
+o However late it is you can always call me. :: However + adjective + clause.
+o No matter where we eat he orders pancakes. :: no matter where.
+d Defending a terrible idea. You want to open a restaurant for dogs. The bank isn't sure.
+- Dogs don't have money. | *Granted, but their owners do. | Granting, but their owners do. | Grant it, but their owners do. :: Granted = I admit that.
+- It's very risky. | *Whatever the risk, I believe in it. | However the risk, I believe in it. | No matter the what risk, I believe in it. :: Whatever + noun.
+- You've failed three times. | *For all my failures, I've never given up. | For all my failures were, I've never gave up. | Despite of all my failures, I've never given up. :: for all + noun.
+- Hmm. Would cats be allowed? | *Regardless of species, everyone is welcome. | Regardless species, everyone is welcome. | Regardless of species is, everyone is welcome. :: regardless of + noun.
+
+=== c2-modal-perfect | Modal perfects: the fine print | You might have told me! | Modals
+> Regret, annoyance, irony, and the things you didn't need to do.
+# might have, could have: guess or complaint?
+|Sentence|Meaning|
+|He *might have told* her. I don't know.|a guess|
+|You *might have told* me!|a complaint: you didn't|
+|I *might have known* he'd be late.|it's typical of him|
+|She *couldn't have been* nicer.|she was extremely nice|
+|I *couldn't have cared less*.|I didn't care at all|
+?- The staff ___ more helpful. We loved the place! | *couldn't have been | could have been | mustn't have been :: = They were as helpful as possible.
+# will have, would have for guesses
+*will have done* = I'm confident it has already happened. *would have thought* = a surprised or careful opinion.
++ Don't bother calling. They*'ll have left* by now.
++ I *would have thought* it was obvious.
+? It's nine o'clock. The meeting ___ by now. | *will have started | will started | would start :: A confident guess about something already done.
+# would like to have, was to have
+|Form|Meaning|
+|I *would like to have seen* it.|I regret now that I missed it|
+|I *would have liked to see* it.|I wanted to then, but I couldn't|
+|They *were to have married* in May.|planned, didn't happen|
+? I would love ___ at that party. I hear it was wild! | *to have been | to had been | have been :: would love to have + participle.
+%
+c I might ___ you'd forget the tickets. You always do! | *have known | know | had known :: Typical behavior: I might have known.
+c She's very careful. She ___ have left the door open on purpose. | *wouldn't | mustn't | needn't to :: It isn't like her.
+c- You ___ have at least said thank you! | *could | can | must :: A complaint.
+c- The weather ___ better. It was perfect. | *couldn't have been | could have been | can't be :: Superlative meaning.
+t We ___ (be / meet) at the station, but he never showed up. Use "were to have". = were to have met :: Planned, didn't happen.
+t Ask Leo. He ___ (will / hear) the news by now. = will have heard ; 'll have heard :: A confident guess.
+t I'd ___ (have thought / think) that he'd be happier. Choose the past form. = have thought :: would have thought.
+f You {might tell>might have told} me you were a vegetarian before I cooked the steak! :: A complaint about the past.
+f We couldn't have {ask>asked} for a nicer neighbor. :: couldn't have + participle: she's as nice as possible.
+f They would {rather had stayed>rather have stayed} home. :: would rather have + participle.
+o I might have known that you were behind this. :: Typical of you.
+o He would have liked to thank you in person. :: He wanted to, but he couldn't.
+d The surprise party that failed. Everybody shouted "Surprise!" The guest of honor was in Spain.
+- I can't believe nobody checked! | *You might have asked his wife! | You might ask his wife yesterday! | You might had asked his wife! :: A complaint about the past.
+- I thought he'd be home by eight. | *He'll have been on the beach by eight. | He'll been on the beach by eight. | He will had been on the beach by eight. :: A confident guess about the past.
+- At least the cake was good. | *It couldn't have been better. | It could have been better, perfect. | It couldn't had been better. :: Superlative meaning.
+- Did anyone tell him? | *Yes. He'd love to have been there. | Yes. He'd love to had been there. | Yes. He'd love have been there. :: would love to have + participle.
+
+=== c2-ellipsis | Gapping and elegant omission | Some like tea, others coffee | Emphasis
+> What good writers dare to leave out.
+# Leave out the repeated verb
+In parallel clauses, the second verb can *disappear*.
++ I ordered fish, and Tom *steak*.
++ Some people love the sea; *others, the mountains*.
+? Anna plays the piano, and her brother ___ . | *the drums | playing the drums does | plays so the drums :: The repeated verb is left out.
+# Short clauses
+|Full|Short|
+|if it is possible|*if possible*|
+|when you are in doubt|*when in doubt*|
+|although he was tired|*although tired*|
+|as it was expected|*as expected*|
+|whatever the cost is|*whatever the cost*|
+! as it expected >> as expected
+? The train arrived late, ___ . | *as usual | as it usual | like usual was :: as usual = as is usual.
+# In speech, the beginning goes
++ *(Have you) Seen* my keys? / *(It) Doesn't* matter. / *(I'll) See* you later.
++ *(Are you) Coming?* / *(That) Sounds* good.
+We don't leave out words at the *end* after a stressed auxiliary: He's taller than *I am*. (not than I'm)
+! She's older than I'm. >> She's older than I am.
+? "Who's going to tell her?" "___ ." | *I am | I'm | I'm am :: No contraction at the end.
+%
+c Call me ___ necessary. | *if | whether | if it :: if necessary = if it is necessary.
+c The first test was easy, the second ___ . | *less so | less it | not such :: less so = less easy.
+c ___ in doubt, leave it out. | *When | During | As if :: When (you are) in doubt.
+c He's not as patient as he ___ . | *used to be | used to | used be :: With "be", keep "be".
+t Send it by Friday, or earlier ___ possible. = if ; where :: if (it is) possible.
+t She can speak four languages, and he ___ (a number, one fewer: three). = three :: Gapping: only the new part stays.
+t The hotel wasn't cheap. Nor, for that matter, ___ (be) the food. = was :: nor + auxiliary + subject.
+f Although {he exhausted>exhausted}, he kept smiling. :: although + adjective, or a full clause.
+f I don't know where {he's>he is}. :: No contraction at the end.
+f The plan, {as it originally proposed>as originally proposed}, was too expensive. :: as + participle.
+o Although expensive the course was worth it. :: although (it was) expensive.
+o He ordered soup and I a salad. = I ordered soup and he a salad. :: Gapping: the repeated verb is left out.
+d Text messages. You're running late. Your thumbs are fast, and your grammar is short.
+- Where are you?? | *On my way. Seen my text? | On my way. Seeing my text? | On my way. Saw my text have? :: (Have you) seen.
+- No. What did it say? | *Late, as usual. Sorry! | Late, as it usual. Sorry! | Late, how usual. Sorry! :: as usual.
+- Should we start without you? | *If necessary, yes. | If it necessary, yes. | If necessity, yes. :: if (it is) necessary.
+- Who's bringing the cake? | *I am! | I'm! | I'm it! :: No contraction at the end.
+
+=== c2-nominalization | Nominalization and register | the refusal to pay | Nouns
+> Turn verbs into nouns to sound academic. Turn them back to sound human.
+# From verb to noun
+|Verbal (personal)|Nominal (formal)|
+|They *refused to pay*, so...|*Their refusal to pay* led to...|
+|Prices *rose sharply*.|There was *a sharp rise in* prices.|
+|We *decided quickly*.|*Our quick decision*...|
+|She *analyzed the data*.|*Her analysis of the data*...|
+Adverbs become *adjectives*, and objects usually take a *preposition*.
+? The ___ of the bridge took three years. | *construction | construct | constructing it :: Verb "construct" → noun.
+# Light verbs
+Formal texts often use *verb + noun*: *conduct an investigation, make an attempt, reach a decision, give consideration to, take action*.
++ The board *reached a decision* on Monday.
+! The police did a research about the theft. >> The police conducted an investigation into the theft.
+? Researchers ___ a survey of 2,000 drivers. | *conducted | did up | made out :: conduct a survey.
+# Choosing your register
+|Informal|Formal|
+|get|*receive, obtain, become*|
+|a lot of|*a great deal of, numerous*|
+|So / But|*Therefore / However*|
+|We found that...|*It was found that...*|
+|don't, can't|*do not, cannot*|
+Don't mix: one slang word can break a formal letter.
+? Formal letter: "I am writing to ___ about your refund policy." | *inquire | ask around | check it out :: Formal verb.
+%
+c Their ___ to answer made everyone suspicious. | *failure | fail | failing it :: fail to → failure to.
+c There has been a significant improvement ___ his health. | *in | of | on :: an improvement in.
+c The committee will give careful ___ to your proposal. | *consideration | considering | considerate :: give consideration to.
+c Academic text: "The results ___ our hypothesis." | *support | back up big time | are cool with :: Formal register.
+t The sudden ___ (disappear) of the bees worried scientists. = disappearance :: Verb → noun.
+t Her ___ (able) to stay calm is remarkable. = ability :: able → ability.
+t We were surprised by his ___ (willing) to help. = willingness :: willing → willingness.
+f There was a {dramatically>dramatic} increase in crime. :: Adjective before a noun.
+f The {discuss>discussion} of the budget lasted all day. :: Noun needed.
+f Their {arrive>arrival} was delayed by snow. :: arrive → arrival.
+s formal: obtain; numerous; therefore; inform; assist || informal: get; loads of; so; tell; help out
+o The refusal to negotiate led to a long strike. :: Nominalized subject.
+d Translating into "corporate". Your honest email needs to sound professional. Your colleague helps.
+- "We messed up." | *"An error occurred." | "An error was happened." | "An erroring was made up." :: occur has no passive.
+- "You didn't pay us!" | *"We note the absence of payment." | "We note the absent of payment." | "We note payment's to be absented." :: absent → absence.
+- "Tell us why, fast." | *"We would appreciate a prompt explanation." | "We would appreciate a promptly explanation." | "We would appreciate a prompt explain." :: Adjective + noun.
+- "Or we'll call our lawyer." | *"Failure to respond may result in legal action." | "Fail to respond may result in legal action." | "Failure of respond may result to legal action." :: failure to, result in.
+
+=== c2-absolute | Absolute and verbless clauses | Weather permitting, his job done | Clauses
+> The most compact clauses in English.
+# Absolute clauses
+*Noun + participle / adjective / phrase*, with no finite verb. It adds background.
++ *The game over*, the crowd went home.
++ *His hands shaking*, he opened the letter.
++ *All things considered*, it was a good year.
++ *Weather permitting*, we'll eat outside.
+! His hands were shaking, he opened the letter. >> His hands shaking, he opened the letter.
+? ___, they shook hands and left. | *The deal done | The deal did | The deal was done :: noun + participle, no finite verb.
+# Verbless clauses
+|Type|Example|
+|adjective|*Unable to sleep*, he got up.|
+|noun phrase|*A quiet child*, she loved books.|
+|*with / without* + noun + ...|*With my wife away*, I eat pizza.|
+|conjunction + adj|*Though small*, the room is bright.|
+? ___ of the danger, the children kept playing. | *Unaware | Unawared | Being not aware from :: Because they were unaware.
+# Set phrases
++ *Generally speaking, judging by, given, provided, assuming, considering, barring, including*
+These don't need the same subject.
++ *Judging by* his face, the news isn't good.
++ *Barring* accidents, we'll be there by six.
+? ___ any delays, we should land on time. | *Barring | Barred | To bar :: barring = if there aren't any.
+%
+c ___ permitting, I'll write a second novel. | *Time | The time is | On time :: Time permitting = if there's time.
+c A doctor ___ training, she became a novelist. | *by | of | from :: by training / by profession.
+c ___ by the noise, they're having a party. | *Judging | Judged | To judge it :: Judging by.
+c With the kids ___ school, the house was finally quiet. | *at | were at | being to :: with + noun + phrase.
+t The work ___ (finish), we opened a bottle of wine. = finished ; being finished ; having been finished :: noun + participle.
+t All things ___ (consider), I made the right choice. = considered :: Fixed: all things considered.
+t ___ (able / opposite) to pay the rent, they moved out. = Unable :: Adjective clause.
+f {It being no buses>There being no buses}, we had to walk. :: There being = because there were.
+f He stood at the door, his hat {was in>in} his hand. :: No finite verb.
+f Although {being a not>not a} professional, he plays beautifully. :: although + noun phrase.
+o Her voice trembling she read the letter aloud. :: noun + -ing.
+o Too tired to argue I agreed to everything. :: Adjective clause.
+d The nature documentary. You're recording the narration. The star is a penguin named Greg.
+- And... action! | *Winter approaching, the penguins gather. | Winter is approaching, the penguins gather. | Winter approaches it, the penguins gather. :: noun + -ing.
+- Lovely. Introduce Greg. | *A born leader, Greg walks into a rock. | Is a born leader, Greg walks into a rock. | Being of a leader born is, Greg walks into a rock. :: Noun phrase first.
+- More drama! | *Unaware of the seal, he keeps singing. | Unawareness of the seal, he keeps singing. | Not unaware the seal, he keeps singing. :: Adjective clause.
+- And the ending? | *The danger past, Greg returns to his rock. | The danger was past, Greg returns to his rock. | The danger it past, Greg returns to his rock. :: noun + adjective.
+
+=== c2-causative | Causatives and get | She had him fired, I got him to talk | Passive
+> Making things happen, on purpose or not.
+# have somebody do, get somebody to do
+|Pattern|Meaning|
+|*have sb do*|give the order: I'll *have my assistant call* you.|
+|*get sb to do*|persuade: I *got him to apologize*.|
+|*have / get sth done*|a service, or bad luck|
+|*have sb doing*|He *had us laughing* all night.|
+|*won't have sb doing*|not allow: I *won't have you talking* like that.|
+? I'll have my secretary ___ you the forms. | *send | to send | sent :: have somebody + base verb.
+# get in all its forms
++ We *got the car started*. (finally)
++ Let's *get going / get moving*.
++ I *got talking to* a stranger. (started by chance)
++ How did you *get to know* her? (gradually)
+? I finally ___ the kids to eat broccoli. | *got | had | made :: get somebody to do.
+# need, want, could do with
+|Active form|Passive meaning|
+|The car *needs washing*.|needs to be washed|
+|He *wants* / *deserves* watching. (informal)|should be watched|
+|This room *could do with* a coat of paint.|needs|
++ I *could use / could do with* a coffee.
+? These old curtains could do ___ a good wash. | *with | of | by :: could do with = need.
+%
+c The comedian had the audience ___ with laughter. | *crying | to cry | cried :: have somebody + -ing: a continuing effect.
+c I won't ___ you speaking to your mother like that. | *have | get | make :: won't have = won't allow.
+c How did you ___ him to change his mind? | *get | have | make :: get somebody to.
+c We got ___ on the train and became best friends. | *talking | to talk it | talked :: get talking = start by chance.
+t The boss had everyone ___ (sign) the new contract. = sign ; signing :: have somebody + base verb.
+t Be careful, or you'll get yourself ___ (kill). = killed :: get + object + participle.
+t She got the neighbors ___ (turn) down the music. = to turn :: get somebody to.
+f I'll have the driver {to pick>pick} you up at six. :: have somebody + base verb.
+f Can you get the printer {work>working}? :: get something working.
+f She {made>got} him to confess. :: "make" takes no "to" here.
+o We had the whole street dancing by midnight. :: have somebody + -ing.
+o This kitchen could do with a good clean. :: could do with = need.
+d The movie star's assistant. It's your first day. She wants everything, now.
+- My coffee is cold. | *I'll have someone bring you a new one. | I'll have someone to bring you a new one. | I'll have someone brought you a new one. :: have somebody + base verb.
+- And that photographer outside! | *I'll get security to remove him. | I'll get security remove him. | I'll get security removing to him. :: get somebody to.
+- My dress looks terrible. | *It just needs ironing. | It just needs to ironing. | It just needs iron. :: need + -ing.
+- The director shouted at me again. | *I won't have him treating you like that. | I won't have him to treat you like that. | I won't have he treats you like that. :: won't have + person + -ing.
+
+=== c2-determiners | Fine shades: some, any, such, what little | what little I know | Nouns
+> Small words with attitude.
+# some and any with attitude
+|Example|Meaning|
+|That was *some party*!|an amazing party|
+|*Some friend you are!*|irony: a bad friend|
+|*Some idiot* parked in my spot.|unknown, annoying|
+|*Any fool* could do it.|no matter which|
+|It isn't *just any* car.|it's special|
+? "She climbed Everest at 70." "Wow, that's ___ woman!" | *some | any | such a one :: some = impressive.
+# what little, what few
+*what little + uncountable / what few + plural* = the small amount that there is.
++ I gave him *what little money* I had.
++ *What few friends* he has live abroad.
+? She shared ___ food she had with the dog. | *what little | how little | what few :: Food: uncountable.
+# such, no, every, one
+|Example|Meaning|
+|There's *no such thing*.|it doesn't exist|
+|It's *no mean feat*.|it's very difficult|
+|I have *every reason* to complain.|all possible reasons|
+|*One* must try.|people in general (formal)|
+|*His every word* was a lie.|each word of his|
+! There isn't such a thing like luck. >> There's no such thing as luck.
+? There's no such ___ as a free lunch. | *thing | a thing | things :: no such thing as.
+%
+c You have ___ right to be angry. | *every | all | each :: every right = full right.
+c Raising five kids alone is no ___ feat. | *mean | easily | meaning :: Fixed: no mean feat.
+c ___ genius left the freezer open all night. | *Some | Any | Every :: Irony about an unknown person.
+c They're not just ___ shoes. They were worn by Elvis! | *any | some | every :: not just any = special.
+t The boys followed her ___ move. (each) = every :: possessive + every.
+t What ___ hope we had disappeared overnight. (a small amount) = little :: Hope: uncountable.
+t ___ should never judge a book by its cover. (people in general, formal) = One :: one = people in general.
+f He spent what {few>little} time he had with his family. :: Time: uncountable.
+f There is {no such a>no such} person here. :: no such + noun, no article.
+f {Some>Any} child could tell you that. It's easy! :: No matter which child.
+o They took what little water was left. :: what little + uncountable.
+o Some help you turned out to be. :: Irony: no help at all.
+d Bad service. Your new sofa was delivered. It's a lamp.
+- Is there a problem, sir? | *I have every reason to believe this isn't a sofa. | I have all reason to believe this isn't a sofa. | I have each reason to believe this isn't a sofa. :: every reason.
+- Some people do sit on lamps. | *That's some excuse! | That's any excuse! | That's an every excuse! :: Irony: some.
+- Our driver, Mr. Hill, was very careful. | *The driver said there's no such person. | The driver said there's no such a person. | The driver said there's not such person like. :: no such + noun.
+- We can offer you a two-dollar refund. | *I've lost what little patience I had. | I've lost what few patience I had. | I've lost how little patience I had. :: what little + uncountable.
+
+=== c2-comparison | Comparison with attitude | no more than, nothing short of | Adjectives & adverbs
+> Compare to praise, to criticize, or to be funny.
+# more A than B, not so much A as B
+Comparing *two descriptions of one thing*, use *more*, even with short adjectives.
++ He's *more lazy than stupid*.
++ She's *not so much* angry *as* disappointed.
++ It's *less* a hotel *than* a museum.
+! She's angrier than disappointed. >> She's more angry than disappointed.
+? It wasn't so much a party ___ a business meeting. | *as | than | but like :: not so much A as B.
+# no more, no less, nothing
+|Expression|Meaning|
+|*no bigger than*|surprisingly small|
+|*nothing short of* a miracle|really a miracle|
+|*nothing less than / no less than*|surprisingly much or important|
+|*nothing like as / nowhere near as*|much less|
+|*anything but*|not at all|
+|*all but*|almost|
++ The exam was *anything but* easy. / The town was *all but* empty.
+? Her recovery was nothing ___ a miracle. | *short of | less from | but for :: nothing short of.
+# all the better, none the wiser
+*all / none / so much + the + comparative* = (not) more because of something.
++ If he stays home, *all the better*.
++ He explained it twice, but I was *none the wiser*.
++ I love her *all the more for* her mistakes.
+? I read the instructions, but I was ___ the wiser. | *none | no | nothing :: none the wiser = I still didn't understand.
+%
+c- The interview was ___ but relaxing. He shouted at me for an hour. | *anything | nothing | everything :: anything but = not at all.
+c- By midnight, the streets were ___ but deserted. | *all | anything | none :: all but = almost.
+c He's no more a doctor ___ I am. | *than | as | that :: Neither of us is a doctor.
+c She's more shy ___ unfriendly. | *than | as | but :: more A than B: one person, two descriptions.
+t This apartment is no ___ (big) than my old closet. = bigger :: no + comparative + than.
+t The more expensive wine tasted no ___ (good) than the cheap one. = better :: no better than.
+t I was ill for a week, but I'm ___ the worse for it now. (not at all) = none :: none the worse.
+f He's {cleverer than wise>more clever than wise}. :: Two descriptions: more A than B.
+f It was nothing short {than>of} a disaster. :: nothing short of.
+f He's {not so much rude than>not so much rude as} shy. :: not so much A as B.
+o He is not so much a friend as a colleague. :: not so much A as B.
+o If anything the sequel was even worse. :: If anything = in fact, the opposite of better.
+d The restaurant critics. You and a rival are judging a cooking contest.
+- What did you think of the soup? | *It was not so much soup as warm water. | It was not so much soup than warm water. | It was not so soup much as warm water. :: not so much A as B.
+- And the steak? | *Anything but tender. | Nothing but not tender. | All but tender a lot, dry. :: anything but = not at all.
+- The dessert was good, though! | *It was nothing short of brilliant. | It was nothing short than brilliant. | It was nothing shorter of brilliant. :: nothing short of.
+- He explained the recipe. Did you follow? | *He did, but I was none the wiser. | He did, but I was no the wiser. | He did, but I was none wiser the. :: none the wiser.
+
+=== c2-prep | Complex prepositions | in view of, on the grounds of, pending | Prepositions
+> The connectors of contracts, reports and good arguments.
+# Reason and purpose
+|Phrase|Meaning|
+|*in view of, in light of*|because of (considering)|
+|*owing to, on account of*|because of|
+|*on the grounds of / that*|for the official reason|
+|*by virtue of*|because of (a quality or right)|
+|*for the sake of, with a view to* + -ing|in order to help / achieve|
+! with a view to improve sales >> with a view to improving sales
+? He was fired on the ___ that he had lied on his résumé. | *grounds | reason | behalf :: on the grounds that + clause.
+# Exceptions, limits and topics
+|Phrase|Meaning|
+|*except for, apart from, save (for)*|not including|
+|*in terms of, with regard to, as for*|about|
+|*in accordance with, in line with*|following (rules)|
+|*in lieu of, in place of*|instead of|
+|*pending, subject to*|until / depending on|
+? The sale is subject ___ approval by the board. | *to | of | with :: subject to.
+# Easy to confuse
+|A|B|
+|*on behalf of* (for someone)|*on the part of* (by someone)|
+|*in the event of* (if)|*in the course of* (during)|
+|*at the expense of* (harming)|*at my expense* (I pay)|
+|*except* everyone / verbs|*except for* any noun|
+? In the ___ of fire, use the stairs. | *event | case that | course :: in the event of = if there's a fire.
+%
+c In ___ of recent events, the concert has been canceled. | *light | lights | the lighten :: in light of.
+c They stayed together for the ___ of the children. | *sake | benefit it | reason :: for the sake of.
+c The match was postponed ___ to bad weather. | *owing | due it | because :: owing to.
+c I'm speaking on ___ of the whole team. | *behalf | part | half :: on behalf of = for.
+t We're talking with a view to ___ (buy) the company. = buying :: "to" is a preposition here.
+t As ___ the money, we'll discuss it later. = for ; to :: as for = about.
+t All workers must dress in accordance ___ the rules. = with :: in accordance with.
+f He got the job by virtue {from>of} his experience. :: by virtue of.
+f The suspect was released pending {of further>further} investigation. :: pending + noun, no "of".
+f In {the terms of>terms of} quality, it's the best. :: in terms of.
+o He retired early on account of his health. :: on account of = because of.
+o Success came at the expense of his family life. :: at the expense of = harming.
+d The insurance claim. A cow fell on your car. The insurance company needs a formal statement.
+- What's the reason for your claim? | *The car was damaged owing to a falling cow. | The car was damaged owing a falling cow. | The car was damaged owe to a falling cow. :: owing to + noun.
+- We may refuse on the grounds that it's unusual. | *In view of the photos, I'd reconsider. | In view for the photos, I'd reconsider. | In the viewing of photos, I'd reconsider. :: in view of.
+- Was there any mistake on your part? | *Apart from parking under a cliff, no. | Apart of parking under a cliff, no. | A part from park under a cliff, no. :: apart from + -ing.
+- And who is speaking? | *I'm calling on behalf of my wife. It's her car. | I'm calling on the part of my wife. It's her car. | I'm calling in behalf my wife. It's her car. :: on behalf of = for somebody.

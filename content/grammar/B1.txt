@@ -1,0 +1,1229 @@
+=== b1-present | Present simple or present continuous? | I work / I'm working | Tenses
+> Habit and fact, or happening around now? That one question decides the tense.
+# Present simple: always, usually, in general
+Use it for *habits, routines and facts*. Add *-s* after he, she and it.
+|I / you / we / they|he / she / it|
+|I *work* late.|She *works* late.|
+|I *don't work* late.|She *doesn't work* late.|
+|*Do* you *work* late?|*Does* she *work* late?|
++ My sister *runs* a small bakery.
++ Water *boils* at 100 degrees.
+! She don't eat meat. >> She doesn't eat meat.
+?- My neighbor ___ the trumpet every single morning. | *plays | is playing | play :: "Every single morning" is a habit.
+# Present continuous: now, or around now
+*am / is / are + -ing*. Use it for something in progress, or for a *temporary* situation.
++ Shh, the baby *is sleeping*.
++ I*'m staying* with my brother until my apartment is ready.
+! I work from home this week because the office is closed. >> I'm working from home this week because the office is closed.
+? Can I call you back? I ___ right now. | *'m driving | drive | driving :: It is happening at this moment.
+# Change and complaint
+Use the continuous for *things that are changing*. With *always*, it can complain about an annoying habit.
++ Rents *are going up* again.
++ He*'s always losing* his keys! (and it annoys me)
+? Coffee ___ more expensive every month. | *is getting | gets getting | get :: A change in progress.
+%
+c Usually I ___ to work, but today I'm taking the bus. | *walk | am walking | walks :: "Usually" signals a routine.
+c What ___ these days? Still at the bank? | *are you doing | do you do | you are doing :: "These days" means around now.
+c- The museum ___ at six on Fridays. | *closes | is closing | close :: A timetable is a fact.
+c- Why ___ at me like that? Is there something on my face? | *are you looking | do you look | you look :: It is happening now.
+t Tom ___ (not / answer) his phone. I think he's asleep. = isn't answering ; is not answering :: Right now, so continuous.
+t Our boss ___ (bring) donuts every Friday. = brings :: A habit: add -s.
+t Be quiet for a second. I ___ (try) to hear the announcement. = am trying ; 'm trying :: In progress now.
+f I {am drinking>drink} two cups of coffee every morning. :: A daily habit needs the simple form.
+f She {don't>doesn't} live here anymore. :: He, she, it → doesn't.
+f Look! It {snows>is snowing}! :: "Look!" points at something happening now.
+o We are looking for a new apartment at the moment. :: are + -ing for a temporary situation.
+o How often does your brother call you? :: Question word + does + subject + base verb.
+d New in the office. It's Monday. A colleague stops at your desk.
+- So, what do you do here? | *I design the company's websites. | I'm designing the company's websites every day. | I designing websites. :: A job is a permanent fact.
+- Nice. And what's on your screen? | *I'm finishing a page for a client. | I finish a page for a client. | I finishing a page. :: On your screen now.
+- Do you always eat lunch at your desk? | *No, I usually go out. | No, I'm usually going out. | No, I usually going out. :: "Usually" goes with the simple.
+- Same here. Hey, is that Sam by the window? | *Yes, he's talking to a customer. | Yes, he talks to a customer. | Yes, he talk to a customer. :: You can both see it happening.
+
+=== b1-state | State verbs | I know, not I'm knowing | Tenses
+> Some verbs describe a state, not an action, so they don't like -ing.
+# Verbs that stay simple
+States of mind, feelings, possession and senses normally stay in the *simple* form, even when you mean right now.
+|Group|Verbs|
+|mind|know, believe, understand, remember, mean|
+|feelings|like, love, hate, want, need, prefer|
+|possession|have, own, belong|
+|other|seem, cost, depend, contain|
++ I *don't understand* this bill.
++ This jacket *belongs* to my roommate.
+! I'm knowing the answer. >> I know the answer.
+? Wait, I ___ your name now. It's Alex! | *remember | am remembering | remembering :: "Remember" is a state of mind.
+# Two meanings, two forms
+A few verbs are states in one meaning and actions in another.
+|State|Action|
+|I *think* it's a bad idea. (opinion)|I*'m thinking* about moving. (considering)|
+|She *has* a car. (owns)|She*'s having* lunch. (eating)|
+|This soup *tastes* salty.|He*'s tasting* the soup.|
+|I *see* your point. (understand)|I*'m seeing* a dentist at four. (meeting)|
+? We ___ dinner. Can you call later? | *are having | have | having :: Here "have" means "eat", so it is an action.
+# Be + being
+Use *am / is / are being* + adjective for behavior *right now*. It usually means "not like this normally".
++ Why *are* you *being* so nice to me? What do you want?
++ He *is* rude. (always) / He*'s being* rude. (now)
+? My kids are normally wild, but today they ___ very quiet. I'm worried. | *are being | being | are been :: Temporary behavior.
+%
+c How much ___? | *does it cost | is it costing | it costs :: "Cost" is a state verb.
+c I ___ about changing jobs. What would you do? | *'m thinking | think | thinks :: "Think about" = consider, an action.
+c This suitcase ___ a ton. What's in it? | *weighs | is weighing | weigh :: Its weight is a state.
+c She can't talk. She ___ a shower. | *'s having | has | having :: "Have a shower" is an action.
+t Sorry, I ___ (not / agree) with you. = don't agree ; do not agree :: "Agree" is a state verb.
+t This smoothie ___ (contain) nuts, so be careful. = contains :: State: simple form.
+t You ___ (be) very childish today. Stop it. = are being ; 're being :: Behavior right now.
+f I {'m needing>need} a vacation. :: "Need" stays simple.
+f He {is owning>owns} three restaurants. :: Possession is a state.
+f The chef {tastes>is tasting} the sauce right now. :: He is doing it, so it's an action.
+s State: believe; belong; seem; own; prefer || Action: run; repair; cook; argue; download
+o I don't believe a word of this story. :: "Believe" stays simple.
+d The dinner party. You're a guest. The host is watching you eat.
+- So? What's the verdict on the soup? | *It tastes amazing. | It's tasting amazing. | It taste amazing. :: "Taste" here describes the soup.
+- You look serious. Is everything OK? | *Yes, I'm just thinking about the recipe. | Yes, I just think about the recipe. | Yes, I just thinking about the recipe. :: Considering it now.
+- Do you want some more? | *Yes, but I need a minute first. | Yes, but I'm needing a minute first. | Yes, but I needing a minute. :: "Need" is a state verb.
+- Wow, my husband is washing the dishes! | *He's being very helpful tonight. | He's helpful being tonight. | He being very helpful tonight. :: Temporary behavior: is being.
+
+=== b1-past | Past simple or past continuous? | I was sleeping when you called | Tenses
+> One is the event, the other is the background.
+# Past simple: finished events
+Use it for *completed actions* at a finished time. Regular verbs add *-ed*. Questions and negatives use *did* + base verb.
+|+|–|?|
+|I *called* her.|I *didn't call* her.|*Did* you *call* her?|
+|He *went* home.|He *didn't go* home.|*Did* he *go* home?|
+! I didn't went. >> I didn't go.
+? ___ the email I sent last night? | *Did you see | Did you saw | You saw did :: After did, use the base verb.
+# Past continuous: in the middle of it
+*was / were + -ing* shows an action *in progress* at a moment in the past.
++ At 9 p.m. I *was watching* a terrible movie.
++ What *were* you *doing* in my kitchen at midnight?
+? This time yesterday we ___ on the beach. | *were lying | lay down | was lying :: In progress at that moment; we → were.
+# Together: when and while
+The long action is *continuous*, and the short event that interrupts it is *simple*. Events in a row are all simple.
++ I *was taking* a shower when the fire alarm *went* off.
++ She *opened* the letter, *read* it and *laughed*.
+Compare: When he arrived, I *was making* coffee (already in progress). When he arrived, I *made* coffee (first he arrived, then coffee).
+? I ___ to work when I got a flat tire. | *was driving | drove | am driving :: The drive was in progress; the flat tire interrupted it.
+%
+c We ___ in the elevator when the lights went out. | *were standing | stood up | are standing :: Background action.
+c He got up, ___ his coat and left without a word. | *put on | was putting on | puts on :: One event after another.
+c ___ you were cooking, I walked the dog. | *While | During | Until :: While + a longer action.
+c I ___ my phone while I was running for the bus. | *dropped | was dropping | drop :: A short event.
+t The baby ___ (wake) up twice last night. = woke :: Completed events.
+t They ___ (argue) about money when I walked in. = were arguing :: Already in progress.
+t I ___ (not / see) the stop sign, officer. = didn't see ; did not see :: Past simple negative.
+f She {was knowing>knew} the truth all along. :: "Know" is a state verb: no -ing.
+f I didn't {heard>hear} you come in. :: did + base verb.
+f While I {waited>was waiting} for the train, it suddenly started to rain. :: "While" + action in progress.
+o What were you doing when the police arrived? :: Continuous for the background, simple for the event.
+o He fell asleep while he was watching the game. :: Event + background.
+d The missing cake. Someone ate your boss's birthday cake. Now she's asking questions.
+- Where were you at three o'clock? | *I was sitting at my desk. | I sat down at my desk since morning. | I am sitting at my desk. :: In progress at three o'clock.
+- Did you see anyone near the fridge? | *Yes, Mark was standing there with a fork. | Yes, Mark stands there with a fork. | Yes, Mark were standing there with a fork. :: Mark → was.
+- And what did he do when he saw you? | *He smiled and ran away. | He was smiling and was running away. | He smiled and run away. :: Two finished events in a row.
+- Then why is there chocolate on your shirt? | *I didn't notice that until now. | I didn't noticed that until now. | I wasn't notice that until now. :: didn't + base verb.
+
+=== b1-perfect | Present perfect: ever, just, already, yet | Have you ever...? | Tenses
+> A bridge from the past to now. The exact time is not the point.
+# Life experience
+*have / has + past participle*. Use it for things you have or haven't done in your life, without saying when.
++ I*'ve been* to Japan twice.
++ *Have* you ever *broken* a bone?
++ She*'s* never *eaten* sushi.
+! I have seen her yesterday. >> I saw her yesterday.
+? ___ ridden a horse? | *Have you ever | Did you ever have | Are you ever :: Experience up to now.
+# News and results now
+Use it for a recent event that *matters now*.
++ I*'ve lost* my keys. (= I can't get in)
++ They*'ve canceled* our flight!
+? Oh no, I ___ my wallet at home. Can you pay? | *'ve left | leave | 'm leaving :: The result is a problem now.
+# just, already, yet
+|Word|Meaning|Place|
+|*just*|a short time ago|have *just* done|
+|*already*|sooner than expected|have *already* done|
+|*yet*|up to now|end of a question or negative|
++ We*'ve just landed*.
++ *Have* you *paid* the rent *yet*?
+American English often uses the past simple here too: *Did you eat yet?*
+? The movie hasn't started ___. | *yet | already | just :: Negative + yet at the end.
+%
+c- You can't meet Lisa. She ___ to Canada for a week. | *has gone | has been | have gone :: Gone = she's still there.
+c I've ___ had three coffees, and it's only ten. | *already | yet | ever :: Sooner than expected.
+c This is the best pizza I ___ . | *have ever eaten | ever eat | am ever eating :: Superlative + present perfect.
+c Have you spoken to the landlord ___? | *yet | just | still :: Yet at the end of a question.
+t I ___ (never / be) so embarrassed in my life. = have never been ; 've never been :: Never goes between have and the participle.
+t Someone ___ (eat) my sandwich! The box is empty. = has eaten ; 's eaten ; ate :: Someone → has. Americans may also say "ate".
+t We ___ (not / decide) yet. = haven't decided ; have not decided :: Not yet: up to now.
+f She has {went>gone} to the dentist. She'll be back at two. :: go → went → gone.
+f Have you {yet finished>finished yet}? :: "Yet" goes at the end.
+f He {have>has} just left. :: He → has.
+o I have never worked with such nice people. :: have + never + participle.
+o They have just moved into a new house. :: Just goes after have.
+d First date. You met online. So far, so good.
+- Have you ever tried online dating before? | *No, I've never done this before. | No, I never do this before. | No, I haven't never done this. :: Experience up to now, with one negative.
+- Brave! Have you ordered yet? | *Not yet. I've just sat down. | Not already. I just sit down. | No yet. I've just sit down. :: sit → sat → sat.
+- Have you been to this restaurant before? | *Yes, I've been here a few times. | Yes, I've gone here a few times. | Yes, I've been here last week. :: Visited and came back = been, and no finished time.
+- The dessert here is famous. | *I know. I've already looked at the menu. | I know. I've looked yet at the menu. | I know. I already have look at the menu. :: have + already + participle.
+
+=== b1-perfect-past | Present perfect or past simple? | I've seen it / I saw it last night | Tenses
+> Finished time takes the past simple. Time up to now takes the present perfect.
+# Is the time finished?
+With a finished time (*yesterday, last week, in 2019, ago*), only the *past simple* works. With unfinished time (*today, this week, so far*), use the *present perfect*.
+|Finished|Not finished|
+|I *saw* Kim last week.|I*'ve seen* Kim three times this week.|
+|We *met* in 2020.|We*'ve met* a lot of people so far.|
+! We've bought this car in 2021. >> We bought this car in 2021.
+? I ___ him two days ago. | *called | have called | have call :: "Ago" = finished time.
+# News first, details after
+We often open with the *present perfect* and then switch to the *past simple* for when, where and how.
++ "I*'ve passed* my driving test!" "Great! When *did* you *take* it?"
+? "I've sold my motorcycle." "Really? Who ___ it to?" | *did you sell | have you sell | do you sold :: Now you want the details.
+# Is the person or period over?
+For someone who is no longer alive, or a period that has ended, use the *past simple*.
++ Picasso *painted* thousands of pictures.
++ My grandmother *worked* here for 20 years. (She's retired now.)
++ I*'ve worked* here for 20 years. (I still do.)
+? My first boss, who died last year, ___ me everything. | *taught | has taught | has teach :: That period is over.
+%
+c- When ___ to this city? | *did you move | have you moved | you moved :: "When" asks about a finished time.
+c I ___ any sugar since January. | *haven't eaten | didn't eat | don't eat :: From January up to now.
+c The company ___ 200 people so far this year. | *has hired | hired since | hire :: The year isn't over.
+c We ___ a wonderful time at your wedding last month. | *had | have had | has :: Last month is finished.
+t She ___ (break) her arm last winter. = broke :: Finished time.
+t I ___ (read) four books so far this month. = have read ; 've read :: Unfinished time.
+t ___ (you / sleep) well last night? = Did you sleep :: Last night is over.
+f I {have started>started} this job in May. :: "In May" is a finished time.
+f How long {did you know>have you known} your best friend? :: You're still friends: up to now.
+f Shakespeare {has written>wrote} "Hamlet". :: That time is over.
+s Past simple: yesterday; two hours ago; in 2018; last summer; when I was ten || Present perfect: so far; since Monday; up to now; lately
+o I have lived in five different countries so far. :: "So far" = up to now.
+d Job interview. You really want this job.
+- I see you've worked in sales. | *Yes, I worked for a travel agency from 2018 to 2021. | Yes, I've worked for a travel agency from 2018 to 2021. | Yes, I work for a travel agency from 2018 to 2021. :: The period has ended.
+- And what do you do now? | *I run a small online store. I've had it for two years. | I run a small online store. I had it for two years. | I run a small online store. I have it for two years. :: Still true now: have had.
+- What's your biggest success so far? | *I've doubled our sales this year. | I double our sales this year. | I've double our sales this year. :: The year isn't finished.
+- Impressive. Why did you leave the agency? | *It closed in 2021. | It has closed in 2021. | It closes in 2021. :: "In 2021" → past simple.
+
+=== b1-for-since | How long: for, since and have been doing | I've been waiting for an hour | Tenses
+> It started in the past and it's still going on.
+# for or since?
+*for* + a period of time. *since* + the starting point.
+|for|since|
+|for ten minutes|since 8 o'clock|
+|for three years|since 2022|
+|for ages|since I was a kid|
+! I live here since 2020. >> I've lived here since 2020.
+? We've been married ___ six years. | *for | since | during :: Six years is a period.
+# Present perfect continuous
+*have / has been + -ing* puts the focus on an activity that *started earlier and continues*, or has just stopped.
++ I*'ve been learning* English since September.
++ Your eyes are red. *Have* you *been crying*?
+? Sorry I'm late. ___ long? | *Have you been waiting | Are you waiting | Did you waiting :: Started earlier, still in progress.
+# State verbs stay simple
+With *know, have, be, like* and other states, use *have known, have had, have been*, not -ing.
++ I*'ve known* her for ages.
++ How long *have* you *had* that cough?
+! I've been knowing him for years. >> I've known him for years.
+? They ___ this car since 2015. | *have had | have been having | have :: "Have" = own, a state.
+%
+c She's been on the phone ___ two hours! | *for | since | from :: A period of time.
+c It ___ all day. The streets are flooded. | *has been raining | is raining | rains :: Started earlier, still going on.
+c How long ___ Spanish? | *have you been studying | are you studying | do you study :: How long + up to now.
+c I haven't had a day off ___ Christmas. | *since | from | ago :: A starting point.
+t We ___ (know) each other since college. = have known ; 've known :: State verb: simple.
+t I'm exhausted. I ___ (clean) the house all morning. = have been cleaning ; 've been cleaning :: The activity explains the result.
+t He ___ (work) here for ten years, and he still loves it. = has worked ; has been working ; 's worked ; 's been working :: Both forms are fine with "work".
+f I {am waiting>have been waiting} here since noon. :: "Since" needs the present perfect.
+f She's been a doctor {since>for} twelve years. :: Twelve years is a period.
+f How long {do you have>have you had} this phone? :: Up to now: have had.
+s for: ten years; a long time; five minutes; ages; two weeks || since: Monday; 2019; lunchtime; we met; last June
+o They have been arguing since breakfast. :: have been + -ing + since.
+d At the doctor's. You don't feel great.
+- How long have you had this headache? | *I've had it since Tuesday. | I have it since Tuesday. | I've had it for Tuesday. :: Starting point: since.
+- Have you been sleeping well? | *Not really. I've been working late for weeks. | Not really. I work late since weeks. | Not really. I've been work late for weeks. :: have been + -ing, for + period.
+- How long have you been in this job? | *For about six months. | Since about six months. | About six months ago. :: Six months is a period.
+- And how much coffee do you drink? | *Too much. I've been drinking six cups a day lately. | Too much. I'm drinking six cups a day since lately. | Too much. I've been drunk six cups a day lately. :: "Lately" goes with have been doing.
+
+=== b1-past-perfect | Past perfect | The train had left | Tenses
+> The past before the past.
+# Earlier than another past event
+*had + past participle*. Use it when you're already talking about the past and want to go *further back*.
++ When we got to the station, the train *had left*. (It left first.)
++ I couldn't pay because I *had forgotten* my card.
+? She was nervous because she ___ before. | *had never flown | has never flown | never flies :: Before that moment in the past.
+# Order matters
+|Sentence|What happened first?|
+|When I arrived, they *left*.|I arrived, then they left.|
+|When I arrived, they *had left*.|They left, then I arrived.|
+! When I got home, someone ate my cake. (it was already gone) >> When I got home, someone had eaten my cake.
+? The house was a mess. Nobody ___ for weeks. | *had cleaned it | has cleaned it | cleans it :: Before the moment you saw it.
+# When you don't need it
+If the order is already clear (*before, after* or events in sequence), the past simple is fine.
++ I *locked* the door before I *left*.
++ He *finished* his coffee, *paid* and *walked* out.
+? He stood up, ___ the window and shouted at the pigeons. | *opened | had opened | has opened :: Events in a row: past simple.
+%
+c I recognized him immediately because we ___ before. | *had met | have met | meet :: Earlier than "recognized".
+c By the time the police came, the thief ___ . | *had escaped | has escaped | escapes :: By the time + past → past perfect.
+c I wasn't hungry because I ___ a huge lunch. | *'d had | have had | have :: had + had (participle).
+c We ___ the hotel already, so we couldn't get our money back. | *had paid for | pay for | have paid for :: Before that past moment.
+t The grass was wet. It ___ (rain) during the night. = had rained ; 'd rained ; had been raining :: Earlier than the wet grass.
+t I didn't laugh because I ___ (hear) the joke before. = had heard ; 'd heard :: Before that moment.
+t When she opened her bag, she saw that she ___ (not / bring) her passport. = hadn't brought ; had not brought :: Earlier in the past.
+f When we arrived, the movie {has>had} already started. :: Two past events: past perfect for the earlier one.
+f He was angry because I {have>had} lost his umbrella. :: Before he was angry.
+f I had never {saw>seen} so much snow before that winter. :: see → saw → seen.
+o They realized that they had taken the wrong road. :: had + participle for the earlier event.
+o The bank had closed by the time I got there. :: First it closed, then I got there.
+d The worst trip ever. A friend wants to know why you came home a day early.
+- What went wrong at the airport? | *I got there and realized I had left my passport at home. | I got there and realized I have left my passport at home. | I got there and realize I had left my passport at home. :: Leaving it came first.
+- Oh no! Did you catch the next flight? | *Yes, but my friends had already checked in without me. | Yes, but my friends have already checked in without me. | Yes, but my friends had already check in without me. :: Before you arrived.
+- And the hotel? | *It was awful. Nobody had cleaned the room. | It was awful. Nobody has cleaned the room. | It was awful. Nobody had clean the room. :: Before you got there.
+- Had you read the reviews? | *No, I hadn't, unfortunately. | No, I haven't, unfortunately. | No, I didn't had, unfortunately. :: Short answer with had.
+
+=== b1-used-to | used to | I used to smoke | Tenses
+> True for a long time in the past, but not now.
+# Past habits and states
+*used to + base verb*. It was a habit or a fact, and now it's over.
++ I *used to* smoke. (I don't anymore.)
++ There *used to* be a movie theater here.
+! I use to live in Rome when I was a student. >> I used to live in Rome when I was a student.
+? She ___ be shy, but now she sings in a band. | *used to | uses to | is used to :: A past state that changed.
+# Questions and negatives
+After *did* and *didn't*, write *use to* without the -d.
+|+|–|?|
+|I *used to* bike.|I *didn't use to* bike.|*Did* you *use to* bike?|
++ *Didn't* you *use to* have a beard?
+? ___ live in this building? | *Did you use to | Did you used | Were you use to :: did + use to.
+# used to or past simple?
+Used to is *only* for repeated actions or long situations. For one event, or when you say *how long* or *how many times*, use the past simple.
++ I *went* to Paris in 2015. (one event)
++ We *lived* there *for two years*.
+For habits in the present, say *I usually...*, not "I use to".
+?- I ___ in Berlin for three years. | *lived | used to live | use to live :: With "for three years", use the past simple.
+%
+c We ___ go camping every summer when I was little. | *used to | use to | are used to :: A past habit.
+c These days I ___ have breakfast at work. | *usually | used to | use to :: A present habit.
+c Did your parents ___ let you stay up late? | *use to | used to | using to :: After did: use to.
+c He ___ his leg three times as a child. | *broke | used to break | was used to break :: A number of times → past simple.
+t I ___ (not / like) olives, but now I love them. Use "used to". = didn't use to like ; did not use to like ; used not to like ; never used to like :: didn't use to + verb.
+t This hotel ___ (be) a prison. Use "used to". = used to be :: It isn't a prison now.
+f I used to {working>work} nights. :: used to + base verb.
+f {Do>Did} you use to wear glasses? :: The question is about the past.
+f Last night I {used to watch>watched} a great show. :: One event: past simple.
+o My father used to have a very old motorcycle. :: used to + base verb.
+o People didn't use to carry phones everywhere. :: didn't use to.
+d The class reunion. It's been twenty years. Someone recognizes you.
+- Is it really you? You look so different! | *I used to have really long hair. | I use to have really long hair. | I used to having really long hair. :: used to + base verb.
+- Right! And we sat together in math. | *Yes, you used to copy my homework. | Yes, you were used to copy my homework. | Yes, you using to copy my homework. :: A repeated past action.
+- Ha! Do you still play the guitar? | *No, but I usually sing in the shower. | No, but I use to sing in the shower. | No, but I used to singing in the shower. :: A present habit: usually.
+- Did you use to like Mr. Brown? | *Not at all. He gave me detention six times. | Not at all. He used to give me detention six times. | Not at all. He use give me detention six times. :: "Six times" → past simple.
+
+=== b1-future | will, going to or present continuous? | I'll help / I'm going to help | Tenses
+> Three ways to talk about the future, depending on when you decided.
+# will: deciding now
+*will + base verb* for a decision *at the moment of speaking*, an offer, a promise or a prediction you believe.
++ "The phone's ringing." "I*'ll get* it."
++ I *won't tell* anyone, I promise.
+! It's hot in here. I open the window. >> It's hot in here. I'll open the window.
+?- "I can't carry all these bags." "Wait, I ___ you." | *'ll help | 'm going to help | help :: An offer made now.
+# going to: already decided, or clear evidence
+*am / is / are going to* for an *intention* you already have, or when you can *see* that something is coming.
++ We*'re going to* paint the kitchen. We've already bought the paint.
++ Look at that sky! It*'s going to* rain.
+? Watch out! That ladder ___! | *is going to fall | will fall probably | falls :: You can see it coming.
+# Present continuous: arranged
+Use *am / is / are + -ing* with a future time when it's *arranged* with other people: tickets, bookings, meetings.
++ I*'m seeing* the dentist at four on Thursday.
++ They*'re getting* married in June.
+?- I can't come on Friday. I ___ dinner with Eva. We booked a table. | *'m having | 'll have | having :: It's already arranged.
+%
+c- "Why do you need a hammer?" "I ___ put up some shelves." | *'m going to | 'll | going to :: You already decided.
+c "We're out of milk." "OK, I ___ some on my way home." | *'ll get | get | got :: You decide now.
+c Don't worry. You ___ the exam. You've studied so hard. | *'ll pass | pass | are passing :: A prediction.
+c She ___ to Boston tomorrow morning. She has her ticket. | *'s flying | flies always | will flies :: Arranged.
+t Look at her face! She ___ (cry). Use "going to". = is going to cry ; 's going to cry :: Evidence now.
+t I promise I ___ (not / be) late. = won't be ; will not be :: A promise.
+t What time ___ (we / meet) the clients tomorrow? It's in your calendar. = are we meeting :: An arrangement.
+f I think it {is raining>will rain} next week. :: A prediction: will.
+f He'll {to call>call} you tonight. :: will + base verb, no "to".
+f We {going to>are going to} sell the car. :: Don't forget the verb be.
+o I am going to start running next month. :: be + going to + base verb.
+o Will you marry me or not? :: will + subject + base verb.
+d Planning the weekend. Your friend calls. You already have some plans.
+- Are you free on Saturday? | *No, I'm moving to my new apartment. | No, I move to my new apartment. | No, I'll moving to my new apartment. :: It's arranged.
+- Wow! Do you need help? | *Yes, please! I'm going to rent a van. | Yes, please! I going to rent a van. | Yes, please! I will renting a van. :: Already decided.
+- OK, I'll be there. What time? | *At nine. I'll make you breakfast. | At nine. I make you breakfast. | At nine. I'm make you breakfast. :: An offer made now.
+- Great. Have you seen the forecast? | *Yes, look at those clouds. It's going to pour. | Yes, look at those clouds. It pours. | Yes, look at those clouds. It will to pour. :: Evidence now.
+
+=== b1-time-clauses | when, if, as soon as, until | when I get home | Tenses
+> Talking about the future, but with a present tense in the when-part.
+# No will after when
+After *when, if, as soon as, before, after, until* and *while*, use the *present*, even for the future. Will goes in the other part.
++ I*'ll call* you when I *get* home.
++ We*'ll start* as soon as everyone *is* here.
+! I'll tell him when he will arrive. >> I'll tell him when he arrives.
+? As soon as I ___ the results, I'll text you. | *get | will get | got :: No will after "as soon as".
+# Finished first
+Use the *present perfect* to stress that one action must be *finished* first.
++ You can go out when you*'ve done* your homework.
++ I'll lend you the book after I*'ve read* it.
+? Don't open the oven until the cake ___ . | *has risen | will rise | rose :: The cake must finish rising first.
+# when or if?
+*when* = I'm sure it will happen. *if* = maybe.
++ *When* I get old, I want a house by the sea.
++ *If* I win the lottery, I'll buy one tomorrow.
+? ___ it rains tomorrow, we'll have the party inside. | *If | Until | While :: Rain is only possible.
+%
+c Wait here ___ I come back. | *until | while | if :: Up to that moment.
+c I'll do the dishes after this show ___ . | *ends | will end | ended :: Present after "after".
+c What will you do ___ they don't give you the job? | *if | whether | until :: It's not certain.
+c Turn off the lights before you ___ . | *leave | will leave | left :: Present after "before".
+t I'll be so happy when this week ___ (be) over. = is :: No will after "when".
+t We ___ (go) for a walk if it stops raining. = will go ; 'll go :: Will in the main part.
+t She'll call you as soon as she ___ (land). = lands ; has landed ; 's landed :: Present or present perfect.
+f If you {will see>see} Dan, say hi. :: No will after "if".
+f I'll wait until you {will be>are} ready. :: Present after "until".
+f When I {will retire>retire}, I'm going to travel. :: No will after "when".
+o I will give you the money when I get paid. :: Will in one half, present in the other.
+o Call me as soon as you find your keys. :: Present after "as soon as".
+d The nervous traveler. Your mother is flying alone for the first time.
+- What do I do first? | *When you get to the airport, look for the check-in desk. | When you will get to the airport, look for the check-in desk. | When you got to the airport, look for the check-in desk. :: Present after "when".
+- And if my bag is too heavy? | *If it's too heavy, you'll pay extra. | If it will be too heavy, you'll pay extra. | When it's too heavy, you pay yesterday. :: If + present, will.
+- Will you be there at the other end? | *Yes, I'll wait until you come out. | Yes, I'll wait until you will come out. | Yes, I wait until you came out. :: Present after "until".
+- And when can I call you? | *As soon as you've landed. | As soon as you'll land. | As soon as you landing. :: Finished first: have landed.
+
+=== b1-can | can, could and be able to | I could swim at five | Modals
+> Ability now, ability then, and what you managed to do.
+# can and be able to
+Use *can* for ability and possibility now. *Can* has no other forms, so elsewhere use *be able to*.
+|Form|Example|
+|after will|You*'ll be able to* see the sea.|
+|after to|I'd like *to be able to* cook.|
+|present perfect|I *haven't been able to* sleep.|
+! I will can come tomorrow. >> I will be able to come tomorrow.
+? One day people ___ live on Mars. | *will be able to | will can | can to :: Two modals can't stand together.
+# could: general ability in the past
+*could* = had the ability in general.
++ My grandmother *could* speak four languages.
++ I *couldn't* find my phone anywhere.
+? When he was three, Leo ___ already read. | *could | can | was able :: A general past ability.
+# was able to: managed it once
+For *one specific success* in the past, use *was / were able to* or *managed to*, not could. In the negative, *couldn't* is always fine.
++ The fire spread fast, but everyone *was able to* escape.
++ We *managed to* get the last two tickets.
+! The door was locked, but finally I could open it. >> The door was locked, but finally I was able to open it.
+? The traffic was terrible, but we ___ get there on time. | *managed to | could to | can :: One specific success.
+%
+c I'm sorry, but I ___ come to your party on Friday. | *can't | can't to | don't can :: can't + base verb.
+c She used to ___ stand on her head. | *be able to | can | could :: After "to", use be able to.
+c I looked everywhere, but I ___ find my glasses. | *couldn't | can't | wasn't able :: Past, negative.
+c Have you ___ contact the owner yet? | *been able to | could | can :: After have: been able to.
+t I haven't ___ (able) to taste anything since I got sick. = been able :: have been able to.
+t After six months of lessons, you will ___ (able) to have a real conversation. = be able :: will be able to.
+f He can {to play>play} the drums. :: can + base verb.
+f I {didn't can>couldn't} hear the speaker from the back row. :: The past of can't is couldn't.
+f The burglar {was able>was able to} climb through the window. :: Don't lose "to".
+o We managed to fix the car by ourselves. :: managed to + base verb.
+o You will be able to see the whole city from up there. :: will be able to.
+d Locked out. It's midnight, and you're standing outside your building.
+- Hello, FastKeys. What's the problem? | *I can't get into my apartment. | I don't can get into my apartment. | I can't to get into my apartment. :: can't + base verb.
+- Have you tried your neighbors? | *Yes, but I haven't been able to wake anyone up. | Yes, but I haven't could wake anyone up. | Yes, but I haven't can wake anyone up. :: have been able to.
+- Someone will be there in an hour. | *An hour? Can't you come sooner? | An hour? Don't you can come sooner? | An hour? Not can you come sooner? :: Negative question with can't.
+- Wait. Isn't your kitchen window open? | *Good idea! I managed to climb in once before. | Good idea! I can climbed in once before. | Good idea! I managed climb in once before. :: One success: managed to.
+
+=== b1-must | must, have to, don't have to | You mustn't / you don't have to | Modals
+> "Not necessary" and "forbidden" are very different things.
+# Necessary: have to and must
+*have to* is the everyday choice. *must* sounds stronger or more formal: rules, signs, strong advice.
++ I *have to* get up at five tomorrow.
++ Passengers *must* wear a seat belt.
+Questions use *do*: *Do you have to* wear a tie?
+! She have to work on Sunday. >> She has to work on Sunday.
+? My brother ___ take the train because his car broke down. | *has to | have to | must to :: He → has to.
+# mustn't or don't have to?
+|mustn't / can't|don't have to|
+|It's *forbidden*. Don't do it!|It's *not necessary*. It's your choice.|
+|You *mustn't* touch that wire.|You *don't have to* come with us.|
+In American English, *can't* is more common than mustn't for "forbidden".
+?- Relax! The meeting is at ten, so you ___ hurry. | *don't have to | mustn't | haven't to :: Not necessary.
+# Other times
+*must* has no past or future. Use *had to* and *will have to*.
++ I *had to* wait for two hours.
++ You*'ll have to* find a new roommate.
+! I must leave early yesterday. >> I had to leave early yesterday.
+? We missed the last bus, so we ___ walk home. | *had to | must | have to :: The past of both must and have to.
+%
+c- It's a secret. You ___ tell anyone. | *mustn't | don't have to | haven't to :: Forbidden.
+c- The museum is free, so we ___ buy tickets. | *don't have to | mustn't | must not :: Not necessary.
+c ___ wear a uniform at your job? | *Do you have to | Have you to | Must you to :: Question with do.
+c If the baby wakes up, someone will ___ feed her. | *have to | must | has to :: will + have to.
+t Yesterday I ___ (have to) pay for everyone's lunch. = had to :: Past: had to.
+t She ___ (not / have to) work tomorrow. It's a holiday. = doesn't have to ; does not have to :: She → doesn't have to.
+f You don't have {pay>to pay} now. You can pay later. :: have to + verb.
+f I {must to>must} finish this report today. :: must + base verb.
+f He {don't have to>doesn't have to} shave for work. :: He → doesn't.
+o You will have to show your passport at the border. :: will have to.
+o Did you have to wait very long? :: Past question with did.
+d Airport security. You're in a hurry. The officer isn't.
+- Please take off your belt. | *Do I have to take off my shoes too? | Have I to take off my shoes too? | Must I to take off my shoes too? :: Do I have to...?
+- No, not today. | *Great, so I don't have to take them off. | Great, so I mustn't take them off. | Great, so I haven't take them off. :: Not necessary.
+- But you can't take this water with you. | *Oh, I forgot. You mustn't carry liquids. | Oh, I forgot. You don't have to carry liquids. | Oh, I forgot. You must carry liquids. :: Forbidden.
+- Did you pack this bag yourself? | *Yes. I had to pack it at 4 a.m. | Yes. I must pack it at 4 a.m. | Yes. I had pack it at 4 a.m. :: Past necessity: had to.
+
+=== b1-should | should, had better, ought to | You should see a doctor | Modals
+> Advice, from friendly to "do it or else".
+# should: friendly advice
+*should + base verb* for advice and opinions. *ought to* means the same, but it's less common.
++ You *should* get some sleep.
++ They *shouldn't* drive so fast.
+Often with *I think*: *I don't think you should* quit.
+! You should to call her. >> You should call her.
+? You look pale. I think you ___ down. | *should lie | should to lie | should lying :: should + base verb.
+# had better: do it, or there'll be a problem
+*had better ('d better) + base verb*. It's a warning about one situation, and the form never changes.
++ We*'d better* leave now, or we'll miss the train.
++ You*'d better not* tell your mother about this.
+! You better to go now. >> You'd better go now.
+? It's getting dark. We ___ stop and find a hotel. | *'d better | 've better | 'd better to :: had better + base verb.
+# should for "probably"
+*should* also means "I expect so".
++ The package *should* be here by Friday.
++ It *shouldn't* take long.
+? I sent the money this morning, so you ___ have it by tonight. | *should | must to | had better to :: An expectation.
+%
+c You ___ eat so much sugar before bed. | *shouldn't | don't should | should to not :: should + not.
+c We'd better ___ late. The boss is in a bad mood. | *not be | don't be | not to be :: had better not + base verb.
+c ___ I wear a suit to the interview? | *Should | Do I should | Ought :: Asking for advice.
+c Do you think I ___ invite my ex to the wedding? | *should | should to | had :: think + should.
+t You ought ___ (apologize) to your sister. = to apologize :: ought + to.
+t We'd better ___ (check) the address again. = check :: had better + base verb.
+f You {don't should>shouldn't} believe everything online. :: Modal + not.
+f You'd better {to take>take} an umbrella. :: No "to" after had better.
+f She should {goes>go} to bed earlier. :: Base verb for everyone.
+o I don't think you should send that email. :: "I don't think you should" sounds more natural than "I think you shouldn't".
+o You had better not touch that dog. :: had better not + verb.
+d The friend with a problem. Your friend dropped his phone in the toilet.
+- Help! What should I do? | *You should turn it off right away. | You should to turn it off right away. | You should turning it off right away. :: should + base verb.
+- OK. And then? | *You'd better not charge it for a day. | You'd better don't charge it for a day. | You'd not better charge it for a day. :: had better not.
+- Will it work again? | *It should be fine by tomorrow. | It should to be fine by tomorrow. | It should being fine by tomorrow. :: Expectation.
+- Do you think I should put it in rice? | *No, I don't think you should do that. | No, I think you should no do that. | No, you ought not do to that. :: I don't think you should...
+
+=== b1-may-might | may, might, could | It might rain | Modals
+> When you're not 100% sure.
+# Perhaps now or later
+*may, might* and *could + base verb* all mean "it's possible".
++ Take a coat. It *might* get cold.
++ She *may* be at the gym.
++ This *could* be the start of something big.
+! Maybe it might rains. >> It might rain.
+? Don't throw that away. We ___ it one day. | *might need | might to need | might needs :: might + base verb.
+# Negative: may not, might not
+*may not* and *might not* mean "perhaps not". *couldn't* and *can't* mean "impossible", so they're different.
+|Perhaps not|Impossible|
+|He *might not* know.|He *can't* know. Nobody told him.|
+? I ___ go to the party. I haven't decided yet. | *might not | might don't | can not to :: Not decided = perhaps not.
+# may be or maybe?
+*may be* = modal + verb. *maybe* = perhaps, usually first in the sentence.
++ He *may be* late. = *Maybe* he's late.
++ They *might be waiting* for us outside. (in progress now)
+! She maybe at home. >> She may be at home.
+? ___ we should ask someone for directions. | *Maybe | May be | Might :: "Maybe" = perhaps.
+%
+c "Where's Anna?" "I'm not sure. She ___ in the garden." | *might be | might | maybe :: might + be.
+c Take some cash. The café ___ accept cards. | *might not | might doesn't | mightn't to :: Perhaps it doesn't.
+c Be careful with that knife. You ___ cut yourself. | *could | could to | can to :: A possible danger.
+c ___ I'll take a day off tomorrow. | *Maybe | May be | May :: Perhaps.
+t I ___ (may / not / be) able to help you this week. = may not be :: may not + be.
+t He isn't answering. He might ___ (drive) right now. = be driving :: In progress now: might be + -ing.
+f It might {to be>be} a good idea to call first. :: No "to" after might.
+f They {maybe>may be} on vacation. :: A verb is needed here.
+f The plan {mights>might} work. :: No -s on modals.
+o There might be some milk in the fridge. :: there might be.
+o We may not have enough time for dessert. :: may not + base verb.
+d A strange noise. It's 2 a.m. You and your roommate hear something.
+- What was that? | *It might be the wind. | It might the wind. | It maybe the wind. :: might + be.
+- The wind doesn't open doors! | *Then it could be the cat. | Then it could the cat. | Then it could to be the cat. :: could + be.
+- We don't have a cat. | *Well, it may be the neighbors' cat. | Well, it maybe the neighbors' cat. | Well, it may is the neighbors' cat. :: may + be.
+- Should we go and look? | *You go. I might stay here. | You go. I might to stay here. | You go. I might staying here. :: might + base verb.
+
+=== b1-cond-01 | Zero and first conditional | If it rains, we'll stay | Conditionals
+> What always happens, and what will probably happen.
+# Zero: always true
+*if + present, present*. Use it for facts, rules and habits. *when* gives the same meaning.
++ If you *heat* ice, it *melts*.
++ If I *drink* coffee at night, I *don't sleep*.
+? Plants die if they ___ enough water. | *don't get | won't get | didn't get :: A general truth: present + present.
+# First: a real possibility
+*if + present, will + verb*. It's about one possible future situation.
++ If you *miss* the bus, I*'ll drive* you.
++ She *won't come* if you *don't invite* her.
+! If it will rain, we'll stay home. >> If it rains, we'll stay home.
+? If they offer me the job, I ___ it. | *'ll take | take always | would took :: A possible future.
+# Other verbs in the main part
+You can use *can, might, should* or an *imperative* instead of will.
++ If you *finish* early, you *can go* home.
++ If you *see* smoke, *call* 911.
+When *if* comes first, put a comma after the if-part.
+? If you're hungry, ___ something from the fridge. | *take | will take | took :: Imperative.
+%
+c If I ___ too much, I always get a headache. | *work | will work | worked :: Always true.
+c What will you do if you ___ the exam? | *don't pass | won't pass | not pass :: Present after "if".
+c If you touch that plate, you ___ yourself. | *'ll burn | burned | would burn :: A warning about now.
+c She'll be furious if she ___ out. | *finds | will find | found :: Present after "if".
+t If the store ___ (be) closed, I'll try the gas station. = is ; 's :: Present after "if".
+t If you don't hurry, we ___ (miss) the beginning. = will miss ; 'll miss :: Result: will.
+t Water ___ (freeze) if the temperature drops below zero Celsius. = freezes :: A fact.
+f If you {will press>press} this button, the machine stops. :: Present in both parts.
+f I'll be surprised if he {will remember>remembers} my birthday. :: Present after "if".
+f If she {don't>doesn't} answer, leave a message. :: She → doesn't.
+o If you help me now, I will cook dinner tonight. :: if + present, will.
+o You can stay with us if the hotel is full. :: "Can" in the main part.
+d Negotiating with a teenager. Your son wants to go to a concert.
+- Can I go? Please! | *If you clean your room, I'll think about it. | If you will clean your room, I'll think about it. | If you clean your room, I thought about it. :: if + present, will.
+- And if I clean the whole house? | *If you do that, I'll buy the ticket myself. | If you'll do that, I'll buy the ticket myself. | If you do that, I buying the ticket myself. :: if + present, will.
+- Deal! What if it ends late? | *If it ends after eleven, call me. | If it'll end after eleven, call me. | If it ends after eleven, you calling me. :: Imperative in the main part.
+- What if my phone dies? | *If your phone dies, you won't go anywhere for a month. | If your phone will die, you won't go anywhere for a month. | If your phone dies, you don't will go anywhere for a month. :: if + present, won't.
+
+=== b1-cond-2 | Second conditional | If I had more time... | Conditionals
+> Imaginary now, unlikely later.
+# Imagine it
+*if + past simple, would + verb*. The past form doesn't mean the past. It means *not real*.
++ If I *had* more money, I*'d travel* more. (I don't have it.)
++ I *wouldn't live* there if you *paid* me.
+! If I would have a car, I'd drive to work. >> If I had a car, I'd drive to work.
+? If I ___ the answer, I'd tell you. | *knew | know | would know :: Unreal now: past form.
+# If I were you
+With *be*, use *were* for everyone, especially in advice. *Was* is common in informal speech.
++ If I *were* you, I*'d apologize*.
++ If she *were* taller, she*'d be* a model.
+? If I ___ you, I wouldn't sign that. | *were | am | would be :: Fixed advice phrase.
+# First or second?
+|First: real chance|Second: imaginary|
+|If I *get* the job, I*'ll move*.|If I *got* the job, I*'d move*.|
+|(I had the interview.)|(I haven't even applied.)|
+? What ___ if you saw a ghost? | *would you do | will you do | did you do :: An imaginary situation.
+%
+c If we ___ a bigger kitchen, we could have dinner parties. | *had | have | would have :: Unreal now.
+c He'd be healthier if he ___ smoking. | *stopped | stops | would stop :: Past form after "if".
+c I ___ that job even if they doubled the salary. | *wouldn't take | don't take | didn't take :: would in the main part.
+c If dogs could talk, what ___ they say? | *would | will | do :: Imaginary.
+t If I ___ (win) a million dollars, I'd still come to work. Maybe. = won :: Past form after "if".
+t If you lived closer, we ___ (see) each other more often. = would see ; 'd see ; could see :: would + base verb.
+t Where would you go if you ___ (can) go anywhere? = could :: can → could.
+f If I {would be>were} rich, I'd buy an island. :: No would after "if".
+f If she {has>had} time, she would help us. :: would → past form after "if".
+f I'd {to call>call} him if I had his number. :: would + base verb.
+o If I were you, I would talk to a lawyer. :: Advice.
+o Life would be boring if everyone agreed. :: would + if + past.
+d Coffee break questions. Your colleague loves "what if" games.
+- What would you do if you won the lottery? | *I'd quit tomorrow. | I'll quit tomorrow. | I quitted tomorrow. :: Imaginary result: would.
+- Really? You wouldn't miss us? | *If I had a private island, I wouldn't miss anyone. | If I would have a private island, I wouldn't miss anyone. | If I have a private island, I wouldn't miss anyone. :: if + past.
+- Ouch! Would you share the money? | *If you were nicer, I might. | If you are nicer, I might. | If you would be nicer, I might. :: "Might" can replace would.
+- I need advice. The boss wants me to work Sunday. | *If I were you, I'd say no. | If I am you, I'd say no. | If I were you, I'll say no. :: If I were you, I'd...
+
+=== b1-passive | The passive | It was made in Italy | Passive
+> When what happens matters more than who does it.
+# How to build it
+*be + past participle*. The tense is in *be*.
+|Tense|Active|Passive|
+|present simple|They *make* it here.|It *is made* here.|
+|past simple|They *made* it in 1990.|It *was made* in 1990.|
+|with modals|You *can* order it.|It *can be ordered*.|
+! This house built in 1890. >> This house was built in 1890.
+? These phones ___ in Vietnam. | *are made | made | are making :: Present: are + participle.
+# Why use it?
+Use it when the doer is *unknown, obvious or not important*.
++ My bike *was stolen* last night. (I don't know who did it.)
++ The trash *is collected* on Mondays.
+? A man ___ by the police last night. | *was arrested | arrested | is arrest :: The focus is on the man.
+# by + the doer
+Add *by* only when the doer is interesting or new.
++ "Yesterday" *was written by* Paul McCartney.
+Some verbs, like *happen, arrive, die* and *appear*, have no passive.
+! The accident was happened at noon. >> The accident happened at noon.
+? The telephone was invented ___ Alexander Graham Bell. | *by | from | with :: by + the doer.
+%
+c Dinner ___ from six to ten every evening. | *is served | serves | is serving :: The guests get it; someone else serves it.
+c The letters ___ yesterday, so you should get them soon. | *were sent | was sent | sent :: Letters → were.
+c How many people ___ in the accident? | *were hurt | hurt were | did hurt :: Passive question.
+c This form must ___ in black ink. | *be filled out | filled out | is filled out :: modal + be + participle.
+t English ___ (speak) all over the world. = is spoken :: Present passive.
+t The window ___ (break) by a football last week. = was broken :: Past passive.
+t The bridge ___ (not / build) until 1932. = wasn't built ; was not built :: Past passive, negative.
+f We {didn't invited>weren't invited} to the wedding. :: be + not + participle.
+f My wallet was {stole>stolen} on the subway. :: steal → stole → stolen.
+f The show {was appeared>appeared} on TV in the 90s. :: "Appear" has no passive.
+o The meeting was canceled because of the snow. :: was + participle.
+o Where are these shoes made? :: Question: be before the subject.
+d The hotel complaint. Nothing is right in your room.
+- Good evening. How can I help? | *My room wasn't cleaned today. | My room didn't cleaned today. | My room isn't clean by today. :: Past passive, negative.
+- I'm so sorry. Anything else? | *Yes, the window is broken. | Yes, the window is broke. | Yes, the window breaks by itself was. :: be + broken.
+- Oh dear. And the breakfast? | *I was told it was included. | I told it was included. | I was tell it was included. :: Someone told me = I was told.
+- Let me check. When did you book? | *The room was booked in March by my wife. | The room booked in March by my wife. | The room was booked in March from my wife. :: by + the doer.
+
+=== b1-reported | Reported speech | She said she was tired | Reporting
+> Telling someone what another person said.
+# One step back
+After *said* or *told*, verbs usually move *one step into the past*.
+|Direct|Reported|
+|"I *am* tired."|She said she *was* tired.|
+|"I *work* here."|He said he *worked* there.|
+|"I*'ve finished*."|She said she *had finished*.|
+|"I*'ll* call you."|He said he *would* call me.|
+|"I *can't* swim."|She said she *couldn't* swim.|
+? "I don't like cats." → He said he ___ cats. | *didn't like | don't like | not liked :: don't → didn't.
+# say or tell?
+*tell + person*. *say* without a person, or *say to* someone.
++ She *told me* (that) she was busy.
++ She *said* (that) she was busy.
+! He said me the truth. >> He told me the truth.
+? Dan ___ me that he was moving to Peru. | *told | said | talked :: There's a person right after it.
+# Still true? People and time
+If it's *still true*, you can keep the present. Remember to change *I, my, here, tomorrow* and so on when the situation is different.
++ He said the store *opens* at nine. (It still does.)
++ "I'll see you *tomorrow*." → She said she'd see me *the next day*.
+? "I'll help you tomorrow." → Last week he said he ___ me the next day. | *would help | will help | helps :: will → would.
+%
+c "I'm leaving." → She said she ___ . | *was leaving | is leave | has leaving :: am → was.
+c The mechanic ___ that the car was ready. | *said | told | said me :: No person after it: said.
+c "We've lost the keys." → They told us they ___ the keys. | *had lost | have lose | would lose :: have lost → had lost.
+c "I can fix it." → He promised that he ___ fix it. | *could | cans | was able :: can → could.
+t "I love this city." → She said that she ___ (love) this city. = loved ; loves :: One step back, or the present if it's still true.
+t "I won't be late." → He told me he ___ (not / be) late. = wouldn't be ; would not be :: will → would.
+f She {said>told} me that she was sick. :: tell + person.
+f He told {to me>me} that he had a problem. :: tell someone, no "to".
+f They said they {will>would} call back, but they never did. :: will → would.
+o She told me that she had never been abroad. :: have been → had been.
+o He said he would pay me back on Friday. :: will → would.
+d Office gossip. You were in the meeting. Your colleague wasn't.
+- So, what did the boss say? | *She said we were working too slowly. | She said us we were working too slowly. | She told we were working too slowly. :: said, no person.
+- Oh no. About the bonus? | *She told us we would get it in December. | She told us we will got it in December. | She said us we would get it in December. :: tell + person; will → would.
+- December?! And the new printer? | *She said she had already ordered it. | She said she have already ordered it. | She told she had already ordered it. :: have ordered → had ordered.
+- Did anyone complain? | *Tom said he couldn't work without a printer. | Tom said he can't to work without a printer. | Tom told he couldn't work without a printer. :: can't → couldn't.
+
+=== b1-rep-questions | Reported questions and requests | She asked where I lived | Reporting
+> In a reported question, the question word order disappears.
+# Asking about something
+After *asked*, use *normal word order*: subject + verb. No *do, does, did* and no question mark.
+|Direct|Reported|
+|"Where *do you live*?"|She asked where I *lived*.|
+|"What time *is it*?"|He asked what time *it was*.|
+! He asked me where did I work. >> He asked me where I worked.
+? "Where is the station?" → A man asked me where ___ . | *the station was | was the station | is the station :: Subject before verb.
+# Yes / no questions: if
+When there's no question word, add *if* (or *whether*).
++ "Are you married?" → She asked *if* I was married.
++ "Did you call?" → He wanted to know *if* I had called.
+? "Do you speak French?" → They asked me ___ French. | *if I spoke | did I speak | that I spoke :: if + normal word order.
+# Orders and requests: to
+Use *tell / ask + person + (not) to + verb*.
++ "Sit down." → He *told me to sit* down.
++ "Please don't smoke." → She *asked us not to smoke*.
+! She told me don't worry. >> She told me not to worry.
+? "Turn left." → The app told me ___ left. | *to turn | turn | that turn :: tell + person + to.
+%
+c He asked me how old ___ . | *I was | was I | am I :: Subject before verb.
+c She asked ___ I wanted some tea. | *if | that | do :: Yes / no question → if.
+c The doctor told him ___ drinking. | *to stop | stop | stopping :: tell + person + to.
+c The guard asked us ___ touch the paintings. | *not to | to don't | don't :: Negative request.
+t "What do you want?" → She asked me what I ___ (want). = wanted :: No "did", past form.
+t "Can you wait?" → He asked if I ___ (can) wait. = could :: can → could.
+t "Don't be late." → My boss told me ___ (not / be) late. = not to be :: tell + person + not to.
+f I asked him where {was he going>he was going}. :: Subject before verb.
+f She asked me {that I liked>if I liked} jazz. :: Yes / no question: if.
+f They told us {don't>not to} park there. :: not to + verb.
+o He asked me if I had any children. :: asked + if + subject + verb.
+o The teacher told us not to use our phones. :: told + person + not to.
+d The police interview. An officer talked to your neighbor. Now you want every detail.
+- They asked me so many questions! | *Did they ask where you were last night? | Did they ask where were you last night? | Did they ask where did you be last night? :: Subject before verb.
+- Yes! And about your car. | *What? Did they ask if it was mine? | What? Did they ask was it mine? | What? Did they ask that it was mine? :: Yes / no question: if.
+- They did. I didn't know what to say. | *I told you not to say anything! | I told you don't say anything! | I said you not to say anything! :: tell + person + not to.
+- Relax. They only wanted to know who had won a prize. | *A prize? Did they tell you to call me? | A prize? Did they tell you call me? | A prize? Did they say you to call me? :: tell + person + to.
+
+=== b1-questions | Questions and question tags | You're coming, aren't you? | Reporting
+> Word order, who-questions and the little question at the end.
+# Subject or object?
+When *who, what* or *which* is the *subject*, don't use do / does / did.
+|Subject question|Object question|
+|Who *called* you? (Somebody called you.)|Who *did* you *call*? (You called somebody.)|
+|What *happened*?|What *did* you *do*?|
+! Who did tell you that? >> Who told you that?
+? Who ___ this window? | *broke | did break | did broke :: Somebody broke it: "who" is the subject.
+# Prepositions go to the end
++ Who are you talking *to*?
++ What are you waiting *for*?
++ Where is she *from*?
+? What kind of music ___ ? | *do you listen to | you listen to | do you listen :: listen to something.
+# Question tags
+*Positive sentence → negative tag. Negative sentence → positive tag.* Repeat the auxiliary, or use do / does / did.
++ It*'s* cold today, *isn't it*?
++ You *don't* smoke, *do you*?
++ She *left* early, *didn't she*?
+Special: *I'm late, aren't I?* and *Let's go, shall we?*
+? You've met my wife, ___? | *haven't you | hasn't she | didn't you :: have met → haven't you.
+%
+c What ___ to your arm? | *happened | did happen | was happened :: "What" is the subject.
+c Who ___ invite to the wedding? | *did you | you did | you :: Object question: did + subject + verb.
+c They can't hear us, ___? | *can they | can't they | do they :: Negative → positive tag.
+c Your brother works here, ___? | *doesn't he | isn't he | don't he :: works → doesn't he.
+t How many people ___ (come) to your last party? = came :: Subject question: no "did".
+t You didn't like it, ___ you? = did :: Negative → positive tag.
+t Let's order a pizza, ___ we? = shall :: Fixed tag for "let's".
+f Who {does live>lives} next door? :: Subject question.
+f Where {you bought>did you buy} those boots? :: Object question needs did.
+f It's a beautiful day, {is not>isn't} it? :: Contracted negative tag.
+o What are you looking for? :: The preposition goes to the end.
+o Which team won the game last night? :: Subject question: no "did".
+d Elevator small talk. You're stuck between floors with a stranger.
+- This elevator is always slow, isn't it? | *Yes, and it stopped yesterday too, didn't it? | Yes, and it stopped yesterday too, wasn't it? | Yes, and it stopped yesterday too, hasn't it? :: stopped → didn't it.
+- It did. Have you pressed the red button? | *Yes. Who answers when you press it? | Yes. Who does answer when you press it? | Yes. Who answer when you press it? :: "Who" is the subject.
+- Nobody, I think. You're not afraid, are you? | *Me? No. What are you thinking about? | Me? No. About what you are thinking? | Me? No. What do you thinking about? :: Preposition at the end.
+- Snacks. I'm really hungry. | *We should share your cookies, shouldn't we? | We should share your cookies, don't we? | We should share your cookies, isn't it? :: should → shouldn't we.
+
+=== b1-so-do-i | So do I, neither do I | Me too, in good grammar | Reporting
+> Agreeing and disagreeing without repeating everything.
+# So... for positive, neither... for negative
+*So / Neither + auxiliary + subject*. The auxiliary matches the first sentence.
+|They say|You agree|
+|I*'m* tired.|*So am* I.|
+|I *love* cheese.|*So do* I.|
+|I *can't* swim.|*Neither can* I.|
+|I *didn't* go.|*Neither did* I.|
+! I like it. — So I do. >> I like it. — So do I.
+? "I have three sisters." "Really? So ___ I!" | *do | have | am :: have (main verb) → do.
+# I do! I don't!
+To say it's different for you, stress the subject and the auxiliary.
++ "I'm not cold." "*I am*!"
++ "I love Mondays." "*I don't*."
+? "I haven't seen that show." "___ . It's great." | *I have | So have I | Neither have I :: It's different for you.
+# I think so, I hope not
+*think, hope, guess, be afraid + so* replace a whole sentence.
+|Yes|No|
+|I think *so*|I *don't think so*|
+|I hope *so*|I *hope not*|
+|I guess *so*|I *guess not*|
+? "Is it going to rain?" "I ___. We're having a picnic." | *hope not | don't hope so | hope no :: hope → I hope not.
+%
+c "I went to bed late." "So ___ I." | *did | do | was :: went → did.
+c "I don't eat meat." "___ do I." | *Neither | So | Either :: Agreeing with a negative.
+c "My phone is almost dead." "So ___ mine." | *is | does | has :: is → is.
+c "Is the bank open today?" "I think ___ ." | *so | it | yes :: I think so.
+t "I've never been to Asia." "Neither ___ I." = have :: have been → have.
+t "She'll be there." "So ___ I." = will :: will → will.
+t "I'm not ready." "Neither ___ I." = am :: am → am.
+f "I'm hungry." "So {do>am} I." :: be → be.
+f "I can't dance." "Neither {can't>can} I." :: Neither is already negative.
+f "Will she be angry?" "I {hope no>hope not}." :: I hope not.
+o Neither of us liked the movie, and neither did Tom. :: neither + did + subject.
+d Speed dating. You have three minutes to find something in common.
+- I love traveling. | *So do I! | So I do! | So am I! :: love → do.
+- I've never been on a ship, though. | *Neither have I. | Neither did I. | So haven't I. :: have been → have.
+- And I can't stand loud restaurants. | *I can. I love the noise. | So can't I. I hate them. | Neither do I. I hate them. :: It's different for you: I can.
+- Hmm. Is there a second date for us? | *I hope so! | I hope it! | I'm hoping yes! :: I hope so.
+
+=== b1-ing-to | Verb + -ing or to | enjoy doing, want to do | Verb patterns
+> The first verb decides the form of the second.
+# Verbs + -ing
+*enjoy, finish, stop, avoid, mind, suggest, keep, give up, imagine, practice* take *-ing*.
++ I *enjoy cooking* for friends.
++ Do you *mind waiting* a minute?
+! I enjoy to dance. >> I enjoy dancing.
+? Could you please stop ___ that noise? | *making | to make | make :: stop + -ing = don't continue.
+# Verbs + to
+*want, decide, hope, plan, promise, offer, agree, refuse, learn, forget, need* take *to*. Say *not* before to.
++ We *decided to stay* home.
++ He *promised not to be* late.
+? She refused ___ the bill. | *to pay | paying | pay :: refuse + to.
+# Both, and after prepositions
+*like, love, hate, start, begin, continue* take both with little difference. But *would like / would love* take only *to*.
+After a *preposition*, always use *-ing*.
++ I love *reading* / *to read* in bed.
++ I'd love *to meet* her.
++ Thanks *for helping* me.
+! I'm good at to cook. >> I'm good at cooking.
+? I'm really interested in ___ more about it. | *learning | to learn | learn :: Preposition + -ing.
+%
+c Have you finished ___ your room yet? | *painting | to paint | paint :: finish + -ing.
+c They offered ___ me a ride home. | *to give | giving | give :: offer + to.
+c I'd like ___ a table for two, please. | *to reserve | reserving | reserve :: would like + to.
+c He left without ___ goodbye. | *saying | to say | say :: Preposition + -ing.
+t I can't imagine ___ (live) without music. = living :: imagine + -ing.
+t We hope ___ (see) you again soon. = to see :: hope + to.
+t She decided ___ (not / buy) the dress. = not to buy :: not + to + verb.
+f He suggested {to take>taking} a taxi. :: suggest + -ing.
+f I'm tired of {listen>listening} to your excuses. :: Preposition + -ing.
+f They agreed {helping>to help} us move. :: agree + to.
+s + -ing: enjoy; avoid; finish; suggest; give up || + to: want; decide; promise; refuse; hope
+o Would you mind closing the window? :: mind + -ing.
+o She promised not to tell anyone. :: not + to + verb.
+d The gym salesman. You only wanted to ask about the price.
+- Welcome! Are you planning to join today? | *I'm thinking about joining. | I'm thinking about to join. | I'm thinking about join. :: Preposition + -ing.
+- What do you like doing? | *I enjoy sitting, mostly. | I enjoy to sit, mostly. | I enjoy sit, mostly. :: enjoy + -ing.
+- Ha! Would you like to try a class for free? | *I'd love to try one. | I'd love trying one. | I'd love try one. :: would love + to.
+- It starts at six in the morning. | *Then I've decided to keep sleeping. | Then I've decided keeping to sleep. | Then I've decided to keep to sleep. :: decide + to, keep + -ing.
+
+=== b1-want-sb | want you to, let me, to or for | She made me laugh | Verb patterns
+> Getting people to do things, and saying why.
+# want / ask / tell somebody to do
+*verb + person + to + verb*: want, would like, ask, tell, expect, help, teach, allow, invite.
++ I *want you to* listen.
++ My parents *taught me to* be polite.
+! I want that you help me. >> I want you to help me.
+? Do you want ___ with you? | *me to come | that I come | me come :: want + person + to.
+# make and let: no to
+*make / let + person + base verb*.
+|Verb|Meaning|Example|
+|*make*|force or cause|He *made me wait*.|
+|*let*|allow|She *let me go* home.|
+With *help*, both are fine: *help me carry* / *help me to carry*.
+? This song always ___ . | *makes me cry | makes me to cry | makes me crying :: make + person + base verb.
+# Why? to, for, so that
+|Form|Example|
+|*to* + verb|I came here *to work*.|
+|*for* + noun|We went out *for a walk*.|
+|*so (that)* + can / could|Turn it down *so I can* sleep.|
+! I came here for to learn English. >> I came here to learn English.
+? I stopped at the store ___ some milk. | *to get | for get | for to get :: to + verb for purpose.
+%
+c My boss doesn't let us ___ music at work. | *play | to play | playing :: let + base verb.
+c I'd like ___ meet my parents. | *you to | that you | you :: would like + person + to.
+c She went to the pharmacy ___ some medicine. | *for | to | for to :: for + noun.
+c Speak slowly ___ everybody can understand you. | *so that | for | to :: so that + can.
+t The doctor told me ___ (rest) for a week. = to rest :: tell + person + to.
+t What makes you ___ (think) that? = think :: make + base verb.
+t They don't allow people ___ (smoke) in here. = to smoke :: allow + person + to.
+f He made me {to laugh>laugh} during the funeral. :: make + base verb.
+f She wants {that I call>me to call} her tonight. :: want + person + to.
+f I'm saving money {for buy>to buy} a car. :: to + verb.
+o My brother asked me to lend him some money. :: ask + person + to.
+o Let me help you with those bags. :: let + person + base verb.
+d The new nanny. You're leaving two kids with her for the first time.
+- Is there anything I should know? | *Don't let them watch TV after eight. | Don't let them to watch TV after eight. | Don't let them watching TV after eight. :: let + base verb.
+- Sure. What about dinner? | *I want them to eat some vegetables. | I want that they eat some vegetables. | I want them eat some vegetables. :: want + person + to.
+- And if they refuse? | *Then make them eat one carrot each. | Then make them to eat one carrot each. | Then make them eating one carrot each. :: make + base verb.
+- When will you be back? | *At ten. We're just going out for dinner. | At ten. We're just going out for have dinner. | At ten. We're just going out to dinner eat. :: for + noun.
+
+=== b1-quantity | much, many, few, little, some, any | How much time? How many hours? | Nouns
+> First ask: can I count it?
+# Countable or uncountable
+Uncountable nouns have *no plural and no a/an*: water, money, *advice, information, news, furniture, luggage, work, homework, bread*.
++ I need some *advice*. / I need *a piece of advice*.
++ The news *is* bad.
+! She gave me a good advice. >> She gave me some good advice.
+? Can you help me carry my ___? It's heavy. | *luggage | luggages | a luggage :: Uncountable: no plural.
+# much, many, a lot of
+|Countable|Uncountable|
+|How *many* friends?|How *much* money?|
+|not *many* people|not *much* time|
+|*a lot of* books|*a lot of* coffee|
+In positive sentences, *a lot of* sounds more natural than much.
+? How ___ sugar do you take? | *much | many | lot of :: Sugar is uncountable.
+# a few / few, a little / little
+|Some (enough)|Almost none (a problem)|
+|*a few* friends|*few* friends|
+|*a little* time|*little* time|
+*some* for positive sentences, offers and requests. *any* for most negatives and questions.
++ Would you like *some* tea? — There isn't *any* milk.
+? Don't rush. We still have ___ minutes. | *a few | a little | much :: Countable, and it's enough.
+%
+c There aren't ___ parking spots around here. | *many | much | some :: Countable, negative.
+c- Sadly, ___ people came to the show. The room was almost empty. | *few | a few | little :: Almost nobody.
+c Could I have ___ water, please? | *some | many | a few :: A polite request.
+c I don't have ___ cash on me. | *any | some of | no :: Negative + any.
+t All the information on that website ___ (be) wrong. = is ; was :: Uncountable → singular verb.
+t I speak ___ little Italian, enough to order pizza. (a / –) = a :: a little = some.
+t How ___ times have you seen this movie? = many :: Times = occasions: countable.
+f We need to buy some new {furnitures>furniture}. :: Uncountable.
+f There {are>is} too much traffic downtown. :: Traffic is uncountable.
+f I have {a few>a little} money left, so lunch is on me. :: Money is uncountable.
+s Countable: suggestion; job; suitcase; coin; fact || Uncountable: advice; work; luggage; money; information
+o There isn't much milk left in the fridge. :: Uncountable: not much.
+o Only a few people know about this place. :: Countable: a few.
+d Dinner in an empty kitchen. Guests arrive in an hour. You're on the phone with your partner.
+- How much food do we have? | *Not much. There are a few eggs. | Not many. There are a few eggs. | Not much. There are a little eggs. :: food → much; eggs → a few.
+- Is there any cheese? | *Yes, there's a little. | Yes, there's a few. | Yes, there are a little. :: Cheese is uncountable.
+- OK. And bread? | *There isn't any. | There isn't some. | There aren't any breads. :: Negative + any.
+- I'll go shopping. Any advice? | *Yes. Buy a lot of pizza. | Yes. Buy much pizza. | Yes. Buy many pizza. :: Positive: a lot of.
+
+=== b1-articles | a, an, the or nothing? | the sun, a star, stars | Nouns
+> New, known or general.
+# a / an: one of many
+Use *a / an* with a singular countable noun when it's *new* or *not specific*, and with *jobs*. The sound matters: *an hour, a university*.
++ I saw *a* dog in the park.
++ She's *an* engineer.
+! My wife is doctor. >> My wife is a doctor.
+? He's ___ honest man. | *an | a | the :: The "h" is silent, so it starts with a vowel sound.
+# the: we both know which one
+Use *the* when it's *already mentioned*, there's *only one*, or it's *clear which one*.
++ I saw a dog. *The* dog was wearing shoes.
++ *the* sun, *the* internet, *the* best day, *the* first time
++ Can you close *the* door?
+? Who's ___ tallest person in your family? | *the | a | – :: Superlatives take "the".
+# No article: in general
+Use *no article* with plural and uncountable nouns *in general*, and with most names, meals, languages and sports.
+|General|Specific|
+|*Dogs* are loyal.|*The dogs* next door bark all night.|
+|I love *music*.|Turn down *the music*.|
+Also: go *home*, at *work*, in *bed*, go to *school*, by *car*.
+! The life is short. >> Life is short.
+? ___ is bad for your teeth. | *Sugar | The sugar | A sugar :: In general: no article.
+%
+c There's ___ email for you from the bank. | *an | a | – :: A vowel sound: an email.
+c I usually go to ___ work by bike. | *– | the | a :: go to work: no article.
+c We had ___ breakfast on the balcony. | *– | the | a :: Meals: no article.
+c She plays ___ tennis twice a week. | *– | the | a :: Sports: no article.
+c Could you pass me ___ salt, please? | *the | a | – :: The salt on the table: we both see it.
+t I bought a shirt and a hat, but ___ hat was too small. = the :: Mentioned before.
+t We'll be there in half ___ hour. = an :: Silent h: an hour.
+f She wants to be {architect>an architect}. :: Jobs take a / an.
+f {The people>People} like to complain. :: In general: no article.
+f {A moon>The moon} looks huge tonight. :: Only one: the.
+o Life is full of surprises. :: No article: in general.
+o The movie we saw last night was a disaster. :: Specific movie: the. New description: a.
+d Lost and found. You left something on the bus.
+- Hello, lost property. | *Hi. I left a bag on the bus this morning. | Hi. I left the bag on a bus this morning, you know it. | Hi. I left bag on the bus this morning. :: New information: a bag.
+- Can you describe it? | *It's a black bag with an orange zipper. | It's black bag with orange zipper. | It's a black bag with a orange zipper. :: a bag; an + vowel sound.
+- What was in it? | *The bag had a laptop in it. | A bag had a laptop in it. | Bag had laptop in it. :: Now we both know which bag.
+- What do you do, sir? | *I'm an actor, and I need my script. | I'm actor, and I need my script. | I'm the actor, and I need my script. :: Jobs: a / an.
+
+=== b1-comparison | Comparatives and superlatives | much better, the worst | Adjectives & adverbs
+> Bigger, better, not as bad as it looks.
+# Building the forms
+|Adjective|Comparative|Superlative|
+|short: *cheap*|cheap*er* than|the cheap*est*|
+|-y: *easy*|eas*ier*|the eas*iest*|
+|long: *careful*|*more* careful|the *most* careful|
+|good / bad / far|better / worse / farther|the best / worst / farthest|
+! This one is more cheap. >> This one is cheaper.
+? My new job is ___ than the old one. | *more interesting | interestinger | most interesting :: Long adjective: more.
+# How much bigger?
+Use *much, a lot, far* for a big difference and *a bit, a little, slightly* for a small one. Never *very* with a comparative.
++ It's *much hotter* than yesterday.
++ She's *a bit taller* than me.
+? Your apartment is ___ bigger than mine. | *much | very | more :: Big difference: much, a lot, far.
+# as ... as
+*as + adjective + as* = the same. *not as ... as* = less.
++ He's *as tall as* his father.
++ It's *not as hard as* it looks.
+! He's not as rich than he says. >> He's not as rich as he says.
+? The book isn't as good ___ the movie. | *as | than | like :: as ... as.
+%
+c This is the ___ coffee I've ever had. | *worst | worse | baddest :: bad → worse → the worst.
+c Can't you drive a little ___? | *more slowly | more slow | slowlier :: Adverb in -ly: more slowly.
+c He's the most boring person ___ the office. | *in | of | than :: Superlative + in + a place or group.
+c Today I feel ___ better, thank you. | *a lot | very | more :: a lot + comparative.
+t It's usually ___ (cheap) to cook than to eat out. = cheaper :: Short adjective: -er.
+t That was ___ (happy) day of my life. = the happiest :: Superlative with the.
+t My brother isn't as ___ (patient) as I am. = patient :: Normal form between as ... as.
+f She's {more older>older} than she looks. :: One comparative only.
+f He's taller {that>than} me. :: Comparative + than.
+f It was the {most bad>worst} hotel in town. :: Irregular.
+o This is the most expensive thing I have ever bought. :: the most + long adjective.
+o The test was not as difficult as I expected. :: not as ... as.
+d Choosing an apartment. You've seen two. Your friend asks which one is better.
+- So which one do you prefer? | *The first one is brighter. | The first one is more bright than. | The first one is the brighter than. :: Short adjective: -er.
+- And the price? | *It's a bit more expensive. | It's a bit expensiver. | It's very more expensive. :: a bit + more + long adjective.
+- Is the second one far from work? | *Yes, it's much farther than the first. | Yes, it's much far than the first. | Yes, it's very farther than the first. :: far → farther.
+- And the neighbors? | *They're the loudest people in the world. | They're the most loud people of the world. | They're the louder people in the world. :: Superlative + in.
+
+=== b1-adj-adv | bored or boring? good or well? | He drives slowly | Adjectives & adverbs
+> Which ending do you need?
+# -ed or -ing
+*-ed* = how a person *feels*. *-ing* = what *causes* the feeling.
+|Feeling|Cause|
+|I'm *bored*.|This show is *boring*.|
+|She was *shocked*.|The news was *shocking*.|
+! I'm very interesting in history. >> I'm very interested in history.
+? The instructions were so ___ that I gave up. | *confusing | confused | confuse :: The instructions cause the feeling.
+# Adjective or adverb?
+*Adjective* + noun, or after *be, look, feel, sound, taste, smell, seem*. *Adverb* with other verbs.
++ She's a *careful* driver. / She drives *carefully*.
++ That *smells delicious*.
+! He speaks English very good. >> He speaks English very well.
+? You look ___. Is everything OK? | *sad | sadly | sadness :: look + adjective.
+# Same form, tricky pairs
+*fast, hard, late, early* are both adjectives and adverbs. *hardly* and *lately* mean something else.
+|Word|Meaning|
+|He works *hard*.|a lot|
+|He *hardly* works.|almost not at all|
+|She arrived *late*.|not on time|
+|Have you seen her *lately*?|recently|
+? I'm so tired I can ___ keep my eyes open. | *hardly | hard | harder :: Almost can't.
+%
+c We were ___ to hear that you're leaving. | *surprised | surprising | surprise :: A person's feeling.
+c Please drive ___. The roads are icy. | *carefully | careful | care :: How to drive: adverb.
+c This cake tastes ___ . | *wonderful | wonderfully | well :: taste + adjective.
+c She sings really ___ . | *well | good | goodly :: good → well.
+t It was a very ___ (tire) day. = tiring :: The day causes the feeling.
+t They got married ___ (quiet) in a small village. = quietly :: Adverb.
+t I'm a bit ___ (worry) about the test. = worried :: Feeling: -ed.
+f He worked very {hardly>hard} and finished early. :: hard = with a lot of effort.
+f The kids were {exciting>excited} about the trip. :: Feeling: -ed.
+f She speaks perfect French, but she writes {terrible>terribly}. :: How she writes: adverb.
+o The end of the movie was really disappointing. :: Cause: -ing.
+o He quickly put the phone in his pocket. = He put the phone in his pocket quickly. = He put the phone quickly in his pocket. :: Adverb for the action.
+d After the movie. You and a friend walk out of the theater. You hated it.
+- So? What did you think? | *I was so bored. | I was so boring. | I was so bore. :: Your feeling: -ed.
+- Really? The ending was amazing! | *It was too confusing for me. | It was too confused for me. | It was too confuse for me. :: Cause: -ing.
+- But the actors were good, no? | *Yes, they acted really well. | Yes, they acted really good. | Yes, they acted real goodly. :: acted + adverb.
+- You were asleep for an hour! | *I know. I could hardly stay awake. | I know. I could hard stay awake. | I know. I couldn't hardly to stay awake. :: hardly = almost not.
+
+=== b1-relative | Relative clauses: who, which, that, where | The man who lives upstairs | Clauses
+> Say which person or thing you mean, in one sentence.
+# who, which, that
+*who / that* for people, *which / that* for things. The relative word *replaces* he, she, it or them.
++ The woman *who lives upstairs* is a pilot.
++ I need a phone *that works*.
+! The man who he called you is my uncle. >> The man who called you is my uncle.
+? I don't like stories ___ have sad endings. | *that | who | what :: Things: that or which.
+# When you can leave it out
+If the relative word is the *object*, you can drop it. If it's the *subject*, you can't.
+|Object: optional|Subject: necessary|
+|The book *(that)* you gave me|The book *that* changed my life|
+|People *(who)* I work with|People *who* work with me|
+? The jacket ___ is too small for me. | *I bought | what I bought | that I bought it :: Object: you can leave out "that". No "it".
+# where, whose, what
+*where* = in that place. *whose* = his, her, their. *what* = the thing that.
++ That's the café *where* we met.
++ I have a friend *whose* father is an astronaut.
++ I didn't hear *what* you said.
+! Everything what I said was true. >> Everything I said was true.
+? I know a guy ___ dog can open doors. | *whose | who | who's :: His dog → whose.
+%
+c The hotel ___ we stayed had no hot water. | *where | which | what :: We stayed *in* it: where.
+c Do you know the people ___ live next door? | *who | which | they :: People: who.
+c ___ I need right now is a long nap. | *What | That | Which :: What = the thing that.
+c She's the singer ___ voice made me cry. | *whose | who | that :: Her voice → whose.
+t The bus ___ goes to the airport leaves every ten minutes. = that ; which :: Subject, thing: that or which.
+t This is the house ___ I was born. = where :: Place: where.
+f The keys that you lost {them>} are under the sofa. :: No extra "them".
+f The waiter {which>who} served us was very funny. :: People: who.
+f That's all {what>that} I know. :: After "all", use that or nothing.
+o The people we met on vacation were very friendly. :: Object: "who" is left out.
+o I have a cousin who works for a circus. :: Subject: who is necessary.
+d Finding someone at a party. You're looking for the host.
+- Who are you looking for? | *The woman who invited me. | The woman which invited me. | The woman who she invited me. :: People: who.
+- What does she look like? | *She's the one whose photo is on the cake. | She's the one who photo is on the cake. | She's the one that her photo is on the cake. :: Her photo → whose.
+- Oh, Maria! Is that a present? | *Yes, it's a book I really love. | Yes, it's a book what I really love. | Yes, it's a book that I really love it. :: Object: leave it out.
+- Great. She's in the kitchen. | *The place where all good parties end. | The place which all good parties end. | The place that all good parties end there. :: Place: where.
+
+=== b1-too-enough | too, enough, so, such | too hot to drink | Adjectives & adverbs
+> More than you want, as much as you need, and just very.
+# too and enough
+*too + adjective* = more than is good. *adjective + enough*, but *enough + noun*.
+|too|enough|
+|It's *too small*.|It isn't *big enough*.|
+|*too much* noise|*enough* time|
+|*too many* people|*enough* chairs|
+! I'm not enough tall. >> I'm not tall enough.
+? You're not ___ to drive. You're fifteen. | *old enough | enough old | too old :: adjective + enough.
+# ... to do something
++ This coffee is *too hot to drink*.
++ She's *smart enough to know* the difference.
++ It's *too heavy for me to carry*.
+! It's too heavy for me to carry it. >> It's too heavy for me to carry.
+? The suitcase was too full ___ . | *to close | for close | to close it :: No "it" at the end.
+# so and such
+*so + adjective*. *such (a) + (adjective) + noun*. Add *that* for a result.
++ The movie was *so good* (*that*) I saw it twice.
++ It was *such a good movie* (*that*) I saw it twice.
+? It was ___ beautiful day that we had lunch outside. | *such a | so | so a :: such a + adjective + noun.
+%
+c This soup is ___ salty. I can't eat it. | *too | enough | such :: More than is good.
+c Do we have ___ for everybody? | *enough chairs | chairs enough of | too chairs :: enough + noun.
+c I've never met ___ rude people! | *such | so | such a :: such + plural noun.
+c There are ___ emails in my inbox. | *too many | too much | too :: Countable: too many.
+t The water isn't warm ___ to swim in. = enough :: adjective + enough.
+t He speaks ___ fast that I can't understand him. = so :: so + adverb + that.
+t We had ___ a good time that we forgot to call. = such :: such a + adjective + noun.
+f He isn't {enough experienced>experienced enough} for this job. :: adjective + enough.
+f It's {too much>too} expensive for us. :: too + adjective.
+f It was {so>such} terrible weather that we stayed in. :: weather is a noun: such.
+o I was too tired to cook last night. :: too + adjective + to.
+o She has such a nice voice. :: such a + adjective + noun.
+d At the tailor's. You're trying on a suit for your friend's wedding.
+- How does it feel? | *The jacket is too tight. | The jacket is too much tight. | The jacket is tight too. :: too + adjective.
+- And the pants? | *They aren't long enough. | They aren't enough long. | They aren't too long enough. :: adjective + enough.
+- I can fix that by Monday. | *That's too late. The wedding is on Sunday! | That's enough late. The wedding is on Sunday! | That's so late to. The wedding is on Sunday! :: Later than is good: too.
+- Then I'll do it tonight. | *Thank you! You're such a kind person. | Thank you! You're so kind person. | Thank you! You're such kind person. :: such a + adjective + noun.
+
+=== b1-linkers | although, because, so, in spite of | Although it rained, we went out | Clauses
+> Connect two ideas without starting a new sentence.
+# Reason and result
+|Word|Followed by|Example|
+|*because*|subject + verb|because it *rained*|
+|*because of*|noun|because of *the rain*|
+|*so*|subject + verb (result)|It rained, *so* we stayed in.|
+? The game was canceled ___ the storm. | *because of | because | so :: Followed by a noun.
+# Contrast
+*although / even though + subject + verb*. *in spite of / despite + noun or -ing*. *but* joins two halves in the middle.
++ *Although* it was cold, we ate outside.
++ *Despite* the cold, we ate outside.
++ He finished the race *in spite of falling* twice.
+! Although it was late, but we kept talking. >> Although it was late, we kept talking.
+? ___ he's 80, he still goes skiing. | *Even though | Despite | Because of :: Followed by subject + verb.
+# however, during, while
+*However* starts a new sentence and needs a comma. *during + noun*, *while + subject + verb*.
++ The room was small. *However*, it had a great view.
++ I fell asleep *during* the movie / *while* I was watching the movie.
+? My phone rang ___ the wedding ceremony. | *during | while | when :: during + noun.
+%
+c- I didn't have any cash, ___ I paid by card. | *so | because | although :: Result.
+c ___ the noise, the baby slept all night. | *In spite of | Although | Because :: Followed by a noun, a surprising result.
+c- We enjoyed the trip ___ the food was awful. | *although | despite | because of :: Contrast + subject + verb.
+c She listens to podcasts ___ she's cooking. | *while | during | for :: while + subject + verb.
+t They won the game ___ of having only ten players. (in ...) = in spite :: in spite of + -ing.
+t Despite ___ (feel) sick, he went to work. = feeling :: despite + -ing.
+f We stayed home {because of>because} it was snowing. :: because + subject + verb.
+f Despite {of the rain>the rain}, we had fun. :: despite without "of".
+f Even though I was tired, {but I>I} finished the report. :: One linker is enough.
+o Although the restaurant was full, we got a table. :: although + subject + verb.
+o He lost his job because of one stupid email. :: because of + noun.
+d The bad hotel review. Your friend wants to know if she should book it.
+- You gave it five stars? But you complained every day! | *I loved it, although the room was tiny. | I loved it, despite the room was tiny. | I loved it, because the room was tiny although. :: although + subject + verb.
+- Was it quiet? | *We didn't sleep because of the nightclub downstairs. | We didn't sleep because the nightclub downstairs. | We didn't sleep so the nightclub downstairs. :: because of + noun.
+- That sounds awful. So why five stars? | *In spite of the noise, the staff were wonderful. | Although the noise, the staff were wonderful. | In spite the noise, the staff were wonderful. :: in spite of + noun.
+- Should I go in winter? | *It's cheaper, so you'll save money. | It's cheaper, because you'll save money. | It's cheaper, although of you'll save money. :: Result: so.
+
+=== b1-prepositions | at, on, in: time and place | at 6, on Friday, in May | Prepositions
+> From a point to a space.
+# Time
+|at|on|in|
+|clock times: *at 6:30*|days: *on Friday*|months, years: *in May, in 2024*|
+|*at night, at lunchtime*|dates: *on July 4th*|*in the morning*|
+|*at the end*|*on my birthday*|*in two weeks* (from now)|
+No preposition before *this, last, next, every*.
+! See you on next Monday. >> See you next Monday.
+? The store opens ___ Sundays too. | *on | at | in :: Days: on.
+# Place
+|at: a point|on: a surface or line|in: inside|
+|*at the bus stop*|*on the wall*|*in the box*|
+|*at work, at home*|*on the second floor*|*in Spain*|
+|*at a party*|*on the bus, on a plane*|*in a car, in bed*|
+? We met ___ a plane to Chicago. | *on | in the | at :: Public transportation: on.
+# by, until, for
+*by* = not later than. *until* = up to that time.
++ Finish it *by* Friday. (Friday or earlier)
++ I'm away *until* Friday. (back on Friday)
+? You can stay here ___ noon. Then we need the room. | *until | by | since :: Up to that time.
+%
+c She was born ___ 1998. | *in | on | at :: Years: in.
+c Let's meet ___ the entrance. | *at | in | on :: A point.
+c The bathroom is ___ the first floor. | *on | in | at :: Floors: on.
+c Please send it ___ tomorrow at the latest. | *by | until | since :: Not later than.
+c They sat ___ the car and argued. | *in | on | at :: Cars: in.
+t I'll call you back ___ ten minutes. = in :: Ten minutes from now.
+t We never work ___ Christmas Day. = on :: Dates and special days: on.
+t There's a spider ___ the ceiling! = on :: Surface: on.
+f We arrived {to>at} the airport too early. :: arrive at a place.
+f I'll see you {in>at} the party. :: Events: at.
+f He goes to the gym {on every>every} Tuesday. :: No preposition before "every".
+s at: midnight; the bus stop; lunchtime; home || on: Monday; the wall; my birthday; the plane || in: July; bed; the morning; 2010
+o The meeting starts at nine on Monday morning. = The meeting starts on Monday morning at nine. :: at + time, on + day.
+o I have to pay the rent by the end of the month. :: by = not later than.
+d Meeting a friend in a big city. Your battery is at two percent.
+- Where are you? | *I'm at the bus stop. | I'm in the bus stop. | I'm on the bus stop. :: A point: at.
+- Which one? What can you see? | *There's a big clock on the wall across the street. | There's a big clock in the wall across the street. | There's a big clock at the wall across the street. :: Surface: on.
+- OK, I'm coming. How long can you wait? | *Until six. | By six. | On six. :: Up to that time: until.
+- I'll be there in ten minutes. | *Great, see you at a quarter to six. | Great, see you in a quarter to six. | Great, see you on a quarter to six. :: Clock time: at.

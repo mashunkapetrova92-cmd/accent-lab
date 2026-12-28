@@ -22,6 +22,8 @@ export interface ReadingAttempt {
   story: string; t: number; scope: string; engine: EngineId; overall: number;
   metrics: Record<string, number | null>; durationSec: number; words: number; problems: string[];
 }
+/** one grammar topic: rule read, best practice result (%), best dialogue result (%) */
+export interface GrammarProgress { read?: boolean; best?: number; scene?: number; t?: number }
 export interface PhonemeStat { n: number; sum: number; conf: Record<string, number> }
 /** 'auto' picks the best checker available: Azure when connected, otherwise the browser's recognizer or the on-device model */
 export type EnginePref = 'auto' | EngineId;
@@ -36,14 +38,17 @@ interface State {
   patterns: Record<string, number>;
   activity: Record<string, number>; // yyyy-mm-dd -> seconds
   known: Record<string, number>; // vocabulary 'LEVEL|word|pos' -> time marked as known
+  grammar: Record<string, GrammarProgress>;
+  gmiss: string[]; // grammar questions answered wrong, newest last
+  gbest: Record<string, number>; // best results of the grammar games
   settings: Settings;
 }
 
 const DEFAULT_SETTINGS: Settings = { engine: 'auto', azureEndpoint: '', slowReading: false, hvpt: true };
-let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, settings: DEFAULT_SETTINGS };
+let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, grammar: {}, gmiss: [], gbest: {}, settings: DEFAULT_SETTINGS };
 const subs = new Set<() => void>();
 const emit = () => subs.forEach(f => f());
-const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'settings'] as const;
+const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'grammar', 'gmiss', 'gbest', 'settings'] as const;
 
 export async function init() {
   const vals = await Promise.all(KEYS.map(k => db.get<unknown>(k)));
@@ -174,6 +179,29 @@ export function useActivityClock() {
 /** mark that the learner interacted, so idle tabs do not count as study time */
 export function touch() { if (Date.now() - lastTick > 90_000) lastTick = Date.now(); }
 
+// ---------- grammar ----------
+export const GRAMMAR_PASS = 80;
+export function setGrammar(id: string, p: Partial<GrammarProgress>) {
+  const cur = state.grammar[id] || {};
+  const next = { ...cur, ...p, t: Date.now() };
+  if (p.best !== undefined) next.best = Math.max(cur.best || 0, p.best);
+  if (p.scene !== undefined) next.scene = Math.max(cur.scene || 0, p.scene);
+  update('grammar', { ...state.grammar, [id]: next });
+}
+/** collect a question answered wrong, or drop it once it has been answered right in a review */
+export function grammarMiss(key: string, wrong: boolean) {
+  const rest = state.gmiss.filter(k => k !== key);
+  if (!wrong && rest.length === state.gmiss.length) return;
+  update('gmiss', wrong ? [...rest, key].slice(-150) : rest);
+}
+/** returns true for a new record */
+export function grammarRecord(game: string, v: number): boolean {
+  const old = state.gbest[game];
+  if (old !== undefined && old >= v) return false;
+  update('gbest', { ...state.gbest, [game]: v });
+  return old !== undefined;
+}
+
 // ---------- settings ----------
 export function setKnown(k: string, on: boolean) {
   const next = { ...state.known };
@@ -184,7 +212,7 @@ export function setSettings(p: Partial<Settings>) { update('settings', { ...stat
 
 export async function resetAll() {
   await db.clearAll();
-  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, settings: state.settings };
+  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, grammar: {}, gmiss: [], gbest: {}, settings: state.settings };
   emit();
   db.set('settings', state.settings);
 }

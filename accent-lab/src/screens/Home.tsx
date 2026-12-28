@@ -14,7 +14,7 @@ const SECTIONS: Section[] = [
   { id: 'phonetics', title: 'Phonetics', glyph: 'æ', text: 'Every American sound, step by step', href: '/sounds' },
   { id: 'reading', title: 'Reading', glyph: 'Aa', text: 'Read aloud, get feedback', href: '/reading' },
   { id: 'words', title: 'New words', glyph: 'abc', text: 'Meanings and examples', href: '/words' },
-  { id: 'grammar', title: 'Grammar', glyph: 'a/an', text: 'Short, clear rules' },
+  { id: 'grammar', title: 'Grammar', glyph: 'a/an', text: 'Rules, practice and games', href: '/grammar' },
   { id: 'phrasal', title: 'Phrasal verbs', glyph: 'up', text: 'Give up, find out, look after' },
   { id: 'irregular', title: 'Irregular verbs', glyph: 'went', text: 'go, went, gone and the rest' },
 ];
