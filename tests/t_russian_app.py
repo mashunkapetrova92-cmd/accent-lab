@@ -4,7 +4,7 @@ from PIL import Image
 U='http://localhost:8099/';S='/home/claude/shots/'
 D='/home/claude/dist-next/data/grammar/'
 exec(re.search(r"OV='''.*?'''",open('/home/claude/ru1.py').read(),re.S)[0]); exec(re.search(r"JS='''.*?'''",open('/home/claude/ru1.py').read(),re.S)[0])
-T={t['id']:t for L in ['B1','B2','C1','C2'] for t in json.load(open(D+L+'.json'))}
+T={t['id']:t for L in ['A1','A2','B1','B2','C1','C2'] for t in json.load(open(D+L+'.json'))}
 ims=[]
 def shot(p,n,full=False):
     f=S+'r3-'+n+'.png'; p.wait_for_timeout(250); p.screenshot(path=f,full_page=full); ims.append(f); o=[x for x in p.evaluate(OV) if not x.startswith('sr ')]; print(n,o)

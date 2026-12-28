@@ -97,7 +97,7 @@ export default function Progress() {
         <div className="stat"><div className="k">{tr('Remaining')}</div><div className="v">{nodes.length - stats.mastered}</div></div>
         <div className="stat"><div className="k">{tr('Average score')}</div><div className="v">{stats.avg ?? '–'}{stats.avg !== null && <small> /100</small>}</div></div>
         <div className="stat"><div className="k">{tr('Texts read aloud')}</div><div className="v">{stats.texts} <small>/ {lib?.length ?? 500}</small></div></div>
-        <div className="stat"><div className="k">{tr('Grammar rules mastered')}</div><div className="v">{Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length} <small>/ {gidx ? Object.values(gidx).flat().length : 91}</small></div></div>
+        <div className="stat"><div className="k">{tr('Grammar rules mastered')}</div><div className="v">{Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length} <small>/ {gidx ? Object.values(gidx).flat().length : 161}</small></div></div>
         <div className="stat"><div className="k">{tr('Words known')}</div><div className="v">{Object.keys(st.known).length.toLocaleString(LOCALE)}</div></div>
       </div>
       {lib && stats.texts > 0 && (

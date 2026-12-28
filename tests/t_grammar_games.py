@@ -1,7 +1,7 @@
 import json,re
 from playwright.sync_api import sync_playwright
 D='/home/claude/dist-next/data/grammar/'
-LV={L:json.load(open(D+L+'.json')) for L in ['B1','B2','C1','C2']}
+LV={L:json.load(open(D+L+'.json')) for L in ['A1','A2','B1','B2','C1','C2']}
 QS={}
 for L in LV.values():
     for t in L:

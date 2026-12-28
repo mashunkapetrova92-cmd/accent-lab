@@ -1,5 +1,7 @@
 # Grammar content
 
+A1 and A2 hold both languages: `English ~~ Русский` in titles, rules, table cells, notes and explanations.
+
 `B1.txt … C2.txt` hold the grammar course; `build_grammar.py` turns them into `public/data/grammar/*.json`.
 The list of topics follows the usual B1–C2 syllabus. All explanations, examples, exercises and scenes are original.
 

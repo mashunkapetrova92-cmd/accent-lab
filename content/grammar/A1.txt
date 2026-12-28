@@ -1,0 +1,1238 @@
+=== a1-be | am, is, are ~~ am, is, are | I am, you are, she is | Start: the verb be ~~ Начало: глагол be
+> Your first English sentences. In English, every sentence needs a verb. ~~ Ваши первые предложения. В английском в каждом предложении нужен глагол, даже если в русском его нет.
+# Who? I, you, he, she, it ~~ Кто? I, you, he, she, it
+These little words stand in place of names. *It* is for things and animals. *You* is one person or many people. ~~ Эти маленькие слова заменяют имена. *It* — о предметах и животных. *You* — и «ты», и «вы».
+|One ~~ Один|Many ~~ Много|
+|*I* ~~ *I* — я|*we* ~~ *we* — мы|
+|*you* ~~ *you* — ты, вы|*you* ~~ *you* — ты, вы|
+|*he* (a man) ~~ *he* — он|*they* ~~ *they* — они|
+|*she* (a woman) ~~ *she* — она||
+|*it* (a thing) ~~ *it* — он, она, оно (предмет)||
+?- Anna is my sister. ___ is a doctor. | *She | He | It :: Anna is a woman: she. ~~ Anna — женщина: she.
+# am, is, are ~~ am, is, are
+The verb *be* has three forms. In some languages you can say "I doctor", but in English you always need *am, is* or *are*. ~~ У глагола *be* три формы. По-русски мы говорим «я врач», а по-английски обязательно нужно *am, is* или *are*: «я есть врач».
+|Person ~~ Кто|be|
+|I|*am*|
+|he, she, it|*is*|
+|you, we, they|*are*|
++ I *am* a student.
++ My house *is* small.
++ We *are* from Kazakhstan.
+! I from Moscow. >> I am from Moscow.
+? They ___ at home. | *are | is | am :: they → are. ~~ they → are.
+# Short forms ~~ Короткие формы
+People almost always use the *short form* when they speak. ~~ В разговоре почти всегда звучит *короткая форма*.
+|Long ~~ Полная|Short ~~ Короткая|
+|I am|I*'m*|
+|you are|you*'re*|
+|he is, she is, it is|he*'s*, she*'s*, it*'s*|
+|we are, they are|we*'re*, they*'re*|
++ Hi! I*'m* Max. She*'s* my wife.
+? ___ tired today. | *I'm | I | I're :: I am → I'm. ~~ I am → I'm.
+%
+c My name ___ Olga. | *is | am | are :: My name = it → is. ~~ My name — это it → is.
+c We ___ hungry. | *are | is | am :: we → are. ~~ we → are.
+c I ___ thirty years old. | *am | is | have :: Age in English: I am thirty. ~~ О возрасте по-английски: I am thirty, а не have.
+c Tom and Lisa ___ my friends. | *are | is | am :: Tom and Lisa = they → are. ~~ Tom and Lisa — это they → are.
+c- The coffee is hot. ___ is very good! | *It | She | He :: Coffee is a thing: it. ~~ Кофе — предмет: it.
+t You ___ (be) late. = are :: you → are. ~~ you → are.
+t It ___ (be) a big city. = is :: it → is. ~~ it → is.
+t I ___ (be) from Russia. = am :: I → am. ~~ I → am.
+f My parents {is>are} at work. :: My parents = they → are. ~~ My parents — это they → are.
+f {She>She is} my teacher. :: Every sentence needs a verb: is. ~~ В каждом предложении нужен глагол: is.
+o We are from a small town. :: we + are. ~~ we + are.
+o My phone is on the table. :: My phone = it → is. ~~ My phone — это it → is.
+s is: my brother; the weather; Emma || are: my friends; Leo and Kate; the shoes; you
+d On the plane. The man next to you says hello. ~~ В самолёте. С вами здоровается сосед.
+- Hello! I'm David. | *Hi! I'm Maria. | Hi! I Maria. | Hi! I'm is Maria. :: I am = I'm. ~~ I am = I'm.
+- Nice to meet you. Where are you from? | *I'm from Russia. | I from Russia. | I is from Russia. :: I → am. ~~ I → am.
+- Oh, great! And this is your son? | *Yes, he's six. | Yes, he six. | Yes, he has six. :: Age: he is six. ~~ Возраст: he is six.
+- He's very tall! | *Yes, and he's very tired. | Yes, and he very tired. | Yes, and he are very tired. :: he → is. ~~ he → is.
+
+=== a1-be-not | isn't, aren't: saying no with be ~~ isn't, aren't: отрицание с be | I'm not, it isn't | Start: the verb be ~~ Начало: глагол be
+> Put not after the verb. That's all. ~~ Поставьте not после глагола. Вот и всё.
+# be + not ~~ be + not
+Put *not* after *am, is, are*. ~~ Поставьте *not* после *am, is, are*.
++ I *am not* a tourist.
++ He *is not* at work.
++ We *are not* ready.
+! I not a doctor. >> I'm not a doctor.
+? It's Sunday. She ___ at work today. | *is not | not | not is :: is + not. ~~ is + not.
+# Short forms ~~ Короткие формы
+There are two short ways, and both are good. Only *I'm not* has one. ~~ Коротко можно сказать двумя способами, оба верны. Только у *I'm not* вариант один.
+|Long ~~ Полная|Short 1 ~~ Короткая 1|Short 2 ~~ Короткая 2|
+|I am not|I*'m not*|–|
+|he is not|he*'s not*|he *isn't*|
+|they are not|they*'re not*|they *aren't*|
+! I amn't tired. >> I'm not tired.
+? The shops ___ open at night. | *aren't | isn't | not :: shops = they → aren't. ~~ shops — это they → aren't.
+# No, it isn't. It's... ~~ Нет. Это...
+First say what is *not true*, then what *is true*. ~~ Сначала скажите, что *неверно*, а потом — *как на самом деле*.
++ It *isn't* cold. It*'s* hot!
++ They *aren't* my kids. They*'re* my students.
+?- He isn't a waiter. ___ the manager. | *He's | His | He isn't :: He is = he's. ~~ He is = he's.
+%
+c I ___ hungry, thank you. | *'m not | not | isn't :: I am not = I'm not. ~~ I am not = I'm not.
+c My car ___ new. It's ten years old. | *isn't | aren't | not :: My car = it → isn't. ~~ My car — это it → isn't.
+c We ___ married. We're just friends. | *aren't | isn't | not are :: we → aren't. ~~ we → aren't.
+c You ___ alone. I'm here. | *aren't | isn't | amn't :: you → aren't. ~~ you → aren't.
+c It ___ my bag. My bag is black. | *isn't | aren't | no is :: it → isn't. ~~ it → isn't.
+t He's Italian. He ___ (not / be) Spanish. = isn't ; is not ; 's not :: he → isn't. ~~ he → isn't.
+t They ___ (not / be) at home. The house is empty. = aren't ; are not ; 're not :: they → aren't. ~~ they → aren't.
+t I ___ (not / be) a good cook. = am not ; 'm not :: I → am not. ~~ I → am not.
+f She {not is>isn't} my sister. :: is + not. ~~ is + not.
+f The rooms {isn't>aren't} big. :: rooms = they → aren't. ~~ rooms — это they → aren't.
+o The hotel is not near the beach. :: is + not. ~~ is + not.
+o We are not from the same city. :: are + not. ~~ are + not.
+d The wrong room. You open the door of your hotel room. A stranger is inside. ~~ Не тот номер. Вы открываете дверь своего номера, а там чужой человек.
+- Hey! This is my room! | *No, it isn't. It's my room. | No, it not. It's my room. | No, it aren't. It's my room. :: it → isn't. ~~ it → isn't.
+- Is this room 205? | *No. It isn't 205. It's 305. | No. It not is 205. It's 305. | No. It amn't 205. It's 305. :: is + not. ~~ is + not.
+- Oh! I'm sorry. I'm very tired. | *It's OK. You aren't the first. | It's OK. You isn't the first. | It's OK. You not the first. :: you → aren't. ~~ you → aren't.
+- Is that your pizza? | *It isn't my pizza. It's your pizza! | It aren't my pizza. It's your pizza! | It not my pizza. It's your pizza! :: it → isn't. ~~ it → isn't.
+
+=== a1-be-q | Are you...? Questions with be ~~ Are you...? Вопросы с be | Are you ready? Yes, I am. | Start: the verb be ~~ Начало: глагол be
+> To ask, change places: You are → Are you? ~~ Чтобы спросить, поменяйте слова местами: You are → Are you?
+# The verb goes first ~~ Глагол идёт первым
+Your voice alone is not enough. In English you must also *move the verb*. ~~ По-русски вопрос слышен в голосе. По-английски нужно ещё и *переставить глагол*.
+|Sentence ~~ Предложение|Question ~~ Вопрос|
+|*You are* ready.|*Are you* ready?|
+|*He is* at home.|*Is he* at home?|
+|*I am* late.|*Am I* late?|
+! You are ready? >> Are you ready?
+? ___ Italian? | *Is she | She is | Are she :: The verb goes first. ~~ Глагол идёт первым.
+# Short answers ~~ Короткие ответы
+Say more than just *yes* or *no*. With *yes*, use the long form: *Yes, I am*. ~~ Просто *yes* или *no* звучит резковато. После *yes* нужна полная форма: *Yes, I am*.
++ *Are* you a student? – *Yes, I am*. / *No, I'm not*.
++ *Is* it far? – *Yes, it is*. / *No, it isn't*.
+! Yes, I'm. >> Yes, I am.
+? Are they your kids? – Yes, ___ . | *they are | they're | are they :: After "yes" use the long form. ~~ После "yes" полная форма.
+# What, where, who, how ~~ What, where, who, how
+The question word goes *first*, then the verb *be*. ~~ Вопросительное слово *первое*, за ним глагол *be*.
++ *What's* your name?
++ *Where are* you from?
++ *How old is* your son?
+? ___ the bathroom, please? | *Where's | Where | What :: Where is = where's. ~~ Where is = where's.
+%
+c ___ you busy now? | *Are | Is | Am :: you → are. ~~ you → are.
+c Is your husband Russian? – No, he ___ . | *isn't | aren't | not :: he → isn't. ~~ he → isn't.
+c How ___ your parents? | *are | is | be :: parents = they → are. ~~ parents — это they → are.
+c- ___ is that man? – He's my boss. | *Who | Where | What :: Who = a person. ~~ Who — о человеке.
+c ___ late? – No, you're on time. | *Am I | I am | Are I :: The verb goes first: Am I? ~~ Глагол первый: Am I?
+t ___ (be) this seat free? = Is :: this seat = it → is. ~~ this seat — это it → is.
+t Where ___ (be) my keys? = are :: keys = they → are. ~~ keys — это they → are.
+t Are you OK? – Yes, I ___ . = am :: No short form after "yes": I am. ~~ После "yes" нет короткой формы: I am.
+f {The hotel is>Is the hotel} expensive? :: In a question the verb goes first. ~~ В вопросе глагол идёт первым.
+f What {your name is>is your name}? :: Question word + is. ~~ Вопросительное слово + is.
+o Where is the nearest bank? :: Where + is. ~~ Where + is.
+o Are your friends from London? :: Are goes first. ~~ Are идёт первым.
+d At the hotel desk. You arrive late at night. ~~ На стойке отеля. Вы приехали поздно ночью.
+- Good evening! What's your name, please? | *Anna Belova. Is my room ready? | Anna Belova. My room is ready? | Anna Belova. Are my room ready? :: The verb goes first. ~~ Глагол идёт первым.
+- Yes, it is. It's room 12. | *Great. Where is it? | Great. Where it is? | Great. Where are it? :: Where + is + it. ~~ Where + is + it.
+- It's on the first floor. | *Is breakfast free? | Breakfast is free? | Are breakfast free? :: breakfast = it → is. ~~ breakfast — это it → is.
+- Yes, it is. Are you alone? | *No, I'm not. My cat is in the bag. | No, I not. My cat is in the bag. | No, I amn't. My cat is in the bag. :: No, I'm not. ~~ No, I'm not.
+
+=== a1-it | It's cold. It's Monday. ~~ It's cold. It's Monday. | It's five o'clock | Start: the verb be ~~ Начало: глагол be
+> "Cold!" is not a full sentence in English. You need two more words: it is. ~~ По-русски можно сказать просто «Холодно!». По-английски нужны ещё два слова: it is.
+# Weather ~~ Погода
+Start with *it's*. English sentences can't start without a subject. ~~ Начинайте с *it's*. В английском предложении всегда есть подлежащее, даже если по смыслу его нет.
++ *It's* cold today.
++ *It's* sunny in Spain.
++ *Is it* windy?
+! Is cold today. >> It's cold today.
+? Take an umbrella. ___ rainy. | *It's | Is | It :: It + is. ~~ It + is.
+# Time and days ~~ Время и дни
+Use *it's* for clock time, days and dates too. ~~ *It's* нужно и для времени на часах, и для дней, и для дат.
++ What time is it? – *It's* ten o'clock.
++ *It's* Friday! *It's* my birthday!
+? What day is it? – ___ Tuesday. | *It's | Is | They're :: It's + day. ~~ It's + день.
+# Far, late, easy ~~ Далеко, поздно, легко
+Many short thoughts (late, easy, expensive) begin with *it's* in English. ~~ Многие русские фразы из одного слова («Поздно!», «Легко!», «Дорого!») по-английски начинаются с *it's*.
++ *It's* late. Go to bed!
++ *It's* very expensive.
++ *It's not* far from here.
+?- Don't worry. ___ not difficult. | *It's | Is | He's :: It + is + not. ~~ It + is + not.
+%
+c ___ hot in here. Open the window! | *It's | Is | There :: It's for weather and temperature. ~~ It's — о погоде и температуре.
+c ___ it cold outside? | *Is | Does | Are :: Question: Is it...? ~~ Вопрос: Is it...?
+c What time ___ ? | *is it | it is | is :: Question: is + it. ~~ Вопрос: is + it.
+c It ___ far. We can walk. | *isn't | aren't | not :: it → isn't. ~~ it → isn't.
+c ___ half past six. | *It's | Is | They are :: It's for time. ~~ It's — о времени.
+t ___ (it / be) Sunday today. The bank is closed. = It's ; It is :: It's + day. ~~ It's + день.
+t ___ (it / be) far from the hotel to the beach? = Is it :: In a question the verb goes first. ~~ В вопросе глагол идёт первым.
+f {Is>It's} very dark. Where is the light? :: It is always there in English. ~~ В английском it обязательно.
+f What day {it is>is it} today? :: Question: is + it. ~~ Вопрос: is + it.
+o It is very windy today. :: It is for weather. ~~ It is — о погоде.
+o It is not late for coffee. :: It + is + not. ~~ It + is + not.
+o Is it warm in your city? :: The verb goes first. ~~ Глагол идёт первым.
+d A call from home. You're on vacation. Your mother calls. ~~ Звонок из дома. Вы в отпуске. Звонит мама.
+- Hi! How's the weather there? | *It's beautiful! It's 28 degrees. | Is beautiful! Is 28 degrees. | He's beautiful! He's 28 degrees. :: Weather: it's. ~~ Погода: it's.
+- Lucky you! What time is it there? | *It's two in the morning, Mom. | Is two in the morning, Mom. | They're two in the morning, Mom. :: Time: it's. ~~ Время: it's.
+- Oh! Is it late? | *Yes, it is. It's very late. | Yes, it's. It's very late. | Yes, is. It's very late. :: Yes, it is: the long form. ~~ Yes, it is: полная форма.
+
+=== a1-a-an | a or an? ~~ a или an? | a cat, an apple, a doctor | People and things ~~ Люди и предметы
+> One thing? Put a little word in front of it. It's easy to forget, so watch out! ~~ Речь об одном предмете? Поставьте перед ним маленькое слово. В русском его нет, поэтому внимание!
+# a = one ~~ a = один
+Before *one* thing or person, say *a*. It means "one, some kind of". ~~ Перед *одним* предметом или человеком говорите *a*. Это как «один, какой-то».
++ I have *a dog*.
++ It's *a good hotel*.
+! I have car. >> I have a car.
+? This is ___ nice restaurant. | *a | an | – :: One restaurant: a. ~~ Один ресторан: a.
+# an before a, e, i, o, u ~~ an перед a, e, i, o, u
+If the next word starts with a *vowel sound*, say *an*. It's easier to say. ~~ Если следующее слово начинается с *гласного звука*, говорите *an*. Так легче произнести.
+|a|an|
+|a *b*anana|an *a*pple|
+|a *t*axi|an *e*gg|
+|a *b*ig orange|an *o*range|
+Listen to the sound, not the letter: *an hour* (the h is silent), *a university* (it sounds like "you"). ~~ Слушайте звук, а не букву: *an hour* (h не читается), *a university* (звучит как «ю»).
+? She lives in ___ old house. | *an | a | – :: "Old" starts with a vowel sound. ~~ "Old" начинается с гласного звука.
+# Jobs ~~ Профессии
+With jobs, you always need *a* or *an*. ~~ С профессиями *a* или *an* нужны всегда.
++ My mother is *a teacher*.
++ I'm *an engineer*.
+! He is doctor. >> He is a doctor.
+? My brother is ___ . | *an artist | artist | a artist :: Job + vowel sound: an artist. ~~ Профессия + гласный звук: an artist.
+%
+c There's ___ egg in the fridge. | *an | a | – :: "Egg" starts with a vowel sound. ~~ "Egg" начинается с гласного звука.
+c Is it ___ big city? | *a | an | – :: "Big" starts with b. ~~ "Big" начинается с b.
+c Are you ___ student? | *a | an | – :: One person: a. ~~ Один человек: a.
+c Wait ___ hour. | *an | a | – :: The h is silent: an hour. ~~ h не читается: an hour.
+c She's ___ actor in a small theater. | *an | a | – :: Jobs need a / an. ~~ С профессиями a / an.
+t I'm hungry. I want ___ (a / an) sandwich. = a :: "Sandwich" starts with s. ~~ "Sandwich" начинается с s.
+t It's ___ (a / an) interesting book. = an :: "Interesting" starts with a vowel sound. ~~ "Interesting" начинается с гласного звука.
+f My wife is {lawyer>a lawyer}. :: Jobs need a / an. ~~ С профессиями a / an.
+f It's {an>a} nice idea. :: "Nice" starts with n. ~~ "Nice" начинается с n.
+o My sister is a very good nurse. :: a + very good nurse. ~~ a + very good nurse.
+o He has an old green car. :: "Old" → an. ~~ "Old" → an.
+s a: phone; key; hotel; small egg || an: umbrella; airport; office; easy question
+d Lost at the airport. You left your bag at the airport. A woman helps you. ~~ Потеря в аэропорту. Вы забыли в аэропорту сумку. Вам помогает сотрудница.
+- Hello. What's the problem? | *I have a problem with my bag. It's not here. | I have problem with my bag. It's not here. | I have an problem with my bag. It's not here. :: One problem: a problem. ~~ Одна проблема: a problem.
+- What's in the bag? | *A phone, an umbrella and a book. | Phone, umbrella and book. | A phone, a umbrella and a book. :: an umbrella: vowel sound. ~~ an umbrella: гласный звук.
+- OK. What's your job? | *I'm an English teacher. | I'm English teacher. | I'm a English teacher. :: Job, and "English" starts with a vowel. ~~ Профессия, и "English" начинается с гласного.
+
+=== a1-plural | One book, two books ~~ Одна книга, две книги | cats, boxes, children | People and things ~~ Люди и предметы
+> More than one? Usually just add -s. ~~ Больше одного? Обычно достаточно добавить -s.
+# Add -s ~~ Добавьте -s
+For *two or more*, add *-s*. No *a / an* now! ~~ Если предметов *два или больше*, добавьте *-s*. И никаких *a / an*!
++ one *cat* – two *cats*
++ a *friend* – many *friends*
+! I have two cat. >> I have two cats.
+? She has three ___ . | *sisters | sister | a sisters :: Three → -s. ~~ Three → -s.
+# -es and -ies ~~ -es и -ies
+Some words need a little more. ~~ Некоторым словам нужно чуть больше.
+|Ends in ~~ Окончание|Add ~~ Как меняется|Example ~~ Пример|
+|-s, -sh, -ch, -x|*-es*|bus*es*, dish*es*, box*es*|
+|letter + y ~~ согласная + y|y → *ies*|city – cit*ies*, baby – bab*ies*|
+|-ay, -ey, -oy|*-s*|day*s*, key*s*, boy*s*|
+|-f, -fe|*-ves*|knife – kni*ves*, wife – wi*ves*|
+? There are two big ___ near here. | *cities | citys | city :: y → ies. ~~ y → ies.
+# Special words ~~ Особые слова
+A few very common words change completely. Learn them by heart. ~~ Несколько очень частых слов меняются полностью. Их нужно запомнить.
+|One ~~ Один|Two ~~ Два|
+|man, woman|*men, women*|
+|child|*children*|
+|person|*people*|
+|foot, tooth|*feet, teeth*|
+And some things are always plural: *jeans, glasses, scissors*. ~~ А некоторые предметы всегда во множественном числе: *jeans, glasses, scissors*.
+! two childs >> two children
+? How many ___ are in the room? | *people | person | persones :: person → people. ~~ person → people.
+%
+c I need two ___ of water. | *glasses | glass | glasss :: Ends in -s: add -es. ~~ Заканчивается на -s: добавляем -es.
+c Those ___ are my colleagues. | *women | woman | womans :: woman → women. ~~ woman → women.
+c My ___ hurt. These shoes are small. | *feet | foots | foot :: foot → feet. ~~ foot → feet.
+c We have five ___ of vacation. | *days | daies | day :: -ay: just add -s. ~~ -ay: просто -s.
+c Your jeans ___ on the chair. | *are | is | be :: Jeans are always plural. ~~ Jeans всегда во множественном числе.
+t They have three ___ (child). = children :: child → children. ~~ child → children.
+t Two ___ (coffee), please! = coffees :: Two cups: coffees. ~~ Две чашки: coffees.
+t There are ten ___ (box) in the car. = boxes :: -x: add -es. ~~ -x: добавляем -es.
+f I have two {baby>babies}. :: y → ies. ~~ y → ies.
+f These {mans>men} are from Brazil. :: man → men. ~~ man → men.
+o I have two brothers and one sister. :: two → -s; one → no -s. ~~ two → -s; one → без -s.
+o The children are in the park. :: Children is plural: are. ~~ Children — множественное число: are.
+s One ~~ Один: child; tooth; woman; knife || Two or more ~~ Два и больше: people; men; wives; feet; cities
+d The family photo. You show a friend your family photo. ~~ Семейное фото. Вы показываете подруге семейную фотографию.
+- What a big family! | *Yes. I have four brothers. | Yes. I have four brother. | Yes. I have four a brothers. :: Four → -s. ~~ Four → -s.
+- And who are these women? | *They're my brothers' wives. | They're my brothers' wifes. | They're my brothers' wife. :: wife → wives. ~~ wife → wives.
+- How many children are there? | *Nine children and six cats. | Nine childs and six cats. | Nine children and six cat. :: child → children; cat → cats. ~~ child → children; cat → cats.
+
+=== a1-this | this, that, these, those ~~ this, that, these, those | this bag, those shoes | People and things ~~ Люди и предметы
+> Near or far? One or many? Four words do all the work. ~~ Близко или далеко? Один или много? Четыре слова на все случаи.
+# Near and far ~~ Близко и далеко
+*This* = here, near me. *That* = there, not near me. ~~ *This* = здесь, рядом со мной. *That* = там, не рядом.
+||Near ~~ Близко|Far ~~ Далеко|
+|One ~~ Один|*this* bag|*that* bag|
+|Many ~~ Много|*these* bags|*those* bags|
+?- (You have a cake in your hands.) ___ cake is for you! | *This | That | These :: Near, one: this. ~~ Близко, один: this.
+# One or many ~~ Один или много
+After *this / that* use one thing. After *these / those* use the *-s* form. ~~ После *this / that* один предмет. После *these / those* форма с *-s*.
++ *This shirt* is nice. *These shirts* are nice.
+! this shoes >> these shoes
+? ___ glasses are very expensive. | *These | This | That :: glasses = many → these. ~~ glasses — много → these.
+# Without a noun ~~ Без существительного
+You can use these words alone. They help you *introduce people*, too. ~~ Эти слова работают и сами по себе. Ещё с ними *знакомят людей*.
++ What's *this*? – It's a potato.
++ Mom, *this is* Alex.
++ How much are *those*?
+? Hi, Kate! ___ my husband, Oleg. | *This is | These are | He this :: One person, near: this is. ~~ Один человек, рядом: this is.
+%
+c- Who is ___ man over there? | *that | this | those :: Over there = far. ~~ Over there = далеко.
+c ___ are my keys, here in my hand. | *These | This | That :: Keys: many. Here: near. ~~ Ключей много, и они рядом.
+c How much is ___ T-shirt? | *this | these | those :: One T-shirt. ~~ Одна футболка.
+c ___ people are very loud. | *Those | That | This :: people = many. ~~ people — это много.
+c What are ___ ? – They're olives. | *these | this | that :: They → these. ~~ They → these.
+t ___ phone here is broken. I need a new one. (this / these) = This :: Near and one: this. ~~ Близко и один: this.
+t Look over there! ___ houses are beautiful. (that / those) = Those :: Far and many: those. ~~ Далеко и много: those.
+f {This>These} apples are sweet. :: apples = many → these. ~~ apples — много → these.
+f {These>This} is my friend Nina. :: One person: this is. ~~ Один человек: this is.
+o This is my first day at work. :: this is + one thing. ~~ this is + один предмет.
+o Are these your sunglasses? :: Sunglasses are plural: these. ~~ Sunglasses — множественное число: these.
+o How much are those red shoes? :: shoes = many → those. ~~ shoes — много → those.
+d At the market. You want to buy fruit. ~~ На рынке. Вы хотите купить фрукты.
+- Good morning! What would you like? | *These apples here, please. | This apples here, please. | That apples here, please. :: Many, near: these. ~~ Много, близко: these.
+- Of course. And anything else? | *Yes. What's that big thing over there? | Yes. What's those big thing over there? | Yes. What's these big thing over there? :: One, far: that. ~~ Один, далеко: that.
+- That? That's my dog. | *Oh! Then how much are those bananas? | Oh! Then how much are that bananas? | Oh! Then how much are this bananas? :: Bananas: many. ~~ Бананов много.
+
+=== a1-my | my, your, his, her ~~ my, your, his, her | my phone, her car, their house | People and things ~~ Люди и предметы
+> Whose is it? One word before the thing gives the answer. ~~ Чьё это? Ответ — одно слово перед предметом.
+# Seven little words ~~ Семь маленьких слов
+Each person has its own word. ~~ У каждого лица своё слово.
+|Who ~~ Кто|Whose ~~ Чей|
+|I|*my*|
+|you|*your*|
+|he|*his*|
+|she|*her*|
+|it|*its*|
+|we|*our*|
+|they|*their*|
++ *My* name is Vera, and this is *my* dog.
+? We love ___ new apartment. | *our | we | us :: we → our. ~~ we → our.
+# They never change ~~ Они не меняются
+One thing or many, a man or a woman: it's always just *my*. ~~ По-русски «мой, моя, моё, мои», а по-английски всегда просто *my*.
++ *my* car, *my* cars
++ *their* son, *their* sons
+! mys friends >> my friends
+? Are these ___ shoes? | *your | yours | you :: your + noun, never an -s. ~~ your + существительное, без -s.
+# his or her? ~~ his или her?
+Look at the *owner*, not at the thing. ~~ Смотрите на *владельца*, а не на предмет.
++ *Tom* and *his* wife (Tom's wife)
++ *Anna* and *her* husband (Anna's husband)
+! Tom lives with her mother (= his own mother). >> Tom lives with his mother.
+?- Kate is at home with ___ brother. | *her | his | she :: The owner is Kate: her. ~~ Владелец — Kate: her.
+%
+c I can't find ___ glasses. | *my | I | me :: I → my. ~~ I → my.
+c- This is Mr. Lee. ___ office is upstairs. | *His | He | Her :: he → his. ~~ he → his.
+c The dog is happy. It has ___ ball. | *its | it's | it :: its = the dog's; it's = it is. ~~ its = её (собаки); it's = it is.
+c My parents love ___ garden. | *their | they | there :: they → their. ~~ they → their.
+c Hi! What's ___ name? | *your | you | yours :: you → your. ~~ you → your.
+t She is a singer. ___ (she) voice is amazing. = Her :: she → her. ~~ she → her.
+t We are late. ___ (we) train is at six. = Our :: we → our. ~~ we → our.
+t He has a dog. ___ (he) dog is very old. = His :: he → his. ~~ he → his.
+f {They>Their} car is red. :: they → their. ~~ they → their.
+f Is this {you>your} coffee? :: you → your. ~~ you → your.
+o His wife is a famous actress. :: he → his. ~~ he → his.
+o What is your phone number? :: you → your. ~~ you → your.
+d New neighbors. Someone knocks on your door. ~~ Новые соседи. К вам кто-то стучится.
+- Hi! We're the new neighbors. My name's Rob, and this is Jill. | *Nice to meet you! Is she your wife? | Nice to meet you! Is she you wife? | Nice to meet you! Is she yours wife? :: your + noun. ~~ your + существительное.
+- Yes! And these are our kids. | *Hi, kids! What are their names? | Hi, kids! What are they names? | Hi, kids! What are there names? :: they → their. ~~ they → their.
+- Max and Lily. Max loves his guitar. | *Oh, great. Is his guitar loud? | Oh, great. Is he guitar loud? | Oh, great. Is her guitar loud? :: Max is a boy: his. ~~ Max — мальчик: his.
+- Very loud! | *Then our cat is very sad. | Then we cat is very sad. | Then us cat is very sad. :: we → our. ~~ we → our.
+
+=== a1-kates | Kate's car: 's for people ~~ Kate's car: 's у людей | my friend's house | People and things ~~ Люди и предметы
+> The owner comes first. Then 's. Then the thing. ~~ Сначала владелец. Потом 's. Потом предмет.
+# Person + 's + thing ~~ Человек + 's + предмет
+Put the *owner first*, then the thing. ~~ Владелец стоит *первым*. В русском порядок обратный: «машина Кати».
++ *Kate's* car is new.
++ This is my *brother's* room.
+! the car of Kate >> Kate's car
+? What's your ___ name? | *son's | son | sons is :: The name of your son. ~~ Имя вашего сына.
+# Many owners: s' ~~ Много владельцев: s'
+If the word already ends in the plural *-s*, add only *'*. ~~ Если слово уже во множественном числе на *-s*, добавьте только *'*.
+|One owner ~~ Один владелец|Many owners ~~ Много владельцев|
+|my *friend's* house|my *friends'* house|
+|the *boy's* room|the *boys'* room|
+But: *children's* books, *women's* shoes. ~~ Но: *children's* books, *women's* shoes.
+? This is my ___ house. Mom and Dad love it. | *parents' | parent | parents is :: Two parents: parents'. ~~ Родителей двое: parents'.
+# 's can also be "is" ~~ 's бывает и глаголом is
+Look at the next word. ~~ Посмотрите на следующее слово.
++ *Kate's* tired. (= Kate is tired)
++ *Kate's* phone is here. (= her phone)
+For things, English often uses *of*: *the name of the street*. ~~ О предметах часто говорят с *of*: *the name of the street*.
+?- "Tom's my best friend." Here 's means ___ . | *is | his | has :: Tom is my best friend. ~~ Tom is my best friend.
+%
+c Is this ___ bag? | *Emma's | Emma | of Emma :: Owner + 's. ~~ Владелец + 's.
+c My ___ birthday is in May. | *husband's | husband | husbands :: One husband: 's. ~~ Муж один: 's.
+c Where is the ___ room? They are five and seven. | *children's | childrens' | children :: children → children's. ~~ children → children's.
+c The ___ dog is very loud. | *neighbor's | neighbor | of neighbor :: Owner + 's. ~~ Владелец + 's.
+c What's the name of ___ ? | *this street | this street's | street's :: For things: of. ~~ О предметах: of.
+t This is my ___ (sister) laptop. Don't touch it! = sister's :: Owner + 's. ~~ Владелец + 's.
+t ___ (Max) wife is from China. = Max's :: Owner + 's. ~~ Владелец + 's.
+f It's {the house of Nick>Nick's house}. :: Person first, then 's. ~~ Сначала человек, потом 's.
+f My {mother>mother's} soup is the best. :: Owner + 's. ~~ Владелец + 's.
+o My brother's apartment is near the station. :: brother's + apartment. ~~ brother's + apartment.
+o What is your teacher's name? :: teacher's + name. ~~ teacher's + name.
+o Anna's children are very funny. :: Anna's + children. ~~ Anna's + children.
+d After the party. Your guests forgot many things at your home. ~~ После вечеринки. Гости забыли у вас много вещей.
+- Whose phone is this? | *It's Paul's phone. | It's the phone of Paul. | It's Paul phone. :: Paul's phone. ~~ Paul's phone.
+- And this red jacket? | *I think it's Lena's jacket. | I think it's Lena jacket. | I think it's jacket Lena's. :: Owner first. ~~ Владелец первый.
+- Oh no. There's a baby in the bedroom! | *That's my sister's baby. She's in the kitchen. | That's my sister baby. She's in the kitchen. | That's baby my sister's. She's in the kitchen. :: my sister's + baby. ~~ my sister's + baby.
+
+=== a1-adjectives | A big house, a happy man ~~ A big house, a happy man | big, old, beautiful, very | People and things ~~ Люди и предметы
+> Good news: English adjectives never change. ~~ Хорошая новость: английские прилагательные никогда не меняются.
+# Before the noun ~~ Перед существительным
+The adjective comes *before* the thing. ~~ Прилагательное стоит *перед* предметом, как и в русском.
++ a *big* house
++ an *old* friend
++ *hot* tea
+! a car red >> a red car
+? They have a ___ . | *small garden | garden small | small gardens :: Adjective + noun. ~~ Прилагательное + существительное.
+# No plural form ~~ Без множественного числа
+One thing or many: *big* is always just *big*. ~~ «Большой, большая, большие» — всё это просто *big*.
++ one *big* dog, two *big* dogs
+! two bigs dogs >> two big dogs
+? I like ___ movies. | *old | olds | an old :: Adjectives have no -s. ~~ У прилагательных нет -s.
+# After be ~~ После be
+You can also put it after *am, is, are*. Make it stronger with *very* or *really*. ~~ Прилагательное может стоять и после *am, is, are*. Усилить его можно словами *very* и *really*.
++ My room *is small*.
++ The food *is very good*.
++ I'm *really tired*.
+! The soup very hot. >> The soup is very hot.
+? Your children ___ . | *are very funny | very funny | are very funnys :: are + very + adjective. ~~ are + very + прилагательное.
+%
+c She has ___ . | *blue eyes | eyes blue | blues eyes :: Adjective first, no -s. ~~ Сначала прилагательное, без -s.
+c This is ___ hotel. | *an expensive | a expensive | expensive :: an + vowel sound. ~~ an + гласный звук.
+c The shoes ___ . | *are new | new | are news :: are + adjective. ~~ are + прилагательное.
+c It's a ___ day. | *very cold | cold very | very colds :: very + adjective + noun. ~~ very + прилагательное + существительное.
+c We need two ___ boxes. | *empty | emptys | empties :: No plural for adjectives. ~~ У прилагательных нет множественного числа.
+t My boss is ___ (young). She's 25. = young :: The form never changes. ~~ Форма не меняется.
+t They are ___ (difficult) questions. = difficult :: No -s, even with "questions". ~~ Без -s, даже перед "questions".
+f He's a {man tall>tall man}. :: Adjective before the noun. ~~ Прилагательное перед существительным.
+f I have two {goods>good} friends. :: No -s on adjectives. ~~ У прилагательных нет -s.
+f This coffee {very strong>is very strong}. :: You need the verb: is. ~~ Нужен глагол: is.
+o She is a very kind person. :: a + very + kind + person. ~~ a + very + kind + person.
+o The black shoes are really cheap. :: are + really + adjective. ~~ are + really + прилагательное.
+d Shopping for a sofa. You're in a furniture store with a friend. ~~ Покупаем диван. Вы с подругой в мебельном магазине.
+- Look at this one! | *It's a beautiful sofa. | It's a sofa beautiful. | It's beautiful sofa. :: a + adjective + noun. ~~ a + прилагательное + существительное.
+- And the price? | *It's very expensive! | It very expensive! | It's expensive very! :: is + very + adjective. ~~ is + very + прилагательное.
+- What about these two chairs? | *They're nice, but we need big chairs. | They're nice, but we need bigs chairs. | They're nice, but we need chairs big. :: Adjectives have no -s. ~~ У прилагательных нет -s.
+- Are you tired? | *Yes. My feet are tired. I'm happy to sit! | Yes. My feet tired. I'm happy to sit! | Yes. My feet are tireds. I'm happy to sit! :: are + adjective. ~~ are + прилагательное.
+
+=== a1-there-is | There is, there are ~~ There is, there are | There's a cat on my bed | People and things ~~ Люди и предметы
+> What exists, and where: There is a park in the city. ~~ Что есть и где. «В городе есть парк» → There is a park in the city.
+# is or are? ~~ is или are?
+*There is* + one thing. *There are* + many things. ~~ *There is* + один предмет. *There are* + много предметов.
++ *There is* (*there's*) a bank near here.
++ *There are* two beds in the room.
+! In the room is a table. >> There's a table in the room.
+?- ___ five people in my family. | *There are | There is | They are :: Five people: are. ~~ Пять человек: are.
+# No and questions ~~ Отрицания и вопросы
+|One ~~ Один|Many ~~ Много|
+|There *isn't* a pool.|There *aren't* any shops.|
+|*Is there* a pool?|*Are there* any shops?|
+|Yes, there *is*.|No, there *aren't*.|
+With many things, add *any* in questions and with *not*. ~~ Когда предметов много, в вопросах и отрицаниях добавляйте *any*.
+? ___ a pharmacy on this street? | *Is there | There is | Is it :: Question: Is there...? ~~ Вопрос: Is there...?
+# There is or it is? ~~ There is или it is?
+*There's* tells about something *new*. Then use *it's* to say more. ~~ *There's* сообщает о чём-то *новом*. А подробности — уже с *it's*.
++ *There's* a new café on our street. *It's* very nice.
+? There's a man at the door. ___ very wet. | *He's | There's | There are :: Now we know him: he. ~~ Теперь мы о нём знаем: he.
+%
+c- ___ a good movie on TV tonight. | *There's | It's | There are :: One movie, new information. ~~ Один фильм, новая информация.
+c There ___ any chairs in this room! | *aren't | isn't | not :: chairs = many. ~~ chairs — много.
+c How many windows ___ in your apartment? | *are there | there are | is there :: Question: are + there. ~~ Вопрос: are + there.
+c Is there a bus to the airport? – Yes, ___ . | *there is | it is | there's :: Long form after "yes". ~~ После "yes" полная форма.
+c There ___ milk in the fridge. | *is some | are some | some :: Milk: you can't count it → is. ~~ Milk не посчитать → is.
+t There ___ (be) three hotels in this town. = are :: Three: are. ~~ Three: are.
+t ___ (be) there a bathroom here? = Is :: One: is. ~~ Один: is.
+t There ___ (not / be) a cloud in the sky. = isn't ; is not :: One: isn't. ~~ Один: isn't.
+f {It is>There is} a spider in the bathroom! :: Something new: there is. ~~ Что-то новое: there is.
+f There {is>are} many tourists here. :: many → are. ~~ many → are.
+o There is a letter for you. :: There is + one thing. ~~ There is + один предмет.
+o There are no eggs in the fridge. :: There are no + plural. ~~ There are no + множественное число.
+d Renting an apartment. You call the owner of an apartment. ~~ Снимаем квартиру. Вы звоните хозяину квартиры.
+- Hello! Yes, the apartment is free. | *Great. Is there a washing machine? | Great. There is a washing machine? | Great. Is it a washing machine? :: Question: Is there...? ~~ Вопрос: Is there...?
+- Yes, there is. It's in the bathroom. | *And how many rooms are there? | And how many rooms there are? | And how many rooms is there? :: are + there. ~~ are + there.
+- There are two rooms and a kitchen. | *Are there any shops near the house? | Is there any shops near the house? | There are any shops near the house? :: shops = many → are. ~~ shops — много → are.
+- Of course. But there's one small problem... | *Oh no. Is there a disco downstairs? | Oh no. There a disco downstairs? | Oh no. Are there a disco downstairs? :: One disco: is there. ~~ Одна дискотека: is there.
+
+=== a1-have | have and has ~~ have и has | I have a car, she has a cat | People and things ~~ Люди и предметы
+> Your things, your family, your problems: I have a car. The person comes first. ~~ «У меня есть машина» → I have a car. Человек стоит первым.
+# have or has? ~~ have или has?
+*I, you, we, they have*. *He, she, it has*. ~~ *I, you, we, they have*. *He, she, it has*.
++ I *have* two brothers.
++ She *has* long hair.
++ The hotel *has* a pool.
+! At me is a dog. >> I have a dog.
+? My sister ___ three cats. | *has | have | is :: she → has. ~~ she → has.
+# No and questions ~~ Отрицания и вопросы
+Use *don't / doesn't have* and *do / does ... have?* ~~ Говорите *don't / doesn't have* и *do / does ... have?*
+|I, you, we, they|he, she, it|
+|I *don't have* a car.|He *doesn't have* a car.|
+|*Do* you *have* a pen?|*Does* she *have* kids?|
+After *doesn't* and *does*, say *have*, not has. ~~ После *doesn't* и *does* говорите *have*, а не has.
+? He ___ a TV. | *doesn't have | doesn't has | hasn't a :: doesn't + have. ~~ doesn't + have.
+# have breakfast, have a shower ~~ have breakfast, have a shower
+*Have* is not only "own". ~~ *Have* — это не только «иметь».
++ We *have breakfast* at eight.
++ I *have a shower* in the morning.
++ *Have a nice day!*
+The British often say *I've got a car*. It means the same. ~~ Британцы часто говорят *I've got a car*. Смысл тот же.
+? They always ___ lunch at work. | *have | has | are :: they → have. ~~ they → have.
+%
+c I ___ a headache. | *have | has | am :: I → have. ~~ I → have.
+c Our house ___ a big kitchen. | *has | have | is :: house = it → has. ~~ house — это it → has.
+c ___ you have a minute? | *Do | Does | Are :: you → do. ~~ you → do.
+c She doesn't ___ any money. | *have | has | having :: After doesn't: have. ~~ После doesn't: have.
+c We ___ dinner at seven every day. | *have | has | are :: we → have. ~~ we → have.
+t My father ___ (have) a very old car. = has :: he → has. ~~ he → has.
+t I ___ (not / have) time today. = don't have ; do not have :: I → don't have. ~~ I → don't have.
+t ___ (you / have) a brother? = Do you have :: Do + you + have. ~~ Do + you + have.
+f Does he {has>have} children? :: After does: have. ~~ После does: have.
+f My friends {has>have} a boat. :: friends = they → have. ~~ friends — это they → have.
+o Do you have a room for two? :: Do + you + have. ~~ Do + you + have.
+o She has green eyes and dark hair. :: she → has. ~~ she → has.
+d A new pet. You're at an animal shelter. You want a dog. ~~ Новый питомец. Вы в приюте для животных и хотите собаку.
+- Hello! Do you have a big apartment? | *No, but I have a garden. | No, but I has a garden. | No, but at me is a garden. :: I → have. ~~ I → have.
+- Good. Do you have other animals? | *Yes. My daughter has a rabbit. | Yes. My daughter have a rabbit. | Yes. My daughter is a rabbit. :: she → has. ~~ she → has.
+- This is Rocky. He's twelve. | *Oh! Does he have a problem with his ear? | Oh! Does he has a problem with his ear? | Oh! Do he have a problem with his ear? :: Does + he + have. ~~ Does + he + have.
+- No, he's fine. He just has funny ears. | *I don't have any questions. He's perfect! | I haven't any a questions. He's perfect! | I doesn't have any questions. He's perfect! :: I → don't have. ~~ I → don't have.
+
+=== a1-do | I work, she works ~~ I work, she works | He lives in Moscow | Every day ~~ Каждый день
+> Your everyday life: work, coffee, sleep, repeat. Only one letter to remember. ~~ Ваша обычная жизнь: работа, кофе, сон и снова. Запомнить нужно всего одну букву.
+# I, you, we, they: no change ~~ I, you, we, they: ничего не меняем
+Use the *present simple* for things that happen every day, always or usually. ~~ *Present Simple* нужен для того, что бывает каждый день, всегда или обычно.
++ I *drink* coffee in the morning.
++ They *live* in Berlin.
+! I am work in a bank. >> I work in a bank.
+? We ___ English every day. | *study | studies | are study :: we → study. ~~ we → study.
+# He, she, it: add -s ~~ He, she, it: добавьте -s
+This little *-s* is the most famous mistake in English. ~~ Эта маленькая *-s* — самая знаменитая ошибка в английском.
+|I, you, we, they|he, she, it|
+|I *work*|she *works*|
+|you *like*|he *likes*|
+|they *open*|it *opens*|
+! She live here. >> She lives here.
+? My brother ___ in a hospital. | *works | work | working :: My brother = he → -s. ~~ My brother — это he → -s.
+# -es, -ies and does ~~ -es, -ies и does
+|Verb ~~ Глагол|he, she, it|
+|go, do|*goes, does*|
+|watch, wash, finish|watch*es*, wash*es*, finish*es*|
+|study, fly (letter + y) ~~ study, fly (согласная + y)|stud*ies*, fl*ies*|
+|play, say (vowel + y) ~~ play, say (гласная + y)|play*s*, say*s*|
+|have|*has*|
+? She ___ TV in bed. | *watches | watchs | watch :: -ch: add -es. ~~ -ch: добавляем -es.
+%
+c The train ___ at nine. | *leaves | leave | leavies :: The train = it → -s. ~~ The train — это it → -s.
+c I ___ tea, not coffee. | *like | likes | am like :: I → like. ~~ I → like.
+c My father ___ to work by bus. | *goes | go | gos :: he → goes. ~~ he → goes.
+c Cats ___ a lot. | *sleep | sleeps | is sleep :: Cats = they → sleep. ~~ Cats — это they → sleep.
+c Maria ___ three languages. | *speaks | speak | speakes :: she → speaks. ~~ she → speaks.
+c The baby ___ every night. | *cries | crys | cry :: cry → cries. ~~ cry → cries.
+t My wife ___ (cook) very well. = cooks :: she → -s. ~~ she → -s.
+t My neighbors ___ (play) loud music. = play :: they → play. ~~ they → play.
+t He ___ (finish) work at six. = finishes :: -sh: add -es. ~~ -sh: добавляем -es.
+f Tom {live>lives} with his parents. :: he → lives. ~~ he → lives.
+f We {eats>eat} dinner at home. :: we → eat. ~~ we → eat.
+o My sister works in a small shop. :: she → works. ~~ she → works.
+o They drink tea with milk. :: they → drink. ~~ they → drink.
+s I, you, we, they ~~ I, you, we, they: eat; go; study; have || he, she, it ~~ he, she, it: eats; goes; studies; has
+d A long flight. The woman next to you wants to talk. ~~ Долгий перелёт. Соседка хочет поговорить.
+- So, what's your job? | *I work in a school. | I works in a school. | I am work in a school. :: I → work. ~~ I → work.
+- Oh, nice! My husband is a teacher too. | *Really? My wife teaches music. | Really? My wife teach music. | Really? My wife teachs music. :: teach → teaches. ~~ teach → teaches.
+- Wonderful! And your children? | *My son plays the drums. All day. | My son play the drums. All day. | My son plaies the drums. All day. :: play → plays. ~~ play → plays.
+
+=== a1-dont | don't and doesn't ~~ don't и doesn't | I don't smoke, he doesn't eat meat | Every day ~~ Каждый день
+> To say no, English needs a helper: do. ~~ Чтобы сказать «не», английскому нужен помощник: do.
+# I don't ~~ I don't
+Put *don't* (= do not) before the verb. ~~ Поставьте *don't* (= do not) перед глаголом.
++ I *don't eat* meat.
++ We *don't live* here.
+! I not smoke. >> I don't smoke.
+? They ___ TV. | *don't watch | not watch | aren't watch :: don't + verb. ~~ don't + глагол.
+# He doesn't ~~ He doesn't
+With *he, she, it*, use *doesn't*. The *-s* moves to the helper, so the verb has *no -s*. ~~ С *he, she, it* говорите *doesn't*. Буква *-s* переходит к помощнику, поэтому у глагола её *уже нет*.
+|Yes ~~ Да|No ~~ Нет|
+|She *likes* fish.|She *doesn't like* fish.|
+|It *works*.|It *doesn't work*.|
+! He doesn't likes me. >> He doesn't like me.
+? My phone ___ . | *doesn't work | don't work | doesn't works :: it → doesn't + work. ~~ it → doesn't + work.
+# don't or 'm not? ~~ don't или 'm not?
+*Verb* (work, like, go) → *don't*. *Be* (tired, at home, a doctor) → *'m not, isn't, aren't*. ~~ *Глагол* (work, like, go) → *don't*. *Be* (tired, at home, a doctor) → *'m not, isn't, aren't*.
++ I *don't work* on Sundays. I*'m not* at work on Sundays.
+? I ___ hungry, thanks. | *'m not | don't | doesn't :: Hungry is not a verb: I'm not. ~~ Hungry — не глагол: I'm not.
+%
+c I ___ your name. Sorry! | *don't know | not know | doesn't know :: I → don't + verb. ~~ I → don't + глагол.
+c She ___ a car. She takes the bus. | *doesn't drive | don't drive | doesn't drives :: she → doesn't + drive. ~~ she → doesn't + drive.
+c The shop ___ on Mondays. | *doesn't open | don't open | not opens :: The shop = it → doesn't. ~~ The shop — это it → doesn't.
+c My parents ___ English. | *don't speak | doesn't speak | aren't speak :: they → don't. ~~ they → don't.
+c We ___ rich, but we're happy. | *aren't | don't | doesn't :: Rich is not a verb. ~~ Rich — не глагол.
+t He ___ (not / eat) breakfast. = doesn't eat ; does not eat :: he → doesn't + eat. ~~ he → doesn't + eat.
+t I ___ (not / like) cold weather. = don't like ; do not like :: I → don't. ~~ I → don't.
+t It ___ (not / rain) here in summer. = doesn't rain ; does not rain :: it → doesn't. ~~ it → doesn't.
+f She {don't>doesn't} understand me. :: she → doesn't. ~~ she → doesn't.
+f My dog doesn't {bites>bite}. :: After doesn't: no -s. ~~ После doesn't нет -s.
+o I don't drink coffee in the evening. :: don't + drink. ~~ don't + drink.
+o He doesn't want a new job. :: doesn't + want. ~~ doesn't + want.
+d Dinner at a friend's house. Your friend cooks dinner. You are a difficult guest. ~~ Ужин у подруги. Она приготовила ужин, а вы трудный гость.
+- Here you are! Chicken with rice. | *Oh, sorry! I don't eat meat. | Oh, sorry! I not eat meat. | Oh, sorry! I'm not eat meat. :: I → don't + eat. ~~ I → don't + eat.
+- No problem. Fish for you, and your husband can have the chicken. | *He doesn't like chicken. | He don't like chicken. | He doesn't likes chicken. :: he → doesn't + like. ~~ he → doesn't + like.
+- Hmm. What about some cheese? | *We don't eat cheese, but the bread is great! | We doesn't eat cheese, but the bread is great! | We aren't eat cheese, but the bread is great! :: we → don't. ~~ we → don't.
+
+=== a1-do-you | Do you...? Does she...? ~~ Do you...? Does she...? | Do you speak English? | Every day ~~ Каждый день
+> The same helper, do, makes questions too. Put it first. ~~ Тот же помощник do строит и вопросы. Поставьте его первым.
+# Do + you + verb ~~ Do + you + глагол
+|Sentence ~~ Предложение|Question ~~ Вопрос|
+|You *like* jazz.|*Do* you *like* jazz?|
+|They *live* here.|*Do* they *live* here?|
+! You like jazz? >> Do you like jazz?
+? ___ English? | *Do you speak | You speak | Are you speak :: Do + you + verb. ~~ Do + you + глагол.
+# Does + she + verb ~~ Does + she + глагол
+With *he, she, it*, the helper is *does*. The verb has *no -s*. ~~ С *he, she, it* помощник — *does*. У глагола *нет -s*.
++ *Does* she *work* here?
++ *Does* it *hurt*?
+! Does he works here? >> Does he work here?
+? ___ your husband cook? | *Does | Do | Is :: he → does. ~~ he → does.
+# Short answers ~~ Короткие ответы
+Answer with the *helper*, not with the verb. ~~ Отвечайте *помощником*, а не глаголом.
++ *Do* you smoke? – Yes, I *do*. / No, I *don't*.
++ *Does* she drive? – Yes, she *does*. / No, she *doesn't*.
+! Do you like tea? – Yes, I like. >> Do you like tea? – Yes, I do.
+? Does the bus stop here? – Yes, it ___ . | *does | stops | do :: Does...? – Yes, it does. ~~ Does...? – Yes, it does.
+%
+c ___ you have a map? | *Do | Are | Does :: you → do. ~~ you → do.
+c ___ your parents live in the city? | *Do | Does | Are :: they → do. ~~ they → do.
+c Does this train ___ to the airport? | *go | goes | going :: After does: go. ~~ После does: go.
+c Do they work on Saturday? – No, they ___ . | *don't | doesn't | aren't :: Do...? – don't. ~~ Do...? – don't.
+c ___ you tired? | *Are | Do | Does :: Tired is not a verb: use be. ~~ Tired — не глагол: нужен be.
+t ___ (you / like) spicy food? = Do you like :: Do + you + like. ~~ Do + you + like.
+t ___ (she / play) tennis? = Does she play :: Does + she + play. ~~ Does + she + play.
+t Does he live alone? – Yes, he ___ . = does :: Does...? – Yes, he does. ~~ Does...? – Yes, he does.
+f {Do>Does} the hotel have parking? :: the hotel = it → does. ~~ the hotel — это it → does.
+f Does your cat {sleeps>sleep} in your bed? :: After does: no -s. ~~ После does нет -s.
+o Do you take credit cards? :: Do + you + take. ~~ Do + you + take.
+o Does your brother speak German? :: Does + your brother + speak. ~~ Does + your brother + speak.
+d A language exchange. You meet a new conversation partner online. ~~ Языковой обмен. Вы знакомитесь с новым собеседником в интернете.
+- Hi! I'm from Canada. Do you like sports? | *Yes, I do. Do you play hockey? | Yes, I like. Do you play hockey? | Yes, I do. You play hockey? :: Yes, I do. Do + you + play. ~~ Yes, I do. Do + you + play.
+- No, I don't! But my sister does. | *Does she play in a team? | Does she plays in a team? | Do she play in a team? :: Does + she + play. ~~ Does + she + play.
+- Yes. She's very good. Do you live alone? | *No, I don't. I live with two cats. | No, I'm not. I live with two cats. | No, I not. I live with two cats. :: Do...? – No, I don't. ~~ Do...? – No, I don't.
+
+=== a1-wh | What, where, when, why, how ~~ What, where, when, why, how | Where do you live? | Every day ~~ Каждый день
+> Six words, and you can ask about anything. ~~ Шесть слов — и вы можете спросить о чём угодно.
+# The question words ~~ Вопросительные слова
+|Word ~~ Слово|Asks about ~~ О чём спрашивает|
+|*what*|a thing ~~ что, какой|
+|*who*|a person ~~ кто|
+|*where*|a place ~~ где, куда|
+|*when*, *what time*|time ~~ когда, во сколько|
+|*why*|a reason: *because...* ~~ почему: *because...*|
+|*how*|the way ~~ как|
+?- ___ is your birthday? – In June. | *When | Where | Who :: In June = time. ~~ In June — это время.
+# Word + do + you + verb ~~ Слово + do + you + глагол
+Start with the question word. The rest is a normal question. ~~ Начните с вопросительного слова. Дальше обычный вопрос.
+|Word ~~ Слово|Helper ~~ Помощник|Who ~~ Кто|Verb ~~ Глагол|
+|*Where*|do|you|live?|
+|*What time*|does|she|start?|
+|*Why*|do|they|laugh?|
+! Where you live? >> Where do you live?
+? What time ___ work? | *do you start | you start | start you :: do + you + start. ~~ do + you + start.
+# how much, how many, how old... ~~ how much, how many, how old...
+|Question ~~ Вопрос|Answer ~~ Ответ|
+|*How much* is it?|$20.|
+|*How many* kids do you have?|Two.|
+|*How old* are you?|I'm 40.|
+|*How often* do you cook?|Every day.|
+?- ___ is this jacket? – Fifty dollars. | *How much | How many | How old :: Price: how much. ~~ Цена: how much.
+%
+c- ___ do you go to work? – By bus. | *How | Where | When :: By bus = the way. ~~ By bus — это способ.
+c- ___ are you sad? – Because my cat is sick. | *Why | What | Who :: Because → why. ~~ Because → why.
+c Where ___ your sister work? | *does | do | is :: she → does. ~~ she → does.
+c What ___ for breakfast? | *do you eat | you eat | does you eat :: do + you + eat. ~~ do + you + eat.
+c How ___ sisters do you have? | *many | much | old :: You can count sisters. ~~ Сестёр можно посчитать.
+c- ___ is that woman? – My boss. | *Who | What time | Where :: A person: who. ~~ Человек: who.
+t What time ___ (the movie / start)? = does the movie start :: does + the movie + start. ~~ does + the movie + start.
+t Where ___ (you / buy) your bread? = do you buy :: do + you + buy. ~~ do + you + buy.
+f Why {you learn>do you learn} English? :: You need the helper: do. ~~ Нужен помощник: do.
+f When does she {comes>come} home? :: After does: no -s. ~~ После does нет -s.
+o How often do you call your mother? :: How often + do + you + call. ~~ How often + do + you + call.
+o What does this word mean? :: What + does + this word + mean. ~~ What + does + this word + mean.
+d First day at the gym. The trainer asks you questions. You have questions, too. ~~ Первый день в спортзале. Тренер задаёт вопросы. У вас они тоже есть.
+- Welcome! How often do you exercise? | *Never. How much does it cost? | Never. How many does it cost? | Never. How much it costs? :: Price: how much + does it cost. ~~ Цена: how much + does it cost.
+- Thirty dollars a month. When do you want to start? | *Tomorrow. What time do you open? | Tomorrow. What time you open? | Tomorrow. What time does you open? :: do + you + open. ~~ do + you + open.
+- At six in the morning. | *Six?! Why do people come at six? | Six?! Why people come at six? | Six?! Why does people come at six? :: people = they → do. ~~ people — это they → do.
+
+=== a1-always | always, usually, never ~~ always, usually, never | I never eat breakfast | Every day ~~ Каждый день
+> How often? Small words with a fixed place in the sentence. ~~ Как часто? Маленькие слова, у которых в предложении строгое место.
+# From always to never ~~ От always до never
+|Word ~~ Слово|How often ~~ Как часто|
+|*always*|100% ~~ всегда, 100%|
+|*usually*|80% ~~ обычно, 80%|
+|*often*|60% ~~ часто, 60%|
+|*sometimes*|40% ~~ иногда, 40%|
+|*rarely*|10% ~~ редко, 10%|
+|*never*|0% ~~ никогда, 0%|
+?- I ___ drink coffee. I hate it! | *never | always | often :: Hate = 0%. ~~ Hate = 0%.
+# Before the verb, after be ~~ Перед глаголом, но после be
+These words go *before the verb*, but *after am, is, are*. ~~ Эти слова стоят *перед глаголом*, но *после am, is, are*.
++ I *usually get up* at seven.
++ She *doesn't often cook*.
++ He *is always* late.
+! He always is late. >> He is always late.
+? We ___ pizza on Fridays. | *always eat | eat always | are always eat :: always + verb. ~~ always + глагол.
+# Never is already negative ~~ В never уже есть «не»
+In some languages you need two negatives. In English one is enough. ~~ По-русски отрицания два: «никогда *не* ем». По-английски хватает одного.
+! I don't never eat fish. >> I never eat fish.
+Longer phrases go at the *end*: *every day, once a week, twice a month*. ~~ Длинные выражения стоят *в конце*: *every day, once a week, twice a month*.
++ I call my mother *every day*.
+? She ___ sugar in her tea. | *never puts | doesn't never put | puts never :: One negative only. ~~ Только одно отрицание.
+%
+c He ___ . | *is never at home | never is at home | is at home never :: After be: is never. ~~ После be: is never.
+c I ___ my keys! | *often lose | lose often | am often lose :: often + verb. ~~ often + глагол.
+c Do you ___ work on Sundays? | *usually | every week | never not :: usually goes before the verb. ~~ usually стоит перед глаголом.
+c We go to the movies ___ . | *once a month | often a month | always :: Long phrases go at the end. ~~ Длинные выражения стоят в конце.
+c The kids ___ hungry after school. | *are always | always are | always :: After be. ~~ После be.
+t I ___ (never / eat) fast food. = never eat :: never + verb. ~~ never + глагол.
+t My boss ___ (always / be) busy. = is always ; 's always :: be first, then always. ~~ Сначала be, потом always.
+t She ___ (sometimes / walk) to work. = sometimes walks :: sometimes + verb with -s. ~~ sometimes + глагол с -s.
+f He {goes never>never goes} to the dentist. :: never + verb. ~~ never + глагол.
+f I {don't never>never} watch TV. :: One negative is enough. ~~ Хватает одного отрицания.
+o I usually have lunch at one. :: usually + verb. ~~ usually + глагол.
+o Trains are often late in winter. :: are + often. ~~ are + often.
+d At the doctor's. The doctor asks about your habits. ~~ У врача. Врач расспрашивает о ваших привычках.
+- How often do you exercise? | *I sometimes run. | I run sometimes never. | I am sometimes run. :: sometimes + verb. ~~ sometimes + глагол.
+- Hmm. And what time do you go to bed? | *I usually go to bed at two. | I go usually to bed at two. | I'm usually go to bed at two. :: usually + verb. ~~ usually + глагол.
+- At two?! Do you eat vegetables? | *I never eat vegetables. But I'm always happy! | I don't never eat vegetables. But I'm always happy! | I never eat vegetables. But I always am happy! :: One negative; be + always. ~~ Одно отрицание; be + always.
+
+=== a1-me | me, him, her, them ~~ me, him, her, them | I love you, call me | Every day ~~ Каждый день
+> I love him. He loves me? The word changes when the action goes to it. ~~ I love him. He loves me? Слово меняется, когда действие направлено на него.
+# Before and after the verb ~~ До глагола и после
+|Before the verb ~~ До глагола|After the verb ~~ После глагола|
+|*I*|*me*|
+|*you*|*you*|
+|*he*|*him*|
+|*she*|*her*|
+|*it*|*it*|
+|*we*|*us*|
+|*they*|*them*|
++ *She* loves *him*, but *he* doesn't love *her*.
+! I know he. >> I know him.
+? That's Tom. Do you know ___ ? | *him | he | his :: After the verb: him. ~~ После глагола: him.
+# After little words ~~ После предлогов
+After *with, for, to, at, about* use *me, him, her* too. ~~ После *with, for, to, at, about* тоже нужны *me, him, her*.
++ Come *with me*!
++ This present is *for you*.
++ Look *at them*!
+! This is for she. >> This is for her.
+? Anna is angry. Don't talk to ___ . | *her | she | hers :: to + her. ~~ to + her.
+# it and them for things ~~ it и them о предметах
+A thing is never *he* or *she* in English. It's *it* or *them*. ~~ По-русски предмет — «он» или «она», а по-английски — *it* или *them*.
++ This *book* is great. Read *it*!
++ I like these *shoes*. I want *them*.
+In English you can't stop after *like* or *want*: Do you like tea? – Yes, I love *it*. ~~ После *like* или *want* нельзя замолчать: Do you like tea? – Yes, I love *it*.
+? Where are my keys? I can't find ___ . | *them | it | they :: keys = many: them. ~~ keys — много: them.
+%
+c Can you help ___ , please? | *us | we | our :: After the verb: us. ~~ После глагола: us.
+c- I like this song. I listen to ___ every day. | *it | him | them :: song = it. ~~ song = it.
+c ___ love their grandmother. | *They | Them | Their :: Before the verb: they. ~~ До глагола: they.
+c My son is five. I read to ___ at night. | *him | he | his :: to + him. ~~ to + him.
+c Listen to ___ ! I'm your father. | *me | I | my :: to + me. ~~ to + me.
+c- Is Olga here? This letter is for ___ . | *her | she | him :: for + her. ~~ for + her.
+t We're in the kitchen. Come and sit with ___ (we). = us :: with + us. ~~ with + us.
+t My parents live far away. I miss ___ (they). = them :: After the verb: them. ~~ После глагола: them.
+f I see {she>her} every morning. :: After the verb: her. ~~ После глагола: her.
+f {Me>I} like your hat. :: Before the verb: I. ~~ До глагола: I.
+o Please call me in the evening. :: call + me. ~~ call + me.
+o He always sits next to us. :: next to + us. ~~ next to + us.
+s Before the verb ~~ До глагола: I; he; we; they || After the verb ~~ После глагола: me; him; us; them
+d A love story. Your friend is in love and asks for help. ~~ История любви. Ваш друг влюбился и просит помощи.
+- I like Lisa from work. What do I do? | *Talk to her! | Talk to she! | Talk to hers! :: to + her. ~~ to + her.
+- But she doesn't know me. | *Then invite her for coffee. | Then invite she for coffee. | Then invite him for coffee. :: Lisa: her. ~~ Lisa: her.
+- And what about flowers? | *Good idea! Buy them today. | Good idea! Buy they today. | Good idea! Buy it today. :: flowers = many: them. ~~ flowers — много: them.
+- She's here! Oh no. She has a boyfriend! | *I'm sorry. Come and have coffee with us. | I'm sorry. Come and have coffee with we. | I'm sorry. Come and have coffee with our. :: with + us. ~~ with + us.
+
+=== a1-doing | I'm working now ~~ I'm working now | She's sleeping, it's raining | Now, can and please ~~ Сейчас, умения и просьбы
+> Look around. What is happening right now? ~~ Оглянитесь. Что происходит прямо сейчас?
+# be + verb + -ing ~~ be + глагол + -ing
+Use the *present continuous* for actions at this moment. You need *two parts*. ~~ *Present Continuous* — о действиях в этот момент. Нужны *две части*.
+|Who ~~ Кто|be|-ing|
+|I|*am*|work*ing*|
+|he, she, it|*is*|work*ing*|
+|we, you, they|*are*|work*ing*|
++ I*'m reading* a book now.
++ Look! It*'s snowing*!
+! I working now. >> I'm working now.
+? Shh! The baby ___ . | *is sleeping | sleeping | is sleep :: is + sleeping. ~~ is + sleeping.
+# No and questions ~~ Отрицания и вопросы
+There's nothing new here: do the same as with *be*. ~~ Здесь ничего нового: всё как с глаголом *be*.
++ She *isn't working* today.
++ *Are* you *listening* to me?
++ *What are* you *doing*?
+! Do you listening? >> Are you listening?
+? What ___ ? – I'm making pizza. | *are you doing | you are doing | do you doing :: are + you + doing. ~~ are + you + doing.
+# Spelling ~~ Как писать
+|Verb ~~ Глагол|-ing|
+|most verbs: read, play ~~ большинство: read, play|read*ing*, play*ing*|
+|-e: make, write|mak*ing*, writ*ing*|
+|short: run, sit, stop ~~ короткие: run, sit, stop|run*ning*, sit*ting*, stop*ping*|
+|-ie: lie, die|l*ying*, d*ying*|
+? They're ___ in the park. | *running | runing | runeing :: run → running. ~~ run → running.
+%
+c I can't talk now. I ___ . | *'m driving | driving | 'm drive :: am + driving. ~~ am + driving.
+c Look! Those people ___ . | *are dancing | is dancing | dancing :: people = they → are. ~~ people — это they → are.
+c It ___ . Take an umbrella. | *'s raining | raining | 's rain :: is + raining. ~~ is + raining.
+c ___ he wearing a hat? | *Is | Does | Are :: Is + he + wearing. ~~ Is + he + wearing.
+c We ___ TV. You can turn it off. | *aren't watching | don't watching | not watching :: aren't + watching. ~~ aren't + watching.
+t Dad ___ (cook) dinner right now. = is cooking ; 's cooking :: is + cooking. ~~ is + cooking.
+t I ___ (write) an email. = am writing ; 'm writing :: write → writing. ~~ write → writing.
+t Why ___ (you / laugh)? = are you laughing :: are + you + laughing. ~~ are + you + laughing.
+f The children {playing>are playing} outside. :: You need are. ~~ Нужен are.
+f She's {siting>sitting} next to me. :: sit → sitting. ~~ sit → sitting.
+o What are you looking for? :: What + are + you + -ing. ~~ What + are + you + -ing.
+o My phone isn't working today. :: isn't + working. ~~ isn't + working.
+d A video call. Your friend calls you. It's very loud. ~~ Видеозвонок. Вам звонит подруга. Вокруг очень шумно.
+- Hi! What are you doing? | *I'm cooking. What about you? | I cooking. What about you? | I'm cook. What about you? :: am + cooking. ~~ am + cooking.
+- I'm sitting in a café. What's that noise? | *My neighbors are having a party. | My neighbors having a party. | My neighbors is having a party. :: are + having. ~~ are + having.
+- Wait. Is something burning? | *Oh no! My dinner is burning! | Oh no! My dinner burning! | Oh no! My dinner is burn! :: is + burning. ~~ is + burning.
+
+=== a1-can | can and can't ~~ can и can't | I can swim. Can you help me? | Now, can and please ~~ Сейчас, умения и просьбы
+> One word for "I know how", "it's possible" and "please". ~~ Одно слово для «умею», «можно» и «пожалуйста».
+# I can swim ~~ I can swim
+*Can* is the same for everyone. After it, use the verb with *no to and no -s*. ~~ *Can* одинаково для всех. После него глагол *без to и без -s*.
++ I *can swim*.
++ She *can speak* Chinese.
+! He cans swim. / He can to swim. >> He can swim.
+? My daughter ___ the piano. | *can play | can plays | can to play :: can + verb. ~~ can + глагол.
+# can't ~~ can't
+The negative is *can't* (= cannot). ~~ Отрицание — *can't* (= cannot).
++ I *can't sleep*.
++ We *can't come* tomorrow.
+! I don't can cook. >> I can't cook.
+? I ___ you. It's too loud. | *can't hear | don't can hear | can't to hear :: can't + verb. ~~ can't + глагол.
+# Can you...? Can I...? ~~ Can you...? Can I...?
+Move *can* to the front. No *do*! You can ask for *help* or for *permission*. ~~ Поставьте *can* в начало. Никакого *do*! Так просят *помочь* или *разрешить*.
++ *Can you* swim? – Yes, I *can*. / No, I *can't*.
++ *Can you* help me, please?
++ *Can I* sit here?
+? ___ open the window, please? | *Can you | Do you can | You can to :: can + you. ~~ can + you.
+%
+c A penguin is a bird, but it ___ . | *can't fly | can't flies | doesn't can fly :: can't + fly. ~~ can't + fly.
+c ___ your brother drive? | *Can | Does can | Cans :: Can goes first. ~~ Can идёт первым.
+c Can you see the sea? – Yes, we ___ . | *can | do | see :: Can...? – Yes, we can. ~~ Can...? – Yes, we can.
+c She can ___ four languages. | *speak | speaks | to speak :: can + verb. ~~ can + глагол.
+c Can I ___ your phone for a minute? | *use | to use | using :: can + verb. ~~ can + глагол.
+t I'm sorry, I ___ (not / find) your letter. = can't find ; cannot find :: can't + find. ~~ can't + find.
+t ___ (you / play) chess? = Can you play ; Do you play :: Can + you + play. ~~ Can + you + play.
+f He can {to cook>cook} very well. :: No "to" after can. ~~ После can нет "to".
+f {Do you can>Can you} close the door? :: Can goes first, no "do". ~~ Can идёт первым, без "do".
+f She {don't can>can't} come today. :: can + not = can't. ~~ can + not = can't.
+o Can I pay by card? :: Can + I + pay. ~~ Can + I + pay.
+o My grandmother can use a computer. :: can + use. ~~ can + use.
+d A job in a hotel. The manager asks what you can do. ~~ Работа в отеле. Менеджер спрашивает, что вы умеете.
+- Can you speak French? | *No, I can't, but I can speak German. | No, I don't can, but I can speak German. | No, I can't, but I can to speak German. :: can't; can + speak. ~~ can't; can + speak.
+- Good. Can you cook? | *Yes. I can make fifty kinds of soup. | Yes. I can to make fifty kinds of soup. | Yes. I can making fifty kinds of soup. :: can + make. ~~ can + make.
+- Interesting! Do you have any questions? | *Can I start on Monday? | Do I can start on Monday? | I can to start on Monday? :: Can + I + start. ~~ Can + I + start.
+
+=== a1-imperative | Open the door. Don't worry. ~~ Open the door. Don't worry. | Sit down, please. Let's go! | Now, can and please ~~ Сейчас, умения и просьбы
+> The easiest grammar in the book: just the verb. ~~ Самая лёгкая грамматика на свете: просто глагол.
+# Do it! ~~ Сделай это!
+To tell somebody what to do, use *only the verb*. It's the same for one person and for many. ~~ Чтобы сказать, что сделать, нужен *только глагол*. Одинаково и для одного человека, и для многих.
++ *Turn* left at the bank.
++ *Sit* down, please.
++ *Have* a good day!
+Add *please*, or it can sound rude. ~~ Добавляйте *please*, иначе может прозвучать грубо.
+! You close the door. >> Close the door, please.
+? ___ your shoes here, please. | *Leave | Leaves | To leave :: Only the verb. ~~ Только глагол.
+# Don't do it! ~~ Не делай этого!
+Put *don't* before the verb. ~~ Поставьте перед глаголом *don't*.
++ *Don't touch* that!
++ *Don't be* late.
+! No worry! >> Don't worry!
+? ___ afraid. The dog is friendly. | *Don't be | Not be | Don't :: don't + be. ~~ don't + be.
+# Let's = you and me ~~ Let's = мы с вами
+Use *let's + verb* to invite someone to do something with you. ~~ *Let's + глагол* — это приглашение: «давай, давайте».
++ *Let's go* to the beach!
++ I'm tired. *Let's not cook* today.
+! Let's to eat. >> Let's eat.
+? It's a beautiful day. ___ for a walk. | *Let's go | Let's to go | Let go we :: let's + verb. ~~ let's + глагол.
+%
+c ___ to your mother! | *Listen | Listens | To listen :: Only the verb. ~~ Только глагол.
+c ___ the water. It's not clean. | *Don't drink | Not drink | No drinks :: don't + verb. ~~ don't + глагол.
+c Hurry up! ___ slow! | *Don't be | Don't | Not be :: Slow is not a verb: don't be. ~~ Slow — не глагол: don't be.
+c Let's ___ a taxi. | *take | to take | taking :: let's + verb. ~~ let's + глагол.
+c Please ___ quiet. | *be | are | is :: Be is the base form. ~~ Be — начальная форма.
+t I'm on a diet. ___ (not / give) me cake! = Don't give ; Do not give :: don't + give. ~~ don't + give.
+t ___ (let / watch) a movie tonight. = Let's watch ; Let us watch :: let's + watch. ~~ let's + watch.
+f {To turn>Turn} off your phones, please. :: No "to". ~~ Без "to".
+f {Not>Don't} open the window. It's cold. :: don't + open. ~~ don't + open.
+f Let's {dancing>dance}! :: let's + verb. ~~ let's + глагол.
+o Don't forget your umbrella today. :: don't + forget. ~~ don't + forget.
+o Go straight and turn right. :: Two verbs, no "to". ~~ Два глагола, без "to".
+d The driving lesson. You're the teacher. Your student drives for the first time. ~~ Урок вождения. Вы инструктор, а ученик за рулём впервые.
+- OK, I'm ready! What do I do? | *Start the car, please. | To start the car, please. | Starts the car, please. :: Only the verb. ~~ Только глагол.
+- Great! Now I close my eyes and... | *No! Don't close your eyes! | No! Not close your eyes! | No! Doesn't close your eyes! :: don't + close. ~~ don't + close.
+- Sorry! I'm nervous. | *Don't be nervous. Let's stop for a minute. | Don't nervous. Let's stop for a minute. | Don't be nervous. Let's to stop for a minute. :: don't be; let's + stop. ~~ don't be; let's + stop.
+
+=== a1-would-like | I'd like..., Would you like...? ~~ I'd like..., Would you like...? | I'd like a coffee, please | Now, can and please ~~ Сейчас, умения и просьбы
+> The polite way to want something. Perfect for cafés and hotels. ~~ Вежливый способ чего-то хотеть. Незаменим в кафе и отеле.
+# I'd like = I want, but nicer ~~ I'd like = I want, но вежливее
+*I'd like* is short for *I would like*. It's the same for everyone. ~~ *I'd like* — сокращение от *I would like*. Форма одинакова для всех.
++ *I'd like* a table for two, please.
++ She*'d like* a glass of water.
+! I want a coffee! (to a waiter) >> I'd like a coffee, please.
+?- Good morning. ___ a ticket to Oxford, please. | *I'd like | I like | I'd :: A polite request: I'd like. ~~ Вежливая просьба: I'd like.
+# would like to + verb ~~ would like to + глагол
+Before an *action*, add *to*. ~~ Перед *действием* добавьте *to*.
++ *I'd like to pay* by card.
++ They*'d like to see* the room.
+! I'd like pay. >> I'd like to pay.
+? I'd like ___ a doctor. | *to see | see | seeing :: would like + to + verb. ~~ would like + to + глагол.
+# Would you like...? ~~ Would you like...?
+Use it to *offer or invite*. Don't mix it with *Do you like...?* ~~ Так *предлагают и приглашают*. Не путайте с *Do you like...?*
+|Question ~~ Вопрос|Meaning ~~ Значение|
+|*Would you like* some tea?|Do you want it now? ~~ Хотите чаю (сейчас)?|
+|*Do you like* tea?|In general ~~ Вы любите чай (вообще)?|
++ Would you like a coffee? – *Yes, please*. / *No, thank you*.
+?- ___ some more cake? – No, thank you. I'm full. | *Would you like | Do you like | Are you like :: An offer now: would. ~~ Предложение сейчас: would.
+%
+c- We ___ to book a room. | *'d like | like | 'd :: A polite request. ~~ Вежливая просьба.
+c Would you like ___ with us? | *to come | come | coming :: like + to + verb. ~~ like + to + глагол.
+c- ___ dogs? – Yes, I have two. | *Do you like | Would you like | Are you like :: In general: do. ~~ Вообще: do.
+c He'd like ___ soup. | *some | to | to some :: some + thing. ~~ some + предмет.
+c What ___ to drink? | *would you like | you would like | do you would like :: would + you + like. ~~ would + you + like.
+t I ___ (would like) a window seat, please. = 'd like ; would like :: I'd like = I would like. ~~ I'd like = I would like.
+t Would you like ___ (dance)? = to dance :: like + to + verb. ~~ like + to + глагол.
+f I'd like {speak>to speak} to the manager. :: like + to + verb. ~~ like + to + глагол.
+f {Do>Would} you like to have dinner with me tonight? :: An invitation: would. ~~ Приглашение: would.
+o I would like a cup of tea. :: would like + thing. ~~ would like + предмет.
+o Would you like to sit here? :: Would + you + like + to. ~~ Would + you + like + to.
+d In a restaurant. You're very hungry. The waiter comes to your table. ~~ В ресторане. Вы очень голодны. К столику подходит официант.
+- Good evening. Are you ready to order? | *Yes. I'd like the fish, please. | Yes. I like the fish, please. | Yes. I'd like to the fish, please. :: I'd like + thing. ~~ I'd like + предмет.
+- Of course. And what would you like to drink? | *I'd like a glass of water. | I'd a glass of water. | I like a glass of water. :: I'd like. ~~ I'd like.
+- Would you like to see the dessert menu? | *Yes, please. I'd like to see it now! | Yes, please. I'd like see it now! | Yes, please. I'd like seeing it now! :: like + to + see. ~~ like + to + see.
+
+=== a1-the | a or the? ~~ a или the? | I have a dog. The dog is big. | Little words ~~ Важные мелочи
+> A dog? Any dog. The dog? That very dog. ~~ A dog — какая-то собака. The dog — та самая.
+# First a, then the ~~ Сначала a, потом the
+The first time, say *a*: it's new. The next time, say *the*: now we know which one. ~~ В первый раз говорите *a*: это что-то новое. Потом *the*: теперь мы знаем, о чём речь.
++ I have *a cat* and *a dog*. *The cat* is lazy. *The dog* is funny.
+?- There's a man and a woman in the car. ___ woman is my boss. | *The | A | An :: We know which woman. ~~ Мы уже знаем, какая женщина.
+# The one we both know ~~ То, о чём мы оба знаем
+Use *the* when there is only one, or it's clear which one. ~~ *The* нужно, когда предмет один или понятно, какой именно.
++ Where's *the bathroom*?
++ *The sun* is hot today.
++ Close *the door*, please.
+?- Can you turn off ___ light, please? | *the | a | an :: The light in this room. ~~ Свет в этой комнате.
+# No article ~~ Без артикля
+No *a* and no *the* before *names, most countries, cities, languages, meals*, and things *in general*. ~~ Ни *a*, ни *the* не нужны перед *именами, большинством стран, городами, языками, приёмами пищи* и когда говорим *вообще*.
++ *Anna* lives in *Italy*. She speaks *Italian*.
++ I have *breakfast* at eight.
++ I love *dogs*. (all dogs) ~~ I love *dogs*. (всех собак)
+But: *the USA, the UK*. ~~ Но: *the USA, the UK*.
+? My wife is from ___ . | *Spain | the Spain | a Spain :: Most countries: no article. ~~ Большинство стран без артикля.
+%
+c There's ___ bird on the roof. Look! | *a | an | – :: New: a bird. ~~ Новое: a bird.
+c ___ moon is beautiful tonight. | *The | A | – :: There is only one moon. ~~ Луна только одна.
+c Do you speak ___ ? | *French | the French | a French :: Languages: no article. ~~ Языки без артикля.
+c I need ___ new phone. Mine is very old. | *a | – | an :: Any new phone. ~~ Любой новый телефон.
+c ___ are expensive in this shop. | *Shoes | A shoes | A shoe :: In general: no article. ~~ Вообще: без артикля.
+t Let's have ___ (dinner) at home. = dinner :: Meals: no article. ~~ Приёмы пищи без артикля.
+t We have two rooms: a big room and a small room. ___ (big room) is for the kids. = The big room :: Now we know which room. ~~ Теперь мы знаем, какая комната.
+f He lives in {the London>London}. :: Cities: no article. ~~ Города без артикля.
+f {A sun>The sun} is very hot in July. :: There is only one sun. ~~ Солнце только одно.
+f I love {the music>music}. I can't live without it. :: In general: no article. ~~ Вообще: без артикля.
+o Where is the key to the car? :: We know which key and which car. ~~ Мы знаем, какой ключ и какая машина.
+o She has a son and a daughter. :: New information: a. ~~ Новая информация: a.
+s the: sun; UK; moon; USA || no article ~~ без артикля: Japan; breakfast; Paris; Spanish
+d A noise in the night. You wake up your husband at three in the morning. ~~ Шум в ночи. Вы будите мужа в три часа ночи.
+- Mmm? What is it? | *There's a man in the garden! | There's man in the garden! | There's an man in the garden! :: New: a man. ~~ Новое: a man.
+- What? What is he doing? | *The man is talking to a tree. | A man is talking to a tree. | Man is talking to a tree. :: Now we know him: the man. ~~ Теперь мы о нём знаем: the man.
+- Oh, that's my brother. He's from London. | *From London? Why is he in our garden? | From the London? Why is he in our garden? | From a London? Why is he in our garden? :: Cities: no article. ~~ Города без артикля.
+
+=== a1-some-any | some and any ~~ some и any | some bread, any eggs | Little words ~~ Важные мелочи
+> For things you can't count, and for "a few" things. ~~ Для того, что нельзя посчитать, и для «нескольких» предметов.
+# Can you count it? ~~ Это можно посчитать?
+You can count *apples*: one apple, two apples. You can't count *water*: not "two waters". ~~ Яблоки посчитать можно: one apple, two apples. А воду нельзя: не «две воды».
+|Can count ~~ Считаем|Can't count ~~ Не считаем|
+|an apple, two eggs|water, milk, coffee|
+|a coin, ten dollars|money|
+|a chair, a table|bread, cheese, rice, meat|
+Things you can't count have *no a / an and no -s*. ~~ У того, что не считается, *нет a / an и нет -s*.
+! I need a bread. >> I need some bread.
+? There ___ milk on the table. | *is some | are some | is a :: Milk: can't count → is some. ~~ Milk не считаем → is some.
+# some in positive sentences ~~ some в утверждениях
+*Some* = "a little" or "a few". ~~ *Some* = «немного» или «несколько».
++ I have *some money*.
++ We need *some tomatoes*.
+? I want to buy ___ new clothes. | *some | any | a :: Positive sentence: some. ~~ Утверждение: some.
+# any in negatives and questions ~~ any в отрицаниях и вопросах
++ I *don't* have *any money*.
++ *Are there any* eggs?
+But when you *offer or ask for* something, use *some*: Would you like *some* tea? Can I have *some* water? ~~ Но когда вы *предлагаете или просите*, говорите *some*: Would you like *some* tea? Can I have *some* water?
+! I don't have some time. >> I don't have any time.
+? We don't have ___ bread. | *any | some | a :: Negative: any. ~~ Отрицание: any.
+%
+c There are ___ letters for you. | *some | any | a :: Positive sentence: some. ~~ Утверждение: some.
+c Do you have ___ brothers or sisters? | *any | a | an :: Question: any. ~~ Вопрос: any.
+c Would you like ___ milk? | *some | a | an :: An offer: some. ~~ Предложение: some.
+c I'd like ___ rice, please. | *some | a | an :: Rice: can't count. ~~ Rice не считаем.
+c There isn't ___ sugar in my coffee. | *any | some | a :: Negative: any. ~~ Отрицание: any.
+c The money ___ on the table. | *is | are | be :: Money is always "it". ~~ Money — всегда it.
+t I don't know ___ (some / any) people here. = any :: Negative: any. ~~ Отрицание: any.
+t Can I have ___ (some / any) water, please? = some :: You ask for something: some. ~~ Вы о чём-то просите: some.
+f I need {a money>some money}. :: Money: can't count. ~~ Money не считаем.
+f There aren't {some>any} chairs. :: Negative: any. ~~ Отрицание: any.
+o There is some juice in the fridge. :: There is + some juice. ~~ There is + some juice.
+o Are there any good restaurants here? :: Question: any. ~~ Вопрос: any.
+s Can count ~~ Считаем: egg; dollar; tomato; bottle || Can't count ~~ Не считаем: money; water; bread; rice
+d The empty fridge. Friends are coming for dinner. You look in the fridge. ~~ Пустой холодильник. К ужину придут друзья. Вы заглядываете в холодильник.
+- So, what do we have? | *There's some cheese. | There's any cheese. | There are some cheese. :: Positive: some. ~~ Утверждение: some.
+- Do we have any eggs? | *No, we don't have any eggs. | No, we don't have some eggs. | No, we don't have an eggs. :: Negative: any. ~~ Отрицание: any.
+- Is there any meat? | *No, but there's some ice cream. | No, but there's an ice cream some. | No, but there are any ice cream. :: Positive: some. ~~ Утверждение: some.
+- OK. Let's order a pizza. | *Good idea! I have some money. | Good idea! I have a money. | Good idea! I have some moneys. :: Money: no a, no -s. ~~ Money: без a и без -s.
+
+=== a1-time | at six, on Monday, in May ~~ at six, on Monday, in May | Time words ~~ Слова о времени | Little words ~~ Важные мелочи
+> Three words for time, from small to big. ~~ Три слова о времени, от маленького к большому.
+# at, on, in ~~ at, on, in
+|Word ~~ Слово|When ~~ Когда|Examples ~~ Примеры|
+|*at*|a clock time ~~ время на часах|*at* six, *at* 7:30, *at* noon|
+|*on*|a day, a date ~~ день, дата|*on* Monday, *on* May 5th|
+|*in*|a month, season, year ~~ месяц, время года, год|*in* May, *in* summer, *in* 2025|
+! in Monday >> on Monday
+? The meeting is ___ ten o'clock. | *at | on | in :: Clock time: at. ~~ Время на часах: at.
+# Parts of the day ~~ Части дня
++ *in* the morning, *in* the afternoon, *in* the evening
++ *at* night
++ *on* Friday evening (a day → on) ~~ *on* Friday evening (день → on)
+? I like to read ___ night. | *at | in | on :: at night. ~~ at night.
+# No word at all ~~ Вообще без предлога
+Before *this, next, last, every, today, tomorrow* there is *nothing*. ~~ Перед *this, next, last, every, today, tomorrow* предлога *нет*.
++ See you *next week*!
++ I run *every morning*.
+And two more: *from* nine *to* five, *on weekends*. ~~ И ещё два выражения: *from* nine *to* five, *on weekends*.
+! See you in next Friday. >> See you next Friday.
+? We have a party ___ Saturday. Come! | *this | in | at :: this Saturday: no preposition. ~~ this Saturday: без предлога.
+%
+c My birthday is ___ October. | *in | on | at :: Month: in. ~~ Месяц: in.
+c Lena doesn't work ___ Fridays. | *on | in | at :: Day: on. ~~ День: on.
+c The shop opens ___ half past eight. | *at | in | on :: Clock time: at. ~~ Время на часах: at.
+c It's very cold here ___ winter. | *in | at | on :: Season: in. ~~ Время года: in.
+c We have an English lesson ___ Tuesday morning. | *on | in | at :: A day is there → on. ~~ Есть день → on.
+c He calls me ___ . | *every day | in every day | on every day :: every: no preposition. ~~ every: без предлога.
+t The concert is ___ July 10th. = on :: Date: on. ~~ Дата: on.
+t I never drink coffee ___ the evening. = in :: in the evening. ~~ in the evening.
+t I work ___ nine to six. = from :: from ... to ... ~~ from ... to ...
+f Let's meet {in>at} 5:30. :: Clock time: at. ~~ Время на часах: at.
+f What are you doing {on this evening>this evening}? :: this: no preposition. ~~ this: без предлога.
+o My son gets up at six every day. :: at six; every day. ~~ at six; every day.
+o The museum is closed on Mondays. :: Days: on. ~~ Дни: on.
+s at: noon; 9:15; night || on: Sunday; June 1st; Friday night || in: March; 2030; spring
+d Two busy people. You try to find time for coffee with a friend. ~~ Два занятых человека. Вы с подругой пытаетесь найти время на кофе.
+- Are you free on Monday? | *No, I work on Mondays. What about Tuesday? | No, I work in Mondays. What about Tuesday? | No, I work at Mondays. What about Tuesday? :: Days: on. ~~ Дни: on.
+- Tuesday is OK, but only in the morning. | *Great! Let's meet at eight. | Great! Let's meet in eight. | Great! Let's meet on eight. :: Clock time: at. ~~ Время на часах: at.
+- Eight? I sleep at eight! What about next month? | *OK. I'm free in June. | OK. I'm free on June. | OK. I'm free at June. :: Month: in. ~~ Месяц: in.
+
+=== a1-place | in the box, on the table, at home ~~ in the box, on the table, at home | under, next to, behind | Little words ~~ Важные мелочи
+> Where is your phone? In the bag? On the bed? Under the cat? ~~ Где ваш телефон? В сумке? На кровати? Под кошкой?
+# in, on, at ~~ in, on, at
+|Word ~~ Слово|Where ~~ Где|Examples ~~ Примеры|
+|*in*|inside ~~ внутри|*in* the car, *in* Moscow, *in* my room|
+|*on*|on top, on the surface ~~ на поверхности|*on* the table, *on* the wall|
+|*at*|a point, a place where you do something ~~ точка, место, где что-то делают|*at* the door, *at* work, *at* the airport|
+? Your glasses are ___ your head! | *on | in | at :: The surface: on. ~~ Поверхность: on.
+# under, next to, behind... ~~ under, next to, behind...
+|Word ~~ Слово|Meaning ~~ Значение|
+|*under*|lower than it ~~ под|
+|*next to*|very near, at its side ~~ рядом с|
+|*between*|in the middle of two ~~ между|
+|*behind*|at the back of it ~~ за, позади|
+|*in front of*|at the front of it ~~ перед|
+|*near*|not far ~~ около, недалеко|
+! The café is near from here. >> The café is near here.
+?- I'm sitting ___ Tom and Lisa. | *between | under | next :: In the middle of two: between. ~~ В середине между двумя: between.
+# Learn these as one word ~~ Запомните целиком
++ *at home, at work, at school*
++ *in bed, in the street, in the picture*
++ *on the first floor, on the left, on the right*
+! I'm in home. >> I'm at home.
+? My husband is still ___ bed. | *in | at the | under of :: in bed. ~~ in bed.
+%
+c- There's some milk ___ the fridge. | *in | on | at :: Inside: in. ~~ Внутри: in.
+c There's a nice picture ___ the wall. | *on | in | at :: Surface: on. ~~ Поверхность: on.
+c She's not here. She's ___ work. | *at | in | on :: at work. ~~ at work.
+c- The cat is ___ the bed. I can see only its tail. | *under | on | between :: You see only the tail: under. ~~ Виден только хвост: under.
+c My parents live ___ a small town. | *in | on | at :: Towns: in. ~~ Города: in.
+c The bank is next ___ the hotel. | *to | from | of :: next to. ~~ next to.
+t There's a taxi in front ___ the house. = of :: in front of. ~~ in front of.
+t Our apartment is ___ the third floor. = on :: Floors: on. ~~ Этажи: on.
+f I'm {in home>at home} now. :: at home. ~~ at home.
+f We live near {from the park>the park}. :: near + place, no "from". ~~ near + место, без "from".
+o Your keys are under the newspaper. :: under + the newspaper. ~~ under + the newspaper.
+o There is somebody at the door. :: at the door. ~~ at the door.
+o The bathroom is on the left. :: on the left. ~~ on the left.
+d Where's the remote? You and your son want to watch TV. ~~ Где пульт? Вы с сыном хотите посмотреть телевизор.
+- Mom, where's the remote? | *It's on the table. | It's in the table. | It's at the table. :: Surface: on. ~~ Поверхность: on.
+- No, it isn't. | *Then look under the sofa. | Then look under of the sofa. | Then look between the sofa. :: under + the sofa. ~~ under + the sofa.
+- There's only an old sandwich here. | *Eww! Is it next to the pillow? | Eww! Is it next the pillow? | Eww! Is it next from the pillow? :: next to. ~~ next to.
+- Found it! It's in the fridge! | *Of course. And the milk is on the TV. | Of course. And the milk is in the TV. | Of course. And the milk is at the TV. :: Surface: on. ~~ Поверхность: on.
+
+=== a1-and-but | and, but, or, so, because ~~ and, but, or, so, because | I'm tired but happy | Little words ~~ Важные мелочи
+> Make two short sentences into one good one. ~~ Сделайте из двух коротких предложений одно хорошее.
+# and, but, or ~~ and, but, or
+|Word ~~ Слово|Use ~~ Зачем|Example ~~ Пример|
+|*and*|one more thing ~~ и, а|I have a cat *and* a dog.|
+|*but*|something different ~~ но|It's old *but* good.|
+|*or*|a choice ~~ или|Tea *or* coffee?|
+?- The hotel is beautiful, ___ it's very expensive. | *but | or | because :: Good – bad: but. ~~ Хорошо – плохо: but.
+# because = why ~~ because = почему
+After *because* you give the *reason*. ~~ После *because* идёт *причина*.
++ I'm happy *because* it's Friday.
++ She's late *because* there's no bus.
+?- I drink a lot of coffee ___ I'm always tired. | *because | so | or :: The reason: because. ~~ Причина: because.
+# so = the result ~~ so = результат
+After *so* comes the *result*. ~~ После *so* идёт *результат*: «поэтому».
++ It's Friday, *so* I'm happy.
++ There's no bus, *so* she's late.
+One word is enough: not *because..., so...* ~~ Хватает одного слова: не *because..., so...*
+! Because it's cold, so I'm at home. >> It's cold, so I'm at home.
+? It's raining, ___ take an umbrella. | *so | because | but :: The result: so. ~~ Результат: so.
+%
+c Do you want to go by bus ___ by car? | *or | but | so :: A choice: or. ~~ Выбор: or.
+c- He's rich, ___ he isn't happy. | *but | or | because :: Something different: but. ~~ Противопоставление: but.
+c- We can't go in ___ the door is closed. | *because | so | or :: The reason. ~~ Причина.
+c- I don't have a car, ___ I walk to work. | *so | because | or :: The result. ~~ Результат.
+c She speaks Russian ___ English. | *and | but | so :: Two things: and. ~~ Две вещи: and.
+t I like cats, ___ I don't like dogs. = but :: Like – don't like: but. ~~ Нравится – не нравится: but.
+t I'm eating ___ I'm hungry. = because :: The reason. ~~ Причина.
+t The shop is closed, ___ we can't buy bread. = so :: The result. ~~ Результат.
+f I love summer {so>because} it's warm. :: The reason: because. ~~ Причина: because.
+f Would you like tea {but>or} coffee? :: A choice: or. ~~ Выбор: or.
+o The soup is hot but very good. :: Something different: but. ~~ Противопоставление: but.
+o I can't sleep because it's too loud. :: Because + the reason. ~~ Because + причина.
+d The excuse. It's Sunday. Your friend invites you to run in the park. ~~ Отговорка. Воскресенье. Друг зовёт вас на пробежку в парк.
+- Good morning! Let's run! | *I'd like to, but it's cold. | I'd like to, or it's cold. | I'd like to, because it's cold. :: Yes – no: but. ~~ Да – нет: but.
+- It isn't cold! It's 25 degrees! | *I can't run because my foot hurts. | I can't run so my foot hurts. | I can't run or my foot hurts. :: The reason. ~~ Причина.
+- Which foot? The left or the right? | *The left. And the right. So I'm in bed. | The left. And the right. Because I'm in bed. | The left. And the right. Or I'm in bed. :: The result: so. ~~ Результат: so.
+
+=== a1-was | was and were ~~ was и were | I was at home yesterday | Yesterday ~~ Вчера
+> The past of am, is, are. Only two words! ~~ Прошедшее время от am, is, are. Всего два слова!
+# was or were? ~~ was или were?
+|Now ~~ Сейчас|Yesterday ~~ Вчера|
+|I *am*|I *was*|
+|he, she, it *is*|he, she, it *was*|
+|you, we, they *are*|you, we, they *were*|
++ I *was* at home last night.
++ We *were* very tired.
+! You was right. >> You were right.
+? The shops ___ closed yesterday. | *were | was | are :: shops = they → were. ~~ shops — это they → were.
+# No and questions ~~ Отрицания и вопросы
+The same as with *is* and *are*: add *not*, or put the verb first. ~~ Всё как с *is* и *are*: добавьте *not* или поставьте глагол первым.
++ It *wasn't* cold. They *weren't* at work.
++ *Were* you at the party? – Yes, I *was*. / No, I *wasn't*.
++ *Where were* you?
+? ___ the movie good? | *Was | Were | Did :: the movie = it → was. ~~ the movie — это it → was.
+# There was, there were ~~ There was, there were
+The past of *there is, there are*. Another useful one: I *was born* in 1990. ~~ Прошедшее время от *there is, there are*. И ещё полезное: I *was born* in 1990.
++ *There was* a big tree here.
++ *There were* a lot of people.
+? ___ two cats in the garden this morning. | *There were | There was | They was :: Two cats: were. ~~ Две кошки: were.
+%
+c I ___ born in Siberia. | *was | am | were :: I was born. ~~ I was born.
+c My grandparents ___ farmers. | *were | was | are been :: they → were. ~~ they → were.
+c The weather ___ very good last week. | *wasn't | weren't | isn't :: it → wasn't. ~~ it → wasn't.
+c Where ___ you last night? | *were | was | did :: you → were. ~~ you → were.
+c Was the test easy? – No, it ___ . | *wasn't | weren't | didn't :: Was...? – wasn't. ~~ Was...? – wasn't.
+t She ___ (be) at the dentist yesterday. = was :: she → was. ~~ she → was.
+t ___ (be) your parents angry? = Were :: they → were. ~~ they → were.
+t We ___ (not / be) hungry after lunch. = weren't ; were not :: we → weren't. ~~ we → weren't.
+f The rooms {was>were} small and dark. :: rooms = they → were. ~~ rooms — это they → were.
+f I {am>was} in Paris last summer. :: Last summer = the past. ~~ Last summer — это прошлое.
+o There was a lot of snow last year. :: There was + snow. ~~ There was + snow.
+o How was your trip to Japan? :: How + was + your trip. ~~ How + was + your trip.
+d Monday morning. A colleague asks about your weekend. ~~ Утро понедельника. Коллега спрашивает о ваших выходных.
+- Hi! How was your weekend? | *It was great! I was at the sea. | It were great! I was at the sea. | It was great! I were at the sea. :: it → was; I → was. ~~ it → was; I → was.
+- Lucky you! Was it warm? | *Yes, it was, but the hotels were expensive. | Yes, it was, but the hotels was expensive. | Yes, it were, but the hotels were expensive. :: hotels → were. ~~ hotels → were.
+- And were there many people? | *No, there weren't. It was very quiet. | No, there wasn't. It was very quiet. | No, they weren't. It were very quiet. :: Were there...? – there weren't. ~~ Were there...? – there weren't.
+
+=== a1-past | I worked, I went ~~ I worked, I went | Yesterday I made soup | Yesterday ~~ Вчера
+> What did you do yesterday? One form for everybody: I, she, they. ~~ Что вы делали вчера? Одна форма для всех: I, she, they.
+# Add -ed ~~ Добавьте -ed
+Most verbs take *-ed*. There's *no -s* for he and she. ~~ У большинства глаголов в прошлом *-ed*. Для he и she *никакой -s*.
+|Verb ~~ Глагол|Yesterday ~~ Вчера|
+|work, watch|work*ed*, watch*ed*|
+|like, live (-e)|like*d*, live*d*|
+|study, cry (letter + y) ~~ study, cry (согласная + y)|stud*ied*, cr*ied*|
+|stop, plan (short) ~~ stop, plan (короткие)|stop*ped*, plan*ned*|
++ I *worked* yesterday. She *worked*, too.
+? We ___ a good movie last night. | *watched | watch | watchd :: watch → watched. ~~ watch → watched.
+# Irregular verbs ~~ Неправильные глаголы
+The most common verbs have their own past form. Learn a few every day. ~~ У самых частых глаголов своя форма. Учите по нескольку в день.
+|Now ~~ Сейчас|Past ~~ Прошлое|Now ~~ Сейчас|Past ~~ Прошлое|
+|go|*went*|see|*saw*|
+|have|*had*|eat|*ate*|
+|do|*did*|come|*came*|
+|get|*got*|buy|*bought*|
+|make|*made*|take|*took*|
+|say|*said*|give|*gave*|
+! I goed home. >> I went home.
+? She ___ to work by taxi this morning. | *went | goed | goes :: go → went. ~~ go → went.
+# When? ~~ Когда?
+These words tell us it's the past. Put them at the end or at the beginning. ~~ Эти слова говорят о прошлом. Они стоят в конце или в начале.
++ *yesterday, last week, last night, in 2010*
++ three days *ago* (three days before now) ~~ three days *ago* (три дня назад)
+! I bought it ago two days. >> I bought it two days ago.
+? They moved here ___ . | *ten years ago | ago ten years | last ten years ago :: time + ago. ~~ время + ago.
+%
+c He ___ his job last month. | *stopped | stoped | stops :: Short verb: stop → stopped. ~~ Короткий глагол: stop → stopped.
+c I ___ my best friend yesterday. | *saw | seed | see :: see → saw. ~~ see → saw.
+c We ___ dinner at eight last night. | *had | haved | has :: have → had. ~~ have → had.
+c Anna ___ in Rome from 2010 to 2015. | *lived | lives | liveed :: The past: lived. ~~ Прошлое: lived.
+c My mother ___ a cake for my birthday last year. | *made | maked | makes :: make → made. ~~ make → made.
+t I ___ (buy) these shoes two days ago. = bought :: buy → bought. ~~ buy → bought.
+t The baby ___ (cry) all night. = cried :: cry → cried. ~~ cry → cried.
+t They ___ (come) home very late yesterday. = came :: come → came. ~~ come → came.
+f Yesterday I {eat>ate} three pizzas. :: Yesterday: eat → ate. ~~ Yesterday: eat → ate.
+f He {tooked>took} a lot of photos. :: take → took. ~~ take → took.
+o We got a letter from the bank yesterday. :: get → got. ~~ get → got.
+o She said goodbye and closed the door. :: say → said; close → closed. ~~ say → said; close → closed.
+s Now ~~ Сейчас: go; buy; give; do; see || Past ~~ Прошлое: went; took; came; ate; had
+d A terrible day. You come home late. Your wife is waiting. ~~ Ужасный день. Вы поздно вернулись домой. Жена ждёт.
+- It's ten o'clock! What happened? | *I missed the bus. | I miss the bus. | I missd the bus. :: miss → missed. ~~ miss → missed.
+- Why didn't you take a taxi? | *I took a taxi, but the driver went to the wrong street. | I taked a taxi, but the driver went to the wrong street. | I took a taxi, but the driver goed to the wrong street. :: take → took; go → went. ~~ take → took; go → went.
+- And why are you wet? | *It rained, and I gave my umbrella to an old lady. | It rained, and I gived my umbrella to an old lady. | It rains, and I give my umbrella to an old lady. :: give → gave. ~~ give → gave.
+
+=== a1-did | Did you...? I didn't... ~~ Did you...? I didn't... | Did you sleep well? | Yesterday ~~ Вчера
+> One helper for the past: did. It does all the work. ~~ Один помощник для прошлого: did. Он делает всю работу.
+# didn't + verb ~~ didn't + глагол
+*Didn't* already shows the past, so the verb goes back to its *base form*. ~~ *Didn't* уже показывает прошлое, поэтому глагол возвращается в *начальную форму*.
+|Yes ~~ Да|No ~~ Нет|
+|I *worked*.|I *didn't work*.|
+|She *went* home.|She *didn't go* home.|
+! I didn't went. >> I didn't go.
+? He ___ me yesterday. | *didn't call | didn't called | not called :: didn't + call. ~~ didn't + call.
+# Did + you + verb ~~ Did + you + глагол
++ *Did* you *see* that? – Yes, I *did*. / No, I *didn't*.
++ *Did* he *come* alone?
+! Did you saw it? >> Did you see it?
+? ___ the train? | *Did they catch | Did they caught | They did catch :: Did + they + catch. ~~ Did + they + catch.
+# What did you do? ~~ What did you do?
+The question word goes first. With *was / were*, there's *no did*. ~~ Вопросительное слово идёт первым. С *was / were* *did не нужно*.
++ *What did* you *do* last night?
++ *Where did* she *buy* it?
++ Where *were* you? (not: Where did you be?) ~~ Where *were* you? (не: Where did you be?)
+? When ___ here? | *did you arrive | you arrived | did you arrived :: did + you + arrive. ~~ did + you + arrive.
+%
+c We ___ any fish at the market. | *didn't buy | didn't bought | don't bought :: didn't + buy. ~~ didn't + buy.
+c ___ you like the concert? | *Did | Were | Was :: Like is a verb: did. ~~ Like — глагол: did.
+c Did she pay? – No, she ___ . | *didn't | wasn't | doesn't paid :: Did...? – didn't. ~~ Did...? – didn't.
+c ___ you late yesterday? | *Were | Did | Was :: Late is not a verb: were. ~~ Late — не глагол: were.
+c What did you ___ for lunch? | *have | had | has :: After did: have. ~~ После did: have.
+t I ___ (not / sleep) well last night. = didn't sleep ; did not sleep :: didn't + sleep. ~~ didn't + sleep.
+t ___ (you / go) to the party last night? = Did you go :: Did + you + go. ~~ Did + you + go.
+t Where ___ (he / find) my phone? = did he find :: did + he + find. ~~ did + he + find.
+f She didn't {said>say} anything. :: After didn't: say. ~~ После didn't: say.
+f Did you {ate>eat} my sandwich? :: After did: eat. ~~ После did: eat.
+f Why {you did leave>did you leave} so early? :: did + you + leave. ~~ did + you + leave.
+o Did you have a good weekend? :: Did + you + have. ~~ Did + you + have.
+o How much did your new car cost? :: did + your new car + cost. ~~ did + your new car + cost.
+d Who ate the cake? Your birthday cake is not in the fridge. You ask your roommate. ~~ Кто съел торт? Вашего именинного торта нет в холодильнике. Вы спрашиваете соседку по квартире.
+- Good morning! Why are you angry? | *Did you eat my cake? | Did you ate my cake? | You did eat my cake? :: Did + you + eat. ~~ Did + you + eat.
+- Me? No! I didn't touch it! | *Then what did you do last night? | Then what you did last night? | Then what did you did last night? :: did + you + do. ~~ did + you + do.
+- I went to bed at nine. | *Hmm. You didn't clean your face. | Hmm. You didn't cleaned your face. | Hmm. You not clean your face. :: didn't + clean. ~~ didn't + clean.
+- Oh. Is that chocolate? | *Yes. Why didn't you tell me the truth? | Yes. Why you didn't tell me the truth? | Yes. Why didn't you told me the truth? :: didn't + you + tell. ~~ didn't + you + tell.

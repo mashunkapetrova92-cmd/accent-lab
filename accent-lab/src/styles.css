@@ -537,7 +537,6 @@ mark { background: none; color: inherit; }
 
 /* ---------- grammar ---------- */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.g-levels { grid-template-columns: repeat(4, 1fr); }
 .level-tabs.g-levels button[aria-selected="true"] { background: #20834F; }
 .vw-meter.g-meter i { background: #20834F; }
 .g-ladder-tile { position: relative; display: flex; flex-direction: column; gap: 3px; width: 100%; text-align: left; padding: 18px 18px 16px; border-radius: 24px; color: #fff; background: radial-gradient(120% 140% at 100% 0%, #2B3A7A 0%, #1E2048 62%); transition: transform .12s; }

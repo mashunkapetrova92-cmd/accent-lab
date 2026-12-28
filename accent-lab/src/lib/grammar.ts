@@ -1,10 +1,11 @@
 // Grammar course: shapes of data/grammar/*.json and the small amount of logic shared by lessons and games.
 import { loadRu, url } from '../data/load';
+import { LEVELS, type Level } from '../data/types';
 import { shuffle } from './text';
 import { LANG, tr } from '../i18n';
 
-export type GLevel = 'B1' | 'B2' | 'C1' | 'C2';
-export const GLEVELS: GLevel[] = ['B1', 'B2', 'C1', 'C2'];
+export type GLevel = Level;
+export const GLEVELS: GLevel[] = LEVELS;
 
 /** q: sentence with ___; o: options, the first one is right; w: why; n: too dependent on context for right-or-wrong games */
 export interface Choice { q: string; o: string[]; w: string; n?: 1 }

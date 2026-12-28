@@ -10,7 +10,7 @@ with sync_playwright() as pw:
     c=b.new_context(viewport={'width':360,'height':740},service_workers='block',locale='ru-RU')
     c.add_init_script('try{sessionStorage.setItem("accentlab.started","1");localStorage.setItem("accentlab.lang","ru")}catch(e){}')
     p=c.new_page(); errs=[]; p.on('pageerror',lambda e:errs.append(str(e))); bad=[];eng=[];n=0
-    for L in ['B1','B2','C1','C2']:
+    for L in ['A1','A2','B1','B2','C1','C2']:
         for t in json.load(open(D+L+'.json')):
             p.goto(U+'#/grammar/'+t['id']); p.wait_for_selector('.g-point')
             for k in range(3):

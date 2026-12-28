@@ -8,7 +8,7 @@ def fill(q,o):
     for part in o.split(' … ') if q.count('___')>1 else [o]: q=q.replace('___','' if part=='–' else part,1)
     q=re.sub(r'\s+',' ',q); q=re.sub(r"\s+([.,?!;:'’])",r'\1',q); return q.strip()
 rows=[]
-for L in ['B1','B2','C1','C2']:
+for L in ['A1','A2','B1','B2','C1','C2']:
     for T in json.load(open(D+L+'.json')):
         for j,p in enumerate(T['p']): rows.append((T['id'],'?%d'%(j+1),[fill(p['q']['q'],o) for o in p['q']['o']]))
         for j,x in enumerate(T['x']):

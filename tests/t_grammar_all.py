@@ -1,7 +1,7 @@
 import json,re,random
 from playwright.sync_api import sync_playwright
 D='/home/claude/dist-next/data/grammar/'
-LV={L:json.load(open(D+L+'.json')) for L in ['B1','B2','C1','C2']}; T={t['id']:t for L in LV.values() for t in L}
+LV={L:json.load(open(D+L+'.json')) for L in ['A1','A2','B1','B2','C1','C2']}; T={t['id']:t for L in LV.values() for t in L}
 U='http://localhost:8099/'
 def ctx(b,w,h):
     c=b.new_context(viewport={'width':w,'height':h},device_scale_factor=2,has_touch=True,is_mobile=True,service_workers='block')

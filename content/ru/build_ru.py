@@ -17,13 +17,15 @@ for n in s['nodes']:
     for k in 'name category tongue lips jaw voicing airflow feel note contrast'.split(): put(m, ru, n[k], n['id'])
 save('sounds', m)
 # grammar
-ru = {}
-for f in 'hints B1 B2 C1 C2'.split(): ru.update({k.replace('\u2028', ''): v for k, v in J(H, f'grammar-{f}.json').items()})
-ru.update({k.replace('*', ''): v.replace('*', '') for k, v in list(ru.items()) if k.replace('*', '') not in ru})
+ALL = {}
+for f in 'hints A1 A2 B1 B2 C1 C2'.split(): ALL.update({k.replace('\u2028', ''): v for k, v in J(H, f'grammar-{f}.json').items()})
+ALL.update({k.replace('*', ''): v.replace('*', '') for k, v in list(ALL.items()) if k.replace('*', '') not in ALL})
+TITLES = {}
 # words with another meaning on some level
 LV = {'C1|Direct': 'Прямо', 'C2|Direct': 'Прямо'}
-for L in 'B1 B2 C1 C2'.split():
-    m = {}; ru.update({k.split('|', 1)[1]: v for k, v in LV.items() if k.startswith(L + '|')})
+for L in 'A1 A2 B1 B2 C1 C2'.split():
+    # the level's own translation goes first
+    m = {}; ru = {**ALL, **J(H, f'grammar-{L}.json')}; ru.update({k.split('|', 1)[1]: v for k, v in LV.items() if k.startswith(L + '|')})
     for t in J(D, 'grammar', L + '.json'):
         p = lambda s, need=True: put(m, ru, s, t['id'], need)
         p(t['t']); p(t['g']); p(t['i']); p(t['k'], False)

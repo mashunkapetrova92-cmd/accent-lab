@@ -11,7 +11,7 @@ import { Trainer } from './Lesson';
 import { LOCALE, tr, trx } from '../../i18n';
 
 const KEY = 'accentlab.glevel';
-const readLevel = (): GLevel => { try { const v = localStorage.getItem(KEY) as GLevel; return GLEVELS.includes(v) ? v : 'B1'; } catch { return 'B1'; } };
+const readLevel = (): GLevel => { try { const v = localStorage.getItem(KEY) as GLevel; return GLEVELS.includes(v) ? v : 'A1'; } catch { return 'A1'; } };
 
 export default function GrammarHome() {
   const { data: idx, error } = useAsync(loadGrammarIndex, []);
@@ -75,9 +75,9 @@ export default function GrammarHome() {
 
 /** games that mix a whole level, and the review of mistakes */
 export function GrammarGame({ game, scope }: { game: string; scope: string }) {
-  const lv = GLEVELS.includes(scope as GLevel) ? scope as GLevel : 'B1';
+  const lv = GLEVELS.includes(scope as GLevel) ? scope as GLevel : 'A1';
   // the ladder starts one level lower and ends one level higher
-  const at = GLEVELS.indexOf(lv), low = GLEVELS[Math.max(0, at - 1)], high = GLEVELS[Math.min(3, at + 1)];
+  const at = GLEVELS.indexOf(lv), low = GLEVELS[Math.max(0, at - 1)], high = GLEVELS[Math.min(GLEVELS.length - 1, at + 1)];
   const need = useMemo<GLevel[]>(() => game === 'mistakes' ? [...new Set(getState().gmiss.map(levelOf))].filter(l => GLEVELS.includes(l)) : game === 'ladder' ? [low, lv, high] : [lv], [game, lv, low, high]);
   const { data, error } = useAsync(() => Promise.all(need.map(loadGrammar)), [need]);
   const exit = () => back('/grammar');
