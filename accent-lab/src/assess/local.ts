@@ -7,6 +7,7 @@ import { hasSpeech, PcmRecorder, SR } from './pcm';
 import { addSoundCheck, soundCheckOn, startSoundCheck } from './phoncheck';
 import { loadPhon } from './phon';
 import { AssessError, type Assessment, type Engine, type Session, type StartOptions } from './types';
+import { tr } from '../i18n';
 
 function speechBounds(x: Float32Array): [number, number] {
   const F = 320; let first = -1, last = -1, peak = 0;
@@ -20,13 +21,13 @@ function speechBounds(x: Float32Array): [number, number] {
 
 function modelError(e: unknown): AssessError {
   const m = String((e as Error)?.message || e);
-  if (!navigator.onLine || /fetch|network|Failed to load|404/i.test(m)) return new AssessError('model', 'The speech model has to be downloaded once (about 100 MB). Connect to the internet and try again.');
-  return new AssessError('model', 'The on-device speech model could not run in this browser: ' + m);
+  if (!navigator.onLine || /fetch|network|Failed to load|404/i.test(m)) return new AssessError('model', tr('The speech model has to be downloaded once (about 100 MB). Connect to the internet and try again.'));
+  return new AssessError('model', (tr('The on-device speech model could not run in this browser:') + ' ') + m);
 }
 
 export const localEngine: Engine = {
   id: 'local',
-  name: 'On-device recognition',
+  name: tr('On-device recognition'),
   async start(o: StartOptions): Promise<Session> {
     const rec = PcmRecorder.prepare(); // must happen before any await (user gesture)
     const ready = loadModel().catch(e => { throw modelError(e); });
@@ -52,7 +53,7 @@ export const localEngine: Engine = {
     const stop = async (): Promise<Assessment> => {
       const { all, tail, wav } = await rec.stop();
       const dur = all.length / SR;
-      if (!hasSpeech(all)) throw new AssessError('nothing', 'Nothing was heard. Check that the microphone is allowed, speak a little louder, and try again.');
+      if (!hasSpeech(all)) throw new AssessError('nothing', tr('Nothing was heard. Check that the microphone is allowed, speak a little louder, and try again.'));
       if (o.check !== 'n' || long) await ready;
       try {
         if (!long) {
@@ -68,7 +69,7 @@ export const localEngine: Engine = {
         if (tail && hasSpeech(tail)) segs.push(transcribe(tail));
         const texts = await Promise.all(segs);
         const transcript = texts.filter(Boolean).join(' ').replace(/\s+/g, ' ').trim();
-        if (!transcript) throw new AssessError('nothing', 'No words were recognized. Speak a little closer to the microphone and try again.');
+        if (!transcript) throw new AssessError('nothing', tr('No words were recognized. Speak a little closer to the microphone and try again.'));
         const r = transcriptAssessment('local', o, transcript, dur, wav);
         return o.mode === 'sentence' ? addSoundCheck(r, o, sounds) : r;
       } catch (e) {

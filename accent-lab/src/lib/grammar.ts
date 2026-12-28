@@ -1,6 +1,7 @@
 // Grammar course: shapes of data/grammar/*.json and the small amount of logic shared by lessons and games.
-import { url } from '../data/load';
+import { loadRu, url } from '../data/load';
 import { shuffle } from './text';
+import { LANG, tr } from '../i18n';
 
 export type GLevel = 'B1' | 'B2' | 'C1' | 'C2';
 export const GLEVELS: GLevel[] = ['B1', 'B2', 'C1', 'C2'];
@@ -23,14 +24,38 @@ export interface TopicMeta { id: string; t: string; k: string; g: string }
 const cache = new Map<string, Promise<unknown>>();
 function get<T>(f: string): Promise<T> {
   if (!cache.has(f)) {
-    const p = fetch(url(`data/grammar/${f}.json`)).then(r => { if (!r.ok) throw new Error(`Could not load the grammar lessons (${r.status})`); return r.json(); });
+    const p = fetch(url(`data/grammar/${f}.json`)).then(r => { if (!r.ok) throw new Error(tr('Could not load the grammar lessons ({0})', r.status)); return r.json(); });
     p.catch(() => cache.delete(f));
     cache.set(f, p);
   }
   return cache.get(f) as Promise<T>;
 }
-export const loadGrammarIndex = () => get<Record<GLevel, TopicMeta[]>>('index');
-export const loadGrammar = (l: GLevel) => get<Topic[]>(l);
+
+/** an instruction at the end of a typing task */
+const HINT = / (Use|Choose|Add|Используйте|Выберите|Добавьте) [^.]*\.(?= |$)/g;
+/** the finished sentence is shown without the hint in brackets and without the instruction */
+export const noHint = (q: string) => q.replace(/ \([^)]*\)/g, '').replace(HINT, '');
+/** the explanations in the interface language; sentences, options and exercises stay in English */
+function localize(ts: Topic[], ru: Record<string, string>): Topic[] {
+  const r = (s: string) => ru[s] ?? s;
+  const block = (b: Block): Block => b.k === 'p' ? { ...b, t: r(b.t) } : b.k === 't' ? { ...b, r: b.r.map(row => row.map(r)) } : b.k === 'e' ? { ...b, e: b.e.map(r) } : b;
+  return ts.map(t => ({
+    ...t, t: r(t.t), k: r(t.k), g: r(t.g), i: r(t.i),
+    p: t.p.map(p => ({ h: r(p.h), b: p.b.map(block), q: { ...p.q, w: r(p.q.w) } })),
+    x: t.x.map(x => x.k === 's' ? { ...x, b: x.b.map(b => ({ ...b, h: r(b.h) })) } : x.k === 't' ? { ...x, q: x.q.replace(/\([^)]*\)/, r).replace(HINT, m => ' ' + r(m.trim())), w: r(x.w) } : { ...x, w: r(x.w) }),
+    d: { t: r(t.d.t), s: r(t.d.s), l: t.d.l.map(l => ({ ...l, w: r(l.w) })) },
+  }));
+}
+const local = new Map<GLevel, Promise<Topic[]>>();
+export function loadGrammar(l: GLevel): Promise<Topic[]> {
+  if (LANG === 'en') return get<Topic[]>(l);
+  if (!local.has(l)) { const p = Promise.all([get<Topic[]>(l), loadRu(`grammar-${l}`)]).then(([d, ru]) => localize(d, ru)); p.catch(() => local.delete(l)); local.set(l, p); }
+  return local.get(l)!;
+}
+export const loadGrammarIndex = () => Promise.all([get<Record<GLevel, TopicMeta[]>>('index'), loadRu('grammar-index')]).then(([d, ru]) => {
+  const r = (s: string) => ru[s] ?? s;
+  return Object.fromEntries(GLEVELS.map(l => [l, d[l].map(t => ({ ...t, t: r(t.t), k: r(t.k), g: r(t.g) }))])) as Record<GLevel, TopicMeta[]>;
+});
 export const levelOf = (id: string) => id.slice(0, 2).toUpperCase() as GLevel;
 
 /** put an option (one part per gap, – means "nothing") into the sentence */

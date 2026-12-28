@@ -8,6 +8,7 @@ import { back, go } from '../../router';
 import { Bet, Rush } from './games';
 import { ChoiceButtons, ExerciseCard, Feedback, Gapped, RuleBlocks, RuleSheet } from './parts';
 import Scene from './Scene';
+import { tr, trx } from '../../i18n';
 
 type Tab = 'rule' | 'practice' | 'play';
 type Play = 'scene' | 'rush' | 'bet';
@@ -17,7 +18,7 @@ export default function Lesson({ id }: { id: string }) {
   const topic = data?.find(t => t.id === id);
   if (error) return <div className="screen"><ErrorBox text={error} onRetry={() => location.reload()} /></div>;
   if (!data) return <div className="screen"><Loading lines={4} /></div>;
-  if (!topic) return <div className="screen"><ErrorBox text="This topic was not found." /></div>;
+  if (!topic) return <div className="screen"><ErrorBox text={tr('This topic was not found.')} /></div>;
   return <LessonInner topic={topic} next={data[data.indexOf(topic) + 1]} />;
 }
 
@@ -27,14 +28,14 @@ function LessonInner({ topic, next }: { topic: Topic; next?: Topic }) {
   const [play, setPlay] = useState<Play | null>(null);
   const open = (t: Tab) => { touch(); setPlay(null); setTab(t); window.scrollTo(0, 0); };
   const mastered = (p?.best || 0) >= GRAMMAR_PASS;
-  const TABS: [Tab, string, boolean][] = [['rule', 'Rule', !!p?.read], ['practice', 'Practice', mastered], ['play', 'Play', (p?.scene || 0) >= 100]];
+  const TABS: [Tab, string, boolean][] = [['rule', tr('Rule'), !!p?.read], ['practice', tr('Practice'), mastered], ['play', tr('[tab]Play'), (p?.scene || 0) >= 100]];
   return (
     <div className="screen g-lesson">
       <div className="lesson-head">
-        <button className="icon-btn" onClick={() => play ? setPlay(null) : back('/grammar')} aria-label="Back"><Icon name="back" /></button>
+        <button className="icon-btn" onClick={() => play ? setPlay(null) : back('/grammar')} aria-label={tr('Back')}><Icon name="back" /></button>
         <div className="grow"><h1>{topic.t}</h1><div className="small muted">{levelOf(topic.id)} · {topic.g}</div></div>
       </div>
-      {!play && <div className="seg" role="tablist" aria-label="Lesson">
+      {!play && <div className="seg" role="tablist" aria-label={tr('Lesson')}>
         {TABS.map(([t, label, done]) => <button key={t} role="tab" aria-selected={tab === t} aria-pressed={tab === t} onClick={() => open(t)}>{done && <Icon name="check" size={16} />}{label}</button>)}
       </div>}
       {tab === 'rule' && <Rule topic={topic} onDone={() => { setGrammar(topic.id, { read: true }); open('practice'); }} />}
@@ -55,18 +56,18 @@ function Rule({ topic, onDone }: { topic: Topic; onDone: () => void }) {
   const move = (k: number) => { touch(); setPicked(null); setI(k); window.scrollTo(0, 0); };
   return (
     <div className="g-rule">
-      <div className="g-steps" aria-label={`Part ${i + 1} of ${topic.p.length}`}>{topic.p.map((x, k) => <button key={k} aria-label={x.h} aria-current={k === i ? 'step' : undefined} className={k < i ? 'done' : ''} onClick={() => move(k)} />)}</div>
+      <div className="g-steps" aria-label={tr('Part {0} of {1}', i + 1, topic.p.length)}>{topic.p.map((x, k) => <button key={k} aria-label={x.h} aria-current={k === i ? 'step' : undefined} className={k < i ? 'done' : ''} onClick={() => move(k)} />)}</div>
       {i === 0 && <p className="g-intro">{topic.i}</p>}
       <article key={i} className="card g-point">
         <h2>{p.h}</h2>
         <RuleBlocks blocks={p.b} />
       </article>
       <section className="g-try">
-        <h3>Try it</h3>
+        <h3>{tr('Try it')}</h3>
         <Gapped q={p.q.q} value={picked === null ? undefined : p.q.o[0]} state={picked === null ? undefined : 'ok'} />
         <ChoiceButtons c={p.q} picked={picked} onPick={o => { touch(); setPicked(o); grammarMiss(`${topic.id}|p${i}`, o !== p.q.o[0]); }} />
       </section>
-      {picked !== null && <Feedback ok={picked === p.q.o[0]} onNext={() => last ? onDone() : move(i + 1)} next={last ? 'Start practice' : 'Next part'}><p>{p.q.w}</p></Feedback>}
+      {picked !== null && <Feedback ok={picked === p.q.o[0]} onNext={() => last ? onDone() : move(i + 1)} next={last ? tr('Start practice') : tr('Next part')}><p>{p.q.w}</p></Feedback>}
     </div>
   );
 }
@@ -86,14 +87,14 @@ function Practice({ topic, next, onPlay }: { topic: Topic; next?: Topic; onPlay:
     const pct = Math.round(res.right / res.total * 100), pass = pct >= GRAMMAR_PASS;
     return (
       <div className="card stack center" style={{ marginTop: 4 }}>
-        {party && <Celebrate title="Rule mastered" text={topic.t} onDone={() => setParty(false)} />}
+        {party && <Celebrate title={tr('Rule mastered')} text={topic.t} onDone={() => setParty(false)} />}
         <div style={{ display: 'grid', placeItems: 'center' }}><ScoreRing value={pct} label="%" /></div>
-        <h2 style={{ fontSize: 24 }}>{pct === 100 ? 'Flawless.' : pass ? 'You have got this rule.' : 'Nearly there.'}</h2>
-        <p className="lead">{res.right} of {res.total} right on the first try.{!pass ? ` You need ${GRAMMAR_PASS}% to master the rule.` : ''}</p>
+        <h2 style={{ fontSize: 24 }}>{pct === 100 ? tr('Flawless.') : pass ? tr('You have got this rule.') : tr('Nearly there.')}</h2>
+        <p className="lead">{trx('{0} of {1} right on the first try.{2}', res.right, res.total, !pass ? ' ' + tr('You need {0}% to master the rule.', GRAMMAR_PASS) : '')}</p>
         <div className="stack">
-          {pass && <button className="btn primary block" onClick={onPlay}>Use it in a real situation <Icon name="next" /></button>}
-          {pass && next && <button className="btn block" onClick={() => { go(`/grammar/${next.id}`); }}>Next topic: {next.t}</button>}
-          <button className={`btn block${pass ? '' : ' primary'}`} onClick={again}><Icon name="replay" /> Practice again</button>
+          {pass && <button className="btn primary block" onClick={onPlay}>{tr('Use it in a real situation')}{' '}<Icon name="next" /></button>}
+          {pass && next && <button className="btn block" onClick={() => { go(`/grammar/${next.id}`); }}>{trx('Next topic: {0}', next.t)}</button>}
+          <button className={`btn block${pass ? '' : ' primary'}`} onClick={again}><Icon name="replay" />{' '}{tr('Practice again')}</button>
         </div>
       </div>
     );
@@ -125,11 +126,11 @@ export function Trainer({ items, onFinish }: { items: Item[]; onFinish: (right: 
   return (
     <div className="g-trainer">
       <div className="g-bar-row">
-        <div className="g-bar" role="progressbar" aria-valuemin={0} aria-valuemax={queue.length} aria-valuenow={i} aria-label="Progress"><i style={{ width: `${i / queue.length * 100}%` }} /></div>
+        <div className="g-bar" role="progressbar" aria-valuemin={0} aria-valuemax={queue.length} aria-valuenow={i} aria-label={tr('Progress')}><i style={{ width: `${i / queue.length * 100}%` }} /></div>
         {streak >= 3 && <span className="g-streak" key={streak}><Icon name="flame" />{streak}</span>}
-        <button className="btn small" onClick={() => setRule(true)}><Icon name="book" /> Rule</button>
+        <button className="btn small" onClick={() => setRule(true)}><Icon name="book" />{' '}{tr('Rule')}</button>
       </div>
-      <ExerciseCard key={i} x={it.x} onDone={done} onRule={() => setRule(true)} note={retry ? 'Second try' : undefined} />
+      <ExerciseCard key={i} x={it.x} onDone={done} onRule={() => setRule(true)} note={retry ? tr('Second try') : undefined} />
       <RuleSheet topic={it.topic} open={rule} onClose={() => setRule(false)} />
     </div>
   );
@@ -139,14 +140,14 @@ function Menu({ topic, onPick }: { topic: Topic; onPick: (g: Play) => void }) {
   const best = useStore(s => s.gbest), scene = useStore(s => s.grammar)[topic.id]?.scene;
   const G: { id: Play; t: string; d: string; r?: string }[] = [
     { id: 'scene', t: topic.d.t, d: topic.d.s, r: scene === undefined ? undefined : `${scene}%` },
-    { id: 'rush', t: 'Right or wrong?', d: 'Sixty seconds. Judge as many sentences as you can. Combos score extra.', r: best[`rush:${topic.id}`]?.toString() },
-    { id: 'bet', t: 'High stakes', d: 'You have 100 chips. How sure are you that the sentence is correct?', r: best[`bet:${topic.id}`]?.toString() },
+    { id: 'rush', t: tr('Right or wrong?'), d: tr('Sixty seconds. Judge as many sentences as you can. Combos score extra.'), r: best[`rush:${topic.id}`]?.toString() },
+    { id: 'bet', t: tr('High stakes'), d: tr('You have 100 chips. How sure are you that the sentence is correct?'), r: best[`bet:${topic.id}`]?.toString() },
   ];
   return (
     <div className="stack">
       {G.map(g => (
         <button key={g.id} className={`g-game ${g.id}`} onClick={() => onPick(g.id)}>
-          <span className="g-game-k">{g.id === 'scene' ? 'Real situation' : 'Game'}{g.r !== undefined && <span>Best {g.r}</span>}</span>
+          <span className="g-game-k">{g.id === 'scene' ? tr('Real situation') : tr('Game')}{g.r !== undefined && <span>{trx('Best {0}', g.r)}</span>}</span>
           <b>{g.t}</b><span>{g.d}</span>
         </button>
       ))}

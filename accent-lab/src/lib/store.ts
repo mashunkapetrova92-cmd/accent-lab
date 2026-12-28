@@ -2,11 +2,12 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import * as db from './db';
 import type { Assessment, EngineId } from '../assess/types';
+import { tr } from '../i18n';
 
 export type StageId = 'learn' | 'words' | 'listen' | 'say' | 'sentences' | 'test';
 export const STAGES: { id: StageId; label: string }[] = [
-  { id: 'learn', label: 'Learn' }, { id: 'words', label: 'Words' }, { id: 'listen', label: 'Listen' },
-  { id: 'say', label: 'Say' }, { id: 'sentences', label: 'Sentences' }, { id: 'test', label: 'Test' },
+  { id: 'learn', label: tr('Learn') }, { id: 'words', label: tr('Words') }, { id: 'listen', label: tr('Listen') },
+  { id: 'say', label: tr('Say') }, { id: 'sentences', label: tr('Sentences') }, { id: 'test', label: tr('Test') },
 ];
 
 export interface ScorePoint { t: number; score: number; kind: 'listen' | 'word' | 'sentence' | 'test' | 'reading'; ref: string; engine?: EngineId }

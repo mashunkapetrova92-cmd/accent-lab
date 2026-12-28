@@ -3,6 +3,7 @@ import { PlayButton } from '../../components/ui';
 import { RecordButton, useRecorder } from '../../components/Recorder';
 import { SentenceResultView, SentenceText } from '../stages/SentenceStage';
 import { F, type Clip, type Sent, type SentenceItem, type Story, type Tok } from '../../data/types';
+import { tr, trx } from '../../i18n';
 
 /** Phonetic notes generated from the features marked in a sentence. */
 export function sentenceNotes(s: Sent, story: Story): { k: string; title: string; text: string }[] {
@@ -10,21 +11,21 @@ export function sentenceNotes(s: Sent, story: Story): { k: string; title: string
   const w = (t: Tok) => t.d.replace(/^['’]|['’]$/g, '');
   const links: string[] = [];
   s.toks.forEach((t, i) => { if ((t.f || 0) & F.LINK && s.toks[i + 1]) links.push(`${w(t)} ${w(s.toks[i + 1])}`); });
-  if (links.length) notes.push({ k: 'link', title: 'Linking', text: `Join a final consonant to the vowel that starts the next word, with no pause: ${links.slice(0, 5).map(x => `“${x}”`).join(', ')}. For example, “${links[0]}” is said as one smooth unit.` });
+  if (links.length) notes.push({ k: 'link', title: tr('Linking'), text: tr('Join a final consonant to the vowel that starts the next word, with no pause: {0}. For example, “{1}” is said as one smooth unit.', links.slice(0, 5).map(x => `“${x}”`).join(', '), links[0]) });
   const flaps = s.toks.map((t, i) => ({ t, i })).filter(({ t }) => (t.f || 0) & F.FLAP).map(({ t, i }) => {
     const ipa = story.ipa[t.n[0]] || '';
-    return ipa.includes('ɾ') ? `${w(t)} ${ipa}` : `“${w(t)} ${s.toks[i + 1] ? w(s.toks[i + 1]) : ''}” (the final t links into the next vowel)`;
+    return ipa.includes('ɾ') ? `${w(t)} ${ipa}` : tr('“{0} {1}” (the final t links into the next vowel)', w(t), s.toks[i + 1] ? w(s.toks[i + 1]) : '');
   });
-  if (flaps.length) notes.push({ k: 'flap', title: 'Flap T', text: `Between vowels, before an unstressed syllable, t and d become a quick tap [ɾ], like a very fast d: ${flaps.slice(0, 4).join(', ')}.` });
+  if (flaps.length) notes.push({ k: 'flap', title: tr('Flap T'), text: tr('Between vowels, before an unstressed syllable, t and d become a quick tap [ɾ], like a very fast d: {0}.', flaps.slice(0, 4).join(', ')) });
   const weak = s.toks.filter(t => (t.f || 0) & F.WEAK).map(w);
-  if (weak.length) notes.push({ k: 'weak', title: 'Weak forms', text: `Grammar words are reduced and unstressed, usually with schwa /ə/: ${Array.from(new Set(weak.map(x => x.toLowerCase()))).slice(0, 8).join(', ')}. Keep them short so the content words stand out.` });
+  if (weak.length) notes.push({ k: 'weak', title: tr('Weak forms'), text: tr('Grammar words are reduced and unstressed, usually with schwa /ə/: {0}. Keep them short so the content words stand out.', Array.from(new Set(weak.map(x => x.toLowerCase()))).slice(0, 8).join(', ')) });
   const content = s.toks.filter(t => (t.f || 0) & F.CONTENT).map(w);
-  if (content.length) notes.push({ k: 'stress', title: 'Sentence stress', text: `Content words carry the beats: ${content.slice(0, 8).join(', ')}. The last important word usually gets the strongest stress.` });
+  if (content.length) notes.push({ k: 'stress', title: tr('Sentence stress'), text: tr('Content words carry the beats: {0}. The last important word usually gets the strongest stress.', content.slice(0, 8).join(', ')) });
   const rh = s.toks.filter(t => (t.f || 0) & F.RHOTIC).map(w);
-  if (rh.length) notes.push({ k: 'r', title: 'American R', text: `Pronounce every r after a vowel: ${rh.slice(0, 6).join(', ')}. Bunch the tongue back without touching the roof of the mouth.` });
+  if (rh.length) notes.push({ k: 'r', title: tr('American R'), text: tr('Pronounce every r after a vowel: {0}. Bunch the tongue back without touching the roof of the mouth.', rh.slice(0, 6).join(', ')) });
   const hg = s.toks.filter(t => (t.f || 0) & F.HOMOGRAPH).map(t => `${w(t)} ${story.ipa[t.n[0]] || ''}`);
-  if (hg.length) notes.push({ k: 'homo', title: 'Spelling trap', text: `These spellings have more than one pronunciation; use “In context” to hear the one used here: ${hg.join('; ')}.` });
-  if (s.tune !== 'none') notes.push({ k: 'tune', title: 'Intonation', text: s.tune === 'rise' ? 'This is a yes-or-no question, so the pitch rises at the end ↗.' : 'Statements and wh-questions end with a fall ↘ on the last stressed word. A rise would sound unfinished.' });
+  if (hg.length) notes.push({ k: 'homo', title: tr('Spelling trap'), text: tr('These spellings have more than one pronunciation; use “In context” to hear the one used here: {0}.', hg.join('; ')) });
+  if (s.tune !== 'none') notes.push({ k: 'tune', title: tr('Intonation'), text: s.tune === 'rise' ? tr('This is a yes-or-no question, so the pitch rises at the end ↗.') : tr('Statements and wh-questions end with a fall ↘ on the last stressed word. A rise would sound unfinished.') });
   return notes;
 }
 
@@ -45,19 +46,19 @@ export default function SentenceSheet({ story, si, sent }: { story: Story; si: n
   const rec = useRecorder();
   return (
     <div className="stack">
-      <div className="eyebrow">Sentence {si + 1}</div>
+      <div className="eyebrow">{trx('Sentence {0}', si + 1)}</div>
       <SentenceText s={item} r={rec.state === 'done' ? rec.result : null} />
       <div className="ipa muted" style={{ fontSize: 17 }}>{sent.ipa}</div>
       <div className="row">
-        <PlayButton clip={item.clip} label="Play the sentence" /><span className="small">Natural</span>
-        <PlayButton clip={item.clip} slow label="Play the sentence slowly" /><span className="small">Slow</span>
+        <PlayButton clip={item.clip} label={tr('Play the sentence')} /><span className="small">{tr('Natural')}</span>
+        <PlayButton clip={item.clip} slow label={tr('Play the sentence slowly')} /><span className="small">{tr('Slow')}</span>
       </div>
       {notes.length > 0 && (
         <div className="card" style={{ boxShadow: 'none', background: 'var(--surface-2)', padding: 14 }}>
           {notes.map(n => <div key={n.k} className="list-row" style={{ display: 'block' }}><b>{n.title}. </b><span className="small">{n.text}</span></div>)}
         </div>
       )}
-      <RecordButton mode="sentence" rec={rec} onStart={() => rec.start(item.text, story.keys.slice(sent.a, sent.b), 'sentence', { phones: sent.ph?.length === sent.b - sent.a ? sent.ph : undefined })} labelIdle="Tap and read the sentence" />
+      <RecordButton mode="sentence" rec={rec} onStart={() => rec.start(item.text, story.keys.slice(sent.a, sent.b), 'sentence', { phones: sent.ph?.length === sent.b - sent.a ? sent.ph : undefined })} labelIdle={tr('Tap and read the sentence')} />
       {rec.state === 'done' && rec.result && <SentenceResultView s={item} r={rec.result} marks={[]} />}
     </div>
   );

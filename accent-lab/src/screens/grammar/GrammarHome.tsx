@@ -8,6 +8,7 @@ import { shuffle } from '../../lib/text';
 import { back, go } from '../../router';
 import { Bet, Ladder, Rush, type LadderQ } from './games';
 import { Trainer } from './Lesson';
+import { LOCALE, tr, trx } from '../../i18n';
 
 const KEY = 'accentlab.glevel';
 const readLevel = (): GLevel => { try { const v = localStorage.getItem(KEY) as GLevel; return GLEVELS.includes(v) ? v : 'B1'; } catch { return 'B1'; } };
@@ -30,25 +31,25 @@ export default function GrammarHome() {
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>Grammar</h1><button className="icon-btn" aria-label="Settings" onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      <div className="level-tabs g-levels" role="tablist" aria-label="Level">
+      <div className="topbar"><h1>{tr('Grammar')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
+      <div className="level-tabs g-levels" role="tablist" aria-label={tr('Level')}>
         {GLEVELS.map(L => <button key={L} role="tab" aria-selected={L === level} onClick={() => setLevel(L)}><b>{L}</b><span>{idx ? `${idx[L].filter(t => done(t.id)).length}/${idx[L].length}` : ''}</span></button>)}
       </div>
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}
       {!idx && !error && <Loading lines={4} />}
       {idx && <>
-        <div className="vw-level"><div className="level-name" style={{ margin: 0 }}>{LEVEL_NAME[level]}</div><div className="vw-meter g-meter" aria-label={`${n} of ${topics.length} rules mastered`}><i style={{ width: `${n / topics.length * 100}%` }} /></div></div>
+        <div className="vw-level"><div className="level-name" style={{ margin: 0 }}>{LEVEL_NAME[level]}</div><div className="vw-meter g-meter" aria-label={tr('{0} of {1} rules mastered', n, topics.length)}><i style={{ width: `${n / topics.length * 100}%` }} /></div></div>
 
         <button className="g-ladder-tile" onClick={() => go(`/grammar/game/ladder/${level}`)}>
           <span className="g-rungs" aria-hidden="true">{Array.from({ length: 12 }, (_, k) => <i key={k} className={k === 3 || k === 7 ? 'safe' : ''} />)}</span>
-          <b>The Ladder</b>
-          <span>Twelve questions, three lifelines, one imaginary million.{money ? ` Your best: $${money.toLocaleString('en-US')}.` : ''}</span>
+          <b>{tr('The Ladder')}</b>
+          <span>{trx('Twelve questions, three lifelines, one imaginary million.{0}', money ? ' ' + tr('Your best: ${0}.', money.toLocaleString(LOCALE)) : '')}</span>
         </button>
         <div className="g-games">
-          <button className="g-game rush" onClick={() => go(`/grammar/game/rush/${level}`)}><b>Right or wrong?</b><span>{best[`rush:${level}`] !== undefined ? `Record ${best[`rush:${level}`]}` : '60 seconds, all of ' + level}</span></button>
-          <button className="g-game bet" onClick={() => go(`/grammar/game/bet/${level}`)}><b>High stakes</b><span>{best[`bet:${level}`] !== undefined ? `Best night ${best[`bet:${level}`]}` : 'Bet on what you know'}</span></button>
+          <button className="g-game rush" onClick={() => go(`/grammar/game/rush/${level}`)}><b>{tr('Right or wrong?')}</b><span>{best[`rush:${level}`] !== undefined ? tr('Record {0}', best[`rush:${level}`]) : tr('60 seconds, all of {0}', level)}</span></button>
+          <button className="g-game bet" onClick={() => go(`/grammar/game/bet/${level}`)}><b>{tr('High stakes')}</b><span>{best[`bet:${level}`] !== undefined ? tr('Best night {0}', best[`bet:${level}`]) : tr('Bet on what you know')}</span></button>
         </div>
-        {miss.length > 0 && <button className="g-review" onClick={() => go('/grammar/game/mistakes/all')}><Icon name="replay" /><span className="grow"><b>Review my mistakes</b></span><span className="pill bad">{miss.length}</span></button>}
+        {miss.length > 0 && <button className="g-review" onClick={() => go('/grammar/game/mistakes/all')}><Icon name="replay" /><span className="grow"><b>{tr('Review my mistakes')}</b></span><span className="pill bad">{miss.length}</span></button>}
 
         {groups.map(([name, ts]) => (
           <section key={name} className="g-group">
@@ -60,7 +61,7 @@ export default function GrammarHome() {
                   <button key={t.id} className={`g-row${ok ? ' done' : ''}`} onClick={() => go(`/grammar/${t.id}`)}>
                     <span className="g-row-mark">{ok ? <Icon name="check" size={18} /> : p?.best !== undefined ? <small>{p.best}</small> : null}</span>
                     <span className="grow"><b>{t.t}</b><span className="g-row-k">{t.k}</span></span>
-                    {t.id === nextId && <span className="pill accent">{p ? 'Continue' : n ? 'Next' : 'Start here'}</span>}
+                    {t.id === nextId && <span className="pill accent">{p ? tr('Continue') : n ? tr('Next') : tr('Start here')}</span>}
                   </button>
                 );
               })}
@@ -80,10 +81,10 @@ export function GrammarGame({ game, scope }: { game: string; scope: string }) {
   const need = useMemo<GLevel[]>(() => game === 'mistakes' ? [...new Set(getState().gmiss.map(levelOf))].filter(l => GLEVELS.includes(l)) : game === 'ladder' ? [low, lv, high] : [lv], [game, lv, low, high]);
   const { data, error } = useAsync(() => Promise.all(need.map(loadGrammar)), [need]);
   const exit = () => back('/grammar');
-  const NAME: Record<string, string> = { ladder: 'The Ladder', rush: 'Right or wrong?', bet: 'High stakes', mistakes: 'My mistakes' };
+  const NAME: Record<string, string> = { ladder: tr('The Ladder'), rush: tr('Right or wrong?'), bet: tr('High stakes'), mistakes: tr('My mistakes') };
   return (
     <div className="screen g-lesson">
-      <div className="lesson-head"><button className="icon-btn" onClick={exit} aria-label="Back"><Icon name="back" /></button><div className="grow"><h1>{NAME[game] || 'Grammar'}</h1><div className="small muted">{game === 'mistakes' ? 'Get them right to clear the list' : `Level ${lv}`}</div></div></div>
+      <div className="lesson-head"><button className="icon-btn" onClick={exit} aria-label={tr('Back')}><Icon name="back" /></button><div className="grow"><h1>{NAME[game] || tr('Grammar')}</h1><div className="small muted">{game === 'mistakes' ? tr('Get them right to clear the list') : tr('Level {0}', lv)}</div></div></div>
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}
       {!data && !error && <Loading lines={3} />}
       {data && game === 'rush' && <Rush make={() => claims(data[0], 60)} record={`rush:${lv}`} onExit={exit} />}
@@ -113,10 +114,10 @@ function Mistakes({ topics, onExit }: { topics: Topic[]; onExit: () => void }) {
   const left = useStore(s => s.gmiss).length;
   if (over || !items.length) return (
     <div className="card stack center">
-      <h2 style={{ fontSize: 24 }}>{left ? 'Good work.' : 'Your list is empty.'}</h2>
-      <p className="lead">{left ? `${left} more ${left === 1 ? 'question is' : 'questions are'} waiting.` : 'Questions you get wrong in lessons and games are collected here.'}</p>
-      {left > 0 && <button className="btn primary block" onClick={() => { setRun(r => r + 1); setOver(false); }}>Keep going</button>}
-      <button className="btn block" onClick={onExit}>Back to grammar</button>
+      <h2 style={{ fontSize: 24 }}>{left ? tr('Good work.') : tr('Your list is empty.')}</h2>
+      <p className="lead">{left ? tr(left === 1 ? '{0} more question is waiting.' : '{0} more questions are waiting.', left) : tr('Questions you get wrong in lessons and games are collected here.')}</p>
+      {left > 0 && <button className="btn primary block" onClick={() => { setRun(r => r + 1); setOver(false); }}>{tr('Keep going')}</button>}
+      <button className="btn block" onClick={onExit}>{tr('Back to grammar')}</button>
     </div>
   );
   return <Trainer key={run} items={items} onFinish={() => { setOver(true); window.scrollTo(0, 0); }} />;

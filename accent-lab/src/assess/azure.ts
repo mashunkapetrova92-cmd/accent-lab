@@ -3,6 +3,7 @@
 import { align, key as keyOf, shownWord } from '../lib/text';
 import { PcmRecorder } from './pcm';
 import { AssessError, statusOf, type Assessment, type Engine, type Metric, type PhonemeResult, type Session, type StartOptions, type WordResult } from './types';
+import { tr } from '../i18n';
 
 let tokenCache: { token: string; region: string; until: number; endpoint: string } | null = null;
 
@@ -12,15 +13,15 @@ export async function getToken(endpoint: string): Promise<{ token: string; regio
   try { r = await fetch(endpoint, { method: 'GET', cache: 'no-store' }); }
   catch {
     throw new AssessError('network', navigator.onLine === false
-      ? 'No internet connection: Azure checking needs the internet.'
-      : 'Could not reach your token server. Check the address in Settings, that ALLOWED_ORIGINS on the server is exactly this app’s address (' + location.origin + '), and your internet connection.');
+      ? tr('No internet connection: Azure checking needs the internet.')
+      : tr('Could not reach your token server. Check the address in Settings, that ALLOWED_ORIGINS on the server is exactly this app’s address ({0}), and your internet connection.', location.origin));
   }
   if (!r.ok) {
     const why = await r.json().then((j: { error?: string }) => j?.error || '', () => '');
-    throw new AssessError('token', `Your token server answered with an error (${r.status}${why ? `: ${why}` : ''}). Check AZURE_SPEECH_KEY and AZURE_REGION on the server.`);
+    throw new AssessError('token', tr('Your token server answered with an error ({0}{1}). Check AZURE_SPEECH_KEY and AZURE_REGION on the server.', r.status, why ? `: ${why}` : ''));
   }
   const j = await r.json().catch(() => null) as { token?: string; region?: string } | null;
-  if (!j?.token || !j.region) throw new AssessError('token', 'The token server response is missing "token" or "region".');
+  if (!j?.token || !j.region) throw new AssessError('token', tr('The token server response is missing "token" or "region".'));
   tokenCache = { token: j.token, region: j.region, until: Date.now() + 8.5 * 60_000, endpoint };
   return tokenCache;
 }
@@ -40,9 +41,9 @@ interface AzSeg { DisplayText?: string; NBest?: { PronunciationAssessment?: { Ac
 
 export const azureEngine = (endpoint: string): Engine => ({
   id: 'azure',
-  name: 'Azure pronunciation assessment',
+  name: tr('Azure pronunciation assessment'),
   async start(o: StartOptions): Promise<Session> {
-    if (!endpoint) throw new AssessError('config', 'Add your token server address in Settings to use Azure.');
+    if (!endpoint) throw new AssessError('config', tr('Add your token server address in Settings to use Azure.'));
     const cap = PcmRecorder.prepare(); // before any await: Safari needs the user gesture
     let tokenInfo: { token: string; region: string }, sdk: typeof import('microsoft-cognitiveservices-speech-sdk');
     try { [tokenInfo, sdk] = await Promise.all([getToken(endpoint), import('microsoft-cognitiveservices-speech-sdk')]); }
@@ -87,12 +88,12 @@ export const azureEngine = (endpoint: string): Engine => ({
     let ended: (() => void) | null = null;
     const endedP = new Promise<void>(res => { ended = res; });
     rec.canceled = (_s, e) => {
-      if (e.reason === sdk.CancellationReason.Error) fatal = new AssessError('azure', e.errorCode === sdk.CancellationErrorCode.AuthenticationFailure ? 'Azure rejected the token. Check the key and region on your token server.' : `Azure stopped: ${e.errorDetails || 'unknown error'}`);
+      if (e.reason === sdk.CancellationReason.Error) fatal = new AssessError('azure', e.errorCode === sdk.CancellationErrorCode.AuthenticationFailure ? tr('Azure rejected the token. Check the key and region on your token server.') : tr('Azure stopped: {0}', e.errorDetails || tr('unknown error')));
       ended?.();
     };
     rec.sessionStopped = () => { ended?.(); };
     const t0 = performance.now();
-    try { await new Promise<void>((res, rej) => rec.startContinuousRecognitionAsync(res, err => rej(new AssessError('azure', 'Azure could not start: ' + err)))); }
+    try { await new Promise<void>((res, rej) => rec.startContinuousRecognitionAsync(res, err => rej(new AssessError('azure', (tr('Azure could not start:') + ' ') + err)))); }
     catch (e) { cap.cancel(); rec.close(); throw e; }
 
     const finish = async (): Promise<Assessment> => {
@@ -104,7 +105,7 @@ export const azureEngine = (endpoint: string): Engine => ({
       if (fatal) throw fatal;
       const dur = (performance.now() - t0) / 1000;
       const azWords = segs.flatMap(s => s.NBest?.[0]?.Words || []).filter(w => w.PronunciationAssessment?.ErrorType !== 'Insertion');
-      if (!azWords.length) throw new AssessError('nothing', 'Nothing was heard. Check the microphone and try again.');
+      if (!azWords.length) throw new AssessError('nothing', tr('Nothing was heard. Check the microphone and try again.'));
       const recognized = azWords.filter(w => w.PronunciationAssessment?.ErrorType !== 'Omission');
       const res = align(o.refKeys, recognized.map(w => keyOf(w.Word.toLowerCase().replace(/[^a-z']/g, ''))));
       const words: WordResult[] = res.map((r, i) => {
@@ -122,7 +123,7 @@ export const azureEngine = (endpoint: string): Engine => ({
         const score = r.st === 'sub' ? Math.min(acc, 40) : acc;
         return {
           idx: i, ref: o.refKeys[i], score, status: statusOf(score), heard: r.st === 'sub' ? shownWord(w.Word) : undefined,
-          error: r.st === 'sub' ? 'Heard as another word' : (w.PronunciationAssessment?.ErrorType && w.PronunciationAssessment.ErrorType !== 'None' ? w.PronunciationAssessment.ErrorType : proErr[0] || null),
+          error: r.st === 'sub' ? tr('Heard as another word') : (w.PronunciationAssessment?.ErrorType && w.PronunciationAssessment.ErrorType !== 'None' ? w.PronunciationAssessment.ErrorType : proErr[0] || null),
           phonemes, offset: w.Offset / 1e7, duration: w.Duration / 1e7,
         };
       });
@@ -144,19 +145,19 @@ export const azureEngine = (endpoint: string): Engine => ({
       const monotone = words.some(w => /Monotone/.test(w.error || ''));
       const long = o.mode !== 'word';
       const metrics: Metric[] = [
-        { key: 'phoneme', label: 'Phoneme accuracy', value: avg(allPh.map(p => p.score)), kind: 'measured', note: 'Average accuracy of every individual sound.' },
-        { key: 'words', label: 'Word pronunciation', value: accuracy, kind: 'measured', note: 'Average word accuracy; skipped words count as zero.' },
-        { key: 'vowel', label: 'Vowel accuracy', value: vowel, kind: 'measured', note: 'Average of all vowel sounds.' },
-        { key: 'consonant', label: 'Consonant accuracy', value: cons, kind: 'measured', note: 'Average of all consonant sounds.' },
+        { key: 'phoneme', label: tr('Phoneme accuracy'), value: avg(allPh.map(p => p.score)), kind: 'measured', note: tr('Average accuracy of every individual sound.') },
+        { key: 'words', label: tr('Word pronunciation'), value: accuracy, kind: 'measured', note: tr('Average word accuracy; skipped words count as zero.') },
+        { key: 'vowel', label: tr('Vowel accuracy'), value: vowel, kind: 'measured', note: tr('Average of all vowel sounds.') },
+        { key: 'consonant', label: tr('Consonant accuracy'), value: cons, kind: 'measured', note: tr('Average of all consonant sounds.') },
         ...(long ? [
-          { key: 'fluency', label: 'Fluency', value: fluency, kind: 'measured' as const, note: 'Smoothness and pausing, measured separately from accuracy.' },
-          { key: 'prosody', label: 'Prosody', value: prosody, kind: (prosody === null ? 'unavailable' : 'measured') as Metric['kind'], note: 'Azure’s combined score for stress, intonation, speed and rhythm.' },
-          { key: 'rhythm', label: 'Rhythm', value: prosody === null ? null : Math.max(0, 100 - breaks * 12), kind: (prosody === null ? 'unavailable' : 'estimated') as Metric['kind'], note: 'Estimated from unexpected or missing pauses flagged by Azure.' },
-          { key: 'intonation', label: 'Intonation', value: prosody === null ? null : monotone ? Math.min(prosody, 60) : prosody, kind: (prosody === null ? 'unavailable' : 'estimated') as Metric['kind'], note: 'Estimated from the prosody score and monotone detection.' },
-          { key: 'completeness', label: 'Completeness', value: completeness, kind: 'measured' as const, note: 'Share of the text that was read.' },
-          { key: 'wordstress', label: 'Word stress', value: null, kind: 'unavailable' as const, note: 'Azure does not report word stress separately; it is part of the prosody score.' },
-          { key: 'sentstress', label: 'Sentence stress', value: null, kind: 'unavailable' as const, note: 'Not reported separately; included in the prosody score.' },
-          { key: 'connected', label: 'Connected speech', value: null, kind: 'unavailable' as const, note: 'No current engine measures linking and reductions reliably.' },
+          { key: 'fluency', label: tr('Fluency'), value: fluency, kind: 'measured' as const, note: tr('Smoothness and pausing, measured separately from accuracy.') },
+          { key: 'prosody', label: tr('Prosody'), value: prosody, kind: (prosody === null ? 'unavailable' : 'measured') as Metric['kind'], note: tr('Azure’s combined score for stress, intonation, speed and rhythm.') },
+          { key: 'rhythm', label: tr('Rhythm'), value: prosody === null ? null : Math.max(0, 100 - breaks * 12), kind: (prosody === null ? 'unavailable' : 'estimated') as Metric['kind'], note: tr('Estimated from unexpected or missing pauses flagged by Azure.') },
+          { key: 'intonation', label: tr('Intonation'), value: prosody === null ? null : monotone ? Math.min(prosody, 60) : prosody, kind: (prosody === null ? 'unavailable' : 'estimated') as Metric['kind'], note: tr('Estimated from the prosody score and monotone detection.') },
+          { key: 'completeness', label: tr('Completeness'), value: completeness, kind: 'measured' as const, note: tr('Share of the text that was read.') },
+          { key: 'wordstress', label: tr('Word stress'), value: null, kind: 'unavailable' as const, note: tr('Azure does not report word stress separately; it is part of the prosody score.') },
+          { key: 'sentstress', label: tr('Sentence stress'), value: null, kind: 'unavailable' as const, note: tr('Not reported separately; included in the prosody score.') },
+          { key: 'connected', label: tr('Connected speech'), value: null, kind: 'unavailable' as const, note: tr('No current engine measures linking and reductions reliably.') },
         ] : []),
       ];
       return { engine: 'azure', overall: accuracy, words, metrics, transcript: partial, durationSec: dur, audio };
@@ -169,5 +170,5 @@ export const azureEngine = (endpoint: string): Engine => ({
 export async function testAzure(endpoint: string): Promise<string> {
   tokenCache = null;
   const { region } = await getToken(endpoint);
-  return `Connected. Region: ${region}.`;
+  return tr('Connected. Region: {0}.', region);
 }

@@ -9,6 +9,7 @@ import { localEngine } from './local';
 import { localSupported } from './asr';
 import { azureEngine } from './azure';
 import type { Engine, StartOptions } from './types';
+import { tr } from '../i18n';
 
 type Mode = StartOptions['mode'];
 
@@ -29,14 +30,14 @@ export function pickEngine(mode: Mode): Engine {
 
 export function engineLabel(mode: Mode = 'sentence'): string {
   const e = pickEngine(mode);
-  return e.id === 'azure' ? 'Azure pronunciation assessment' : e.id === 'local' ? 'on-device speech recognition' : 'the browser’s speech recognition';
+  return e.id === 'azure' ? tr('Azure pronunciation assessment') : e.id === 'local' ? tr('on-device speech recognition') : tr('the browser’s speech recognition');
 }
 
 export function canRecord(mode: Mode = 'sentence'): { ok: boolean; reason?: string } {
   if (import.meta.env.DEV && (window as unknown as { __testEngine?: Engine }).__testEngine) return { ok: true };
   const e = pickEngine(mode);
-  if (e.id === 'browser' && !browserSupported()) return { ok: false, reason: 'This browser cannot record speech. Update it, or use Safari, Chrome, Edge or Firefox.' };
-  if (!window.isSecureContext) return { ok: false, reason: 'The microphone only works when the app is opened over HTTPS. Open the published https link.' };
+  if (e.id === 'browser' && !browserSupported()) return { ok: false, reason: tr('This browser cannot record speech. Update it, or use Safari, Chrome, Edge or Firefox.') };
+  if (!window.isSecureContext) return { ok: false, reason: tr('The microphone only works when the app is opened over HTTPS. Open the published https link.') };
   return { ok: true };
 }
 

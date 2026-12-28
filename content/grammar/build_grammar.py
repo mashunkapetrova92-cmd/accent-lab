@@ -4,7 +4,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '../../accent-lab
 err = []
 def split_why(s, ctx):
     if ' :: ' not in s: err.append(f'{ctx}: no explanation: {s[:70]}'); return s, ''
-    a, b = s.rsplit(' :: ', 1); return a.strip(), b.strip()
+    a, b = s.rsplit(' :: ', 1); return a.strip(), b.strip().replace('*', '')
 def opts(parts, ctx):
     right = [p[1:].strip() for p in parts if p.startswith('*')]; wrong = [p.strip() for p in parts if not p.startswith('*')]
     if len(right) != 1: err.append(f'{ctx}: {len(right)} right answers: {parts}')

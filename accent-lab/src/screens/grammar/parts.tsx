@@ -2,7 +2,8 @@ import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from '
 import Icon from '../../components/Icon';
 import { Sheet } from '../../components/ui';
 import { shuffle } from '../../lib/text';
-import { bare, fill, isTyped, tidy, type Block, type Choice, type Exercise, type Topic } from '../../lib/grammar';
+import { bare, fill, isTyped, noHint, tidy, type Block, type Choice, type Exercise, type Topic } from '../../lib/grammar';
+import { tr, trx } from '../../i18n';
 
 /** text with *highlighted* parts */
 export function Rich({ t }: { t: string }) {
@@ -17,8 +18,8 @@ export function RuleBlocks({ blocks }: { blocks: Block[] }) {
         if (b.k === 'e') return <ul key={i} className="g-ex">{b.e.map((e, j) => <li key={j}><Rich t={e} /></li>)}</ul>;
         if (b.k === 'x') return (
           <div key={i} className="g-fix">
-            <p className="no"><Icon name="close" /><span><span className="sr">Wrong: </span><Rich t={b.a} /></span></p>
-            <p className="yes"><Icon name="check" /><span><span className="sr">Right: </span><Rich t={b.z} /></span></p>
+            <p className="no"><Icon name="close" /><span><span className="sr">{tr('Wrong:')}{' '}</span><Rich t={b.a} /></span></p>
+            <p className="yes"><Icon name="check" /><span><span className="sr">{tr('Right:')}{' '}</span><Rich t={b.z} /></span></p>
           </div>
         );
         const cols = b.r[0].length;
@@ -36,10 +37,10 @@ export function RuleBlocks({ blocks }: { blocks: Block[] }) {
 /** the whole rule, one tap away from any exercise */
 export function RuleSheet({ topic, open, onClose }: { topic: Topic; open: boolean; onClose: () => void }) {
   return (
-    <Sheet open={open} onClose={onClose} label={`Rule: ${topic.t}`}>
+    <Sheet open={open} onClose={onClose} label={tr('Rule: {0}', topic.t)}>
       <div className="row" style={{ alignItems: 'flex-start', marginBottom: 4 }}>
         <h2 className="grow" style={{ fontSize: 24 }}>{topic.t}</h2>
-        <button className="icon-btn" onClick={onClose} aria-label="Close"><Icon name="close" /></button>
+        <button className="icon-btn" onClick={onClose} aria-label={tr('Close')}><Icon name="close" /></button>
       </div>
       {topic.p.map((p, i) => <section key={i} className="g-sheet-point"><h3>{p.h}</h3><RuleBlocks blocks={p.b} /></section>)}
     </Sheet>
@@ -58,16 +59,16 @@ export function Gapped({ q, value, state }: { q: string; value?: string; state?:
 }
 
 /** what happened, why, and the way on */
-export function Feedback({ ok, title, children, onNext, next = 'Continue', onRule }: { ok: boolean; title?: string; children?: ReactNode; onNext: () => void; next?: string; onRule?: () => void }) {
+export function Feedback({ ok, title, children, onNext, next = tr('Continue'), onRule }: { ok: boolean; title?: string; children?: ReactNode; onNext: () => void; next?: string; onRule?: () => void }) {
   const ref = useRef<HTMLButtonElement>(null);
   useEffect(() => { const t = setTimeout(() => ref.current?.focus({ preventScroll: true }), 80); return () => clearTimeout(t); }, []);
   return (
     <div className={`g-feedback ${ok ? 'ok' : 'no'}`} role="status">
       <div className="g-feedback-in">
-        <div className="g-feedback-t"><Icon name={ok ? 'check' : 'close'} />{title || (ok ? 'Correct' : 'Not quite')}</div>
+        <div className="g-feedback-t"><Icon name={ok ? 'check' : 'close'} />{title || (ok ? tr('Correct') : tr('Not quite'))}</div>
         <div className="g-feedback-b">{children}</div>
         <div className="row">
-          {onRule && <button className="btn" onClick={onRule}><Icon name="book" /> Rule</button>}
+          {onRule && <button className="btn" onClick={onRule}><Icon name="book" />{' '}{tr('Rule')}</button>}
           <button ref={ref} className="btn dark grow" onClick={onNext}>{next} <Icon name="next" /></button>
         </div>
       </div>
@@ -89,7 +90,7 @@ export function ChoiceButtons({ c, picked, onPick, hide }: { c: Choice; picked: 
   );
 }
 
-const TASK: Record<Exercise['k'], string> = { c: 'Choose the right words', t: 'Type the missing words', f: 'Tap the mistake', o: 'Build the sentence', s: 'Sort the cards' };
+const TASK: Record<Exercise['k'], string> = { c: tr('Choose the right words'), t: tr('Type the missing words'), f: tr('Tap the mistake'), o: tr('Build the sentence'), s: tr('Sort the cards') };
 
 /** One exercise from question to feedback. Calls onDone when the learner moves on. */
 export function ExerciseCard({ x, onDone, onRule, note }: { x: Exercise; onDone: (ok: boolean) => void; onRule: () => void; note?: string }) {
@@ -119,9 +120,6 @@ function ChooseEx({ x, done }: { x: Extract<Exercise, { k: 'c' }>; done: Done })
   );
 }
 
-/** the finished sentence is shown without the hint in brackets and without the instruction */
-const noHint = (q: string) => q.replace(/ \([^)]*\)/g, '').replace(/ (Use|Choose|Add) [^.]*\.(?= |$)/g, '');
-
 function TypeEx({ x, done }: { x: Extract<Exercise, { k: 't' }>; done: Done }) {
   const [v, setV] = useState('');
   const [ok, setOk] = useState<boolean | null>(null);
@@ -129,14 +127,14 @@ function TypeEx({ x, done }: { x: Extract<Exercise, { k: 't' }>; done: Done }) {
     if (!v.trim() || ok !== null) return;
     const r = isTyped(v, x.a); setOk(r);
     (document.activeElement as HTMLElement | null)?.blur();
-    done(r, <><p className="g-answer">{fill(noHint(x.q), x.a[0])}</p>{!r && <p>You wrote: <s>{v.trim()}</s></p>}{x.a.length > 1 && <p className="small">Also possible: {x.a.slice(1, 3).join(' / ')}</p>}<p>{x.w}</p></>);
+    done(r, <><p className="g-answer">{fill(noHint(x.q), x.a[0])}</p>{!r && <p>{trx('You wrote: {0}', <s>{v.trim()}</s>)}</p>}{x.a.length > 1 && <p className="small">{trx('Also possible: {0}', x.a.slice(1, 3).join(' / '))}</p>}<p>{x.w}</p></>);
   };
   return (
     <form onSubmit={e => { e.preventDefault(); check(); }}>
       <Gapped q={x.q} value={ok === null ? undefined : x.a[0]} state={ok === null ? undefined : 'ok'} />
       {ok === null && <div className="g-type">
-        <input className="input" value={v} onChange={e => setV(e.target.value)} placeholder="Missing words" aria-label="Missing words" autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done" />
-        <button className="btn dark" type="submit" disabled={!v.trim()}>Check</button>
+        <input className="input" value={v} onChange={e => setV(e.target.value)} placeholder={tr('Missing words')} aria-label={tr('Missing words')} autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done" />
+        <button className="btn dark" type="submit" disabled={!v.trim()}>{tr('Check')}</button>
       </div>}
     </form>
   );
@@ -151,10 +149,10 @@ function FixEx({ x, done }: { x: Extract<Exercise, { k: 'f' }>; done: Done }) {
       <p className="g-q g-tap">
         {toks.map((t, i) => <Fragment key={i}><button disabled={hit !== null} className={hit === null ? '' : t.bad ? 'found' : i === hit ? 'miss' : ''} onClick={() => {
           setHit(i);
-          done(t.bad, <><p className="g-answer">{tidy(x.a)}{/\s$/.test(x.a) ? ' ' : ''}<b>{x.c}</b>{x.z}</p>{!t.bad && <p>The mistake is <s>{x.b}</s>.</p>}<p>{x.w}</p></>);
+          done(t.bad, <><p className="g-answer">{tidy(x.a)}{/\s$/.test(x.a) ? ' ' : ''}<b>{x.c}</b>{x.z}</p>{!t.bad && <p>{trx('The mistake is {0}.', <s>{x.b}</s>)}</p>}<p>{x.w}</p></>);
         }}>{t.t}</button>{' '}</Fragment>)}
       </p>
-      {hit === null && <p className="small muted center">One part of this sentence is wrong. Tap it.</p>}
+      {hit === null && <p className="small muted center">{tr('One part of this sentence is wrong. Tap it.')}</p>}
     </>
   );
 }
@@ -171,15 +169,15 @@ function OrderEx({ x, done }: { x: Extract<Exercise, { k: 'o' }>; done: Done }) 
   };
   return (
     <>
-      <div className={`g-line${ok === null ? '' : ok ? ' ok' : ' no'}`} aria-label="Your sentence">
+      <div className={`g-line${ok === null ? '' : ok ? ' ok' : ' no'}`} aria-label={tr('Your sentence')}>
         {line.map(i => <button key={i} className="g-tile" disabled={ok !== null} onClick={() => setLine(l => l.filter(k => k !== i))}>{words[i]}</button>)}
-        {!line.length && <span className="muted small">Tap the words in the right order</span>}
+        {!line.length && <span className="muted small">{tr('Tap the words in the right order')}</span>}
       </div>
       {ok === null && <>
         <div className="g-tiles">
           {tiles.map(({ w, i }) => <button key={i} className="g-tile" disabled={line.includes(i)} onClick={() => setLine(l => [...l, i])}>{w}</button>)}
         </div>
-        <button className="btn dark block" disabled={line.length !== words.length} onClick={check}>Check</button>
+        <button className="btn dark block" disabled={line.length !== words.length} onClick={check}>{tr('Check')}</button>
       </>}
     </>
   );
@@ -195,14 +193,14 @@ function SortEx({ x, done }: { x: Extract<Exercise, { k: 's' }>; done: Done }) {
     setPut(next); setN(n + 1);
     if (next.length === cards.length) {
       const bad = next.filter(p => !p.ok);
-      done(bad.length <= 1, bad.length ? <><p>{cards.length - bad.length} of {cards.length} in the right place. These went wrong:</p>{bad.map(p => <p key={p.t}><b>{p.t}</b> → {x.b[p.bi].h}</p>)}</> : <p>Every card in the right place.</p>);
+      done(bad.length <= 1, bad.length ? <><p>{trx('{0} of {1} in the right place. These went wrong:', cards.length - bad.length, cards.length)}</p>{bad.map(p => <p key={p.t}><b>{p.t}</b> → {x.b[p.bi].h}</p>)}</> : <p>{tr('Every card in the right place.')}</p>);
     }
   };
   const last = put[put.length - 1];
   return (
     <>
-      <div className="g-sortcard-wrap">{cur ? <div key={n} className="g-sortcard">{cur.t}</div> : <div className="g-sortcard empty">All sorted</div>}</div>
-      <p className="g-sortnote small" aria-live="polite">{last ? last.ok ? <span className="ok">Yes: {last.t}</span> : <span className="no">{last.t} → {x.b[last.bi].h}</span> : <span className="muted">Where does it belong?</span>}</p>
+      <div className="g-sortcard-wrap">{cur ? <div key={n} className="g-sortcard">{cur.t}</div> : <div className="g-sortcard empty">{tr('All sorted')}</div>}</div>
+      <p className="g-sortnote small" aria-live="polite">{last ? last.ok ? <span className="ok">{trx('Yes: {0}', last.t)}</span> : <span className="no">{last.t} → {x.b[last.bi].h}</span> : <span className="muted">{tr('Where does it belong?')}</span>}</p>
       <div className="g-baskets" style={{ gridTemplateColumns: `repeat(${x.b.length}, 1fr)` }}>
         {x.b.map((b, bi) => (
           <button key={bi} className="g-basket" disabled={!cur} onClick={() => drop(bi)}>
@@ -211,7 +209,7 @@ function SortEx({ x, done }: { x: Extract<Exercise, { k: 's' }>; done: Done }) {
           </button>
         ))}
       </div>
-      <p className="small muted center">{n} of {cards.length}</p>
+      <p className="small muted center">{trx('{0} of {1}', n, cards.length)}</p>
     </>
   );
 }

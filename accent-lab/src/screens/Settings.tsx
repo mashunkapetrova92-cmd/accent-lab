@@ -10,15 +10,16 @@ import { loadLibrary, url } from '../data/load';
 import { LEVELS, type Level } from '../data/types';
 import { back } from '../router';
 import { ACCOUNTS_ON, deleteAccount, errorText, fmtDate, removeDevice, signOut, useAccount } from '../lib/account';
+import { LANG, setLang, tr, trx } from '../i18n';
 
 type Files = { files: [string, number][]; levels?: Record<string, string[]> };
 type Dl = { done: number; total: number; bytes: number; err?: string; group?: string };
 
 const ENGINES: { id: EnginePref; title: string; tag: string; text: string }[] = [
-  { id: 'auto', title: 'Automatic', tag: 'Recommended', text: 'Uses Azure when it is connected. Otherwise single words are checked on this device against the words they are confused with (“sheep” or “ship”), and sentences by the browser’s recognizer where it works well, or on this device.' },
-  { id: 'local', title: 'On-device recognition', tag: 'Works in every browser', text: `A speech model runs inside the app, also offline and in apps opened from the Home Screen. Downloads once (about ${MODEL_MB} MB). Checks which words were understood and, in sentences, which sounds differed (with the free sound check below).` },
-  { id: 'browser', title: 'Browser speech recognition', tag: 'Shows words live', text: 'The recognizer built into Chrome, Edge or Safari. Needs the internet. Some browsers (Firefox, Brave, Opera, apps opened from the iPhone Home Screen) do not provide it.' },
-  { id: 'azure', title: 'Azure pronunciation assessment', tag: 'Sound by sound', text: 'Microsoft Azure AI Speech scores every sound, says which sound you produced instead, and measures fluency and prosody. Needs your own free Azure key behind a small token server (see the setup guide).' },
+  { id: 'auto', title: tr('Automatic'), tag: tr('Recommended'), text: tr('Uses Azure when it is connected. Otherwise single words are checked on this device against the words they are confused with (“sheep” or “ship”), and sentences by the browser’s recognizer where it works well, or on this device.') },
+  { id: 'local', title: tr('On-device recognition'), tag: tr('Works in every browser'), text: tr('A speech model runs inside the app, also offline and in apps opened from the Home Screen. Downloads once (about {0} MB). Checks which words were understood and, in sentences, which sounds differed (with the free sound check below).', MODEL_MB) },
+  { id: 'browser', title: tr('Browser speech recognition'), tag: tr('Shows words live'), text: tr('The recognizer built into Chrome, Edge or Safari. Needs the internet. Some browsers (Firefox, Brave, Opera, apps opened from the iPhone Home Screen) do not provide it.') },
+  { id: 'azure', title: tr('Azure pronunciation assessment'), tag: tr('Sound by sound'), text: tr('Microsoft Azure AI Speech scores every sound, says which sound you produced instead, and measures fluency and prosody. Needs your own free Azure key behind a small token server (see the setup guide).') },
 ];
 
 export default function Settings() {
@@ -58,7 +59,7 @@ export default function Settings() {
 
   const download = async (g: 'sounds' | 'texts') => {
     const reg = await navigator.serviceWorker?.ready.catch(() => null);
-    if (!reg?.active || !files) { setDl({ done: 0, total: 0, bytes: 0, err: 'Saving for offline use works when the app is opened from its https address.', group: g }); return; }
+    if (!reg?.active || !files) { setDl({ done: 0, total: 0, bytes: 0, err: tr('Saving for offline use works when the app is opened from its https address.'), group: g }); return; }
     const list = group(g);
     setDl({ done: 0, total: list.length, bytes: 0, group: g });
     reg.active.postMessage({ type: 'cache-all', urls: list.map(f => url(f[0])) });
@@ -66,48 +67,57 @@ export default function Settings() {
 
   return (
     <div className="screen">
-      <div className="topbar"><button className="icon-btn" onClick={() => back('/sounds')} aria-label="Back"><Icon name="back" /></button><div className="title-sm">Settings</div></div>
+      <div className="topbar"><button className="icon-btn" onClick={() => back('/sounds')} aria-label={tr('Back')}><Icon name="back" /></button><div className="title-sm">{tr('Settings')}</div></div>
+
+      <h2 className="section-title" style={{ marginTop: 6 }}>{LANG === 'ru' ? 'Язык' : 'Language'}</h2>
+      <div className="card stack">
+        <div className="seg" role="group" aria-label={LANG === 'ru' ? 'Язык' : 'Language'}>
+          <button aria-pressed={LANG === 'en'} onClick={() => setLang('en')} lang="en">English</button>
+          <button aria-pressed={LANG === 'ru'} onClick={() => setLang('ru')} lang="ru">Русский</button>
+        </div>
+        <p className="small muted">{tr('Menus and explanations change language. Texts, examples and exercises stay in English.')}</p>
+      </div>
 
       {ACCOUNTS_ON && <Account />}
 
-      <h2 className="section-title" style={{ marginTop: 6 }}>Speech checking</h2>
-      <div className="stack" role="radiogroup" aria-label="Speech checking">
+      <h2 className="section-title" style={{ marginTop: 6 }}>{tr('Speech checking')}</h2>
+      <div className="stack" role="radiogroup" aria-label={tr('Speech checking')}>
         {ENGINES.map(e => (
           <button key={e.id} className="radio" role="radio" aria-checked={s.engine === e.id} onClick={() => setSettings({ engine: e.id })}>
             <span className="dot" />
             <span><b>{e.title}</b> <span className={`pill${e.id === 'auto' || e.id === 'azure' ? ' accent' : ''}`}>{e.tag}</span><br />
-              <span className="small muted">{e.text}{e.id === 'browser' && !browserSupported() ? ' Not available in this browser.' : ''}{e.id === 'browser' && IOS_STANDALONE ? ' Not available in this Home Screen app.' : ''}</span></span>
+              <span className="small muted">{e.text}{e.id === 'browser' && !browserSupported() ? (' ' + tr('Not available in this browser.')) : ''}{e.id === 'browser' && IOS_STANDALONE ? (' ' + tr('Not available in this Home Screen app.')) : ''}</span></span>
           </button>
         ))}
-        <div className="small muted">Now in use: single words — {engineLabel('word')}; sentences and texts — {engineLabel('passage')}.</div>
+        <div className="small muted">{trx('Now in use: single words — {0}; sentences and texts — {1}.', engineLabel('word'), engineLabel('passage'))}</div>
         {(s.engine === 'auto' || s.engine === 'local') && (
           <div className="card stack">
-            <div className="row"><b className="grow">On-device speech model</b><span className="pill">{model.status === 'ready' ? 'Ready' : model.status === 'loading' ? `${Math.round(model.progress * 100)}%` : `${MODEL_MB} MB`}</span></div>
+            <div className="row"><b className="grow">{tr('On-device speech model')}</b><span className="pill">{model.status === 'ready' ? tr('Ready') : model.status === 'loading' ? `${Math.round(model.progress * 100)}%` : `${MODEL_MB} MB`}</span></div>
             {model.status === 'loading' && <div className="bar"><i style={{ width: `${Math.round(model.progress * 100)}%` }} /></div>}
-            {model.status === 'error' && <div className="notice bad">{model.error.includes('fetch') || !navigator.onLine ? 'The download needs an internet connection. Connect and try again.' : model.error}</div>}
-            <p className="small muted">It downloads automatically the first time you record. Download it now to practise offline or on a slow connection later.</p>
-            <button className="btn" disabled={model.status === 'loading' || model.status === 'ready'} onClick={() => { loadModel().catch(() => {}); }}><Icon name="download" /> {model.status === 'ready' ? 'Downloaded' : 'Download now'}</button>
+            {model.status === 'error' && <div className="notice bad">{model.error.includes('fetch') || !navigator.onLine ? tr('The download needs an internet connection. Connect and try again.') : model.error}</div>}
+            <p className="small muted">{tr('It downloads automatically the first time you record. Download it now to practise offline or on a slow connection later.')}</p>
+            <button className="btn" disabled={model.status === 'loading' || model.status === 'ready'} onClick={() => { loadModel().catch(() => {}); }}><Icon name="download" /> {model.status === 'ready' ? tr('Downloaded') : tr('Download now')}</button>
           </div>
         )}
         {s.engine !== 'azure' && (
           <div className="card stack">
             <label className="row" style={{ cursor: 'pointer' }}>
-              <span className="grow"><b>Sound-by-sound check on this device</b> <span className="pill accent">Free</span><br /><span className="small muted">For sentences: shows which sound in which word differed (“/θ/ sounded like /s/”), without Azure and also offline. Downloads once (about {PHON_MB} MB). New and less precise than Azure; when Azure is connected, Azure is used.</span></span>
+              <span className="grow"><b>{tr('Sound-by-sound check on this device')}</b> <span className="pill accent">{tr('Free')}</span><br /><span className="small muted">{trx('For sentences: shows which sound in which word differed (“/θ/ sounded like /s/”), without Azure and also offline. Downloads once (about {0} MB). New and less precise than Azure; when Azure is connected, Azure is used.', PHON_MB)}</span></span>
               <input type="checkbox" checked={s.soundCheck !== false} onChange={e => setSettings({ soundCheck: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
             </label>
             {s.soundCheck !== false && <>
               {ph.status === 'loading' && <div className="bar"><i style={{ width: `${Math.round(ph.progress * 100)}%` }} /></div>}
-              {ph.status === 'error' && <div className="notice bad">{!navigator.onLine ? 'The download needs an internet connection. Connect and try again.' : ph.error}</div>}
-              <button className="btn" disabled={ph.status === 'loading' || ph.status === 'ready'} onClick={() => { loadPhon().catch(() => {}); }}><Icon name="download" /> {ph.status === 'ready' ? 'Downloaded' : ph.status === 'loading' ? `${Math.round(ph.progress * 100)}%` : 'Download now'}</button>
+              {ph.status === 'error' && <div className="notice bad">{!navigator.onLine ? tr('The download needs an internet connection. Connect and try again.') : ph.error}</div>}
+              <button className="btn" disabled={ph.status === 'loading' || ph.status === 'ready'} onClick={() => { loadPhon().catch(() => {}); }}><Icon name="download" /> {ph.status === 'ready' ? tr('Downloaded') : ph.status === 'loading' ? `${Math.round(ph.progress * 100)}%` : tr('Download now')}</button>
             </>}
           </div>
         )}
         {(s.engine === 'azure' || s.engine === 'auto') && (
           <div className="card stack">
             <div className="field">
-              <label htmlFor="ep">Azure token server address {s.engine === 'auto' && <span className="small muted">(optional)</span>}</label>
+              <label htmlFor="ep">{tr('Azure token server address')}{' '}{s.engine === 'auto' && <span className="small muted">{tr('(optional)')}</span>}</label>
               <input id="ep" className="input" inputMode="url" autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder="https://accent-lab-token.your-name.workers.dev" value={endpoint} onChange={e => setEndpoint(e.target.value.trim())} />
-              <span className="small muted">The server returns a temporary token. Your Azure key stays on the server and never reaches this app.</span>
+              <span className="small muted">{tr('The server returns a temporary token. Your Azure key stays on the server and never reaches this app.')}</span>
             </div>
             <div className="row" style={{ flexWrap: 'wrap' }}>
               <button className="btn primary" disabled={!endpoint || busy} onClick={async () => {
@@ -115,66 +125,66 @@ export default function Settings() {
                 try { const t = await testAzure(endpoint); setSettings({ azureEndpoint: endpoint }); setTest({ ok: true, text: t }); }
                 catch (e) { setTest({ ok: false, text: (e as Error).message }); }
                 finally { setBusy(false); }
-              }}>{busy ? 'Testing…' : 'Save and test'}</button>
-              {s.azureEndpoint && <button className="btn" onClick={() => { setSettings({ azureEndpoint: '' }); setEndpoint(''); setTest(null); }}>Disconnect</button>}
+              }}>{busy ? tr('Testing…') : tr('Save and test')}</button>
+              {s.azureEndpoint && <button className="btn" onClick={() => { setSettings({ azureEndpoint: '' }); setEndpoint(''); setTest(null); }}>{tr('Disconnect')}</button>}
             </div>
             {test && <div className={`notice ${test.ok ? 'info' : 'bad'}`}>{test.text}</div>}
-            {s.engine === 'azure' && !s.azureEndpoint && <div className="notice">Until a working address is saved, recordings are checked on this device.</div>}
+            {s.engine === 'azure' && !s.azureEndpoint && <div className="notice">{tr('Until a working address is saved, recordings are checked on this device.')}</div>}
           </div>
         )}
       </div>
 
-      <h2 className="section-title">Listening</h2>
+      <h2 className="section-title">{tr('Listening')}</h2>
       <div className="card stack">
         <label className="row" style={{ cursor: 'pointer' }}>
-          <span className="grow"><b>Several voices in listening drills</b><br /><span className="small muted">High-variability training: drills use several American voices, including a real speaker, so you learn the sound, not one speaker.</span></span>
+          <span className="grow"><b>{tr('Several voices in listening drills')}</b><br /><span className="small muted">{tr('High-variability training: drills use several American voices, including a real speaker, so you learn the sound, not one speaker.')}</span></span>
           <input type="checkbox" checked={s.hvpt} onChange={e => setSettings({ hvpt: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
         </label>
         <label className="row" style={{ cursor: 'pointer' }}>
-          <span className="grow"><b>Read texts slowly</b><br /><span className="small muted">Texts play from a slower recording by the same voice (natural, not sped down).</span></span>
+          <span className="grow"><b>{tr('Read texts slowly')}</b><br /><span className="small muted">{tr('Texts play from a slower recording by the same voice (natural, not sped down).')}</span></span>
           <input type="checkbox" checked={s.slowReading} onChange={e => setSettings({ slowReading: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
         </label>
       </div>
 
-      <h2 className="section-title">Offline use</h2>
+      <h2 className="section-title">{tr('Offline use')}</h2>
       <div className="card stack">
-        <p className="small">Lessons you open are saved automatically. You can also save recordings in advance.</p>
+        <p className="small">{tr('Lessons you open are saved automatically. You can also save recordings in advance.')}</p>
         <div className="row" style={{ flexWrap: 'wrap' }}>
-          <button className="btn" onClick={() => download('sounds')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" /> Sounds course{files ? ` · ${mb('sounds')} MB` : ''}</button>
+          <button className="btn" onClick={() => download('sounds')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{trx('Sounds course{0}', files ? ` · ${mb('sounds')} MB` : '')}</button>
         </div>
         <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
-          <div className="seg small" role="group" aria-label="Level to save">{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>
-          <button className="btn" onClick={() => download('texts')} disabled={!Object.keys(levelOf).length || (!!dl && !dl.err && dl.done < dl.total)}><Icon name="download" /> {dlLevel} texts{files && Object.keys(levelOf).length ? ` · ${mb('texts')} MB` : ''}</button>
+          <div className="seg small" role="group" aria-label={tr('Level to save')}>{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>
+          <button className="btn" onClick={() => download('texts')} disabled={!Object.keys(levelOf).length || (!!dl && !dl.err && dl.done < dl.total)}><Icon name="download" /> {trx('{0} texts{1}', dlLevel, files && Object.keys(levelOf).length ? ` · ${mb('texts')} MB` : '')}</button>
         </div>
-        {dl && (dl.err ? <div className="notice bad">{dl.err}</div> : <div><div className="bar"><i style={{ width: `${dl.total ? dl.done / dl.total * 100 : 0}%` }} /></div><div className="small muted" style={{ marginTop: 6 }}>{dl.done} of {dl.total} files{dl.done >= dl.total ? ' — saved' : ''}</div></div>)}
+        {dl && (dl.err ? <div className="notice bad">{dl.err}</div> : <div><div className="bar"><i style={{ width: `${dl.total ? dl.done / dl.total * 100 : 0}%` }} /></div><div className="small muted" style={{ marginTop: 6 }}>{trx('{0} of {1} files{2}', dl.done, dl.total, dl.done >= dl.total ? ' ' + tr('— saved') : '')}</div></div>)}
       </div>
 
-      <h2 className="section-title">Install on your phone</h2>
+      <h2 className="section-title">{tr('Install on your phone')}</h2>
       <div className="card small stack">
-        {standalone ? <p>The app is installed and running from your Home Screen. Recording works here with automatic or on-device checking.</p> : (
+        {standalone ? <p>{tr('The app is installed and running from your Home Screen. Recording works here with automatic or on-device checking.')}</p> : (
           <>
-            <p><b>iPhone (Safari):</b> tap <b>Share</b> → <b>Add to Home Screen</b> → <b>Add</b>.</p>
-            <p><b>Android (Chrome):</b> tap <b>⋮</b> → <b>Add to Home screen</b> or <b>Install app</b>.</p>
-            <p>Open the app from its icon and allow the microphone when asked.</p>
+            <p>{trx('{0} tap {1} → {2} → {3}.', <b>{tr('iPhone (Safari):')}</b>, <b>{tr('Share')}</b>, <b>{tr('Add to Home Screen')}</b>, <b>{tr('Add')}</b>)}</p>
+            <p>{trx('{0} tap {1} → {2} or {3}.', <b>{tr('Android (Chrome):')}</b>, <b>⋮</b>, <b>{tr('Add to Home screen')}</b>, <b>{tr('Install app')}</b>)}</p>
+            <p>{tr('Open the app from its icon and allow the microphone when asked.')}</p>
           </>
         )}
       </div>
 
-      <h2 className="section-title">Data</h2>
+      <h2 className="section-title">{tr('Data')}</h2>
       <div className="card stack">
-        <p className="small muted">Progress, scores and settings are stored only on this device.</p>
+        <p className="small muted">{tr('Progress, scores and settings are stored only on this device.')}</p>
         <button className="btn" style={confirm ? { background: 'var(--bad)', color: '#fff', boxShadow: 'none' } : undefined}
           onClick={async () => { if (!confirm) { setConfirm(true); setTimeout(() => setConfirm(false), 4000); return; } await resetAll(); setConfirm(false); }}>
-          {confirm ? 'Tap again to erase all progress' : 'Reset all progress'}
+          {confirm ? tr('Tap again to erase all progress') : tr('Reset all progress')}
         </button>
       </div>
 
-      <h2 className="section-title">About</h2>
+      <h2 className="section-title">{tr('About')}</h2>
       <div className="card small muted stack">
-        <p>Target accent: General American. Model audio is synthesized with Microsoft neural voices: Ava for texts and sentences, the English-only Ava voice for single words, with Andrew and Aria in listening drills. Recordings of a real American speaker (Wikimedia Commons, CC BY-SA; trimmed and volume-matched) are added for many single words: <a href="credits.html" target="_blank" rel="noopener">credits</a>. Every model word was checked automatically for clarity. Transcriptions come from the CMU Pronouncing Dictionary with flapping and weak forms applied, and were checked by hand where the dictionary is missing or ambiguous.</p>
-        <p>The on-device checker is Whisper base.en (OpenAI, MIT license), run with Transformers.js and ONNX Runtime. The sound-by-sound check uses wav2vec2-ljspeech-gruut (Bookbot, Apache 2.0).</p>
-        <p>Scores labeled “Measured” come directly from the checker. “Estimated” values are derived from other measurements. “Not measured” means the current checker cannot assess that feature reliably.</p>
-        <p>Version {__BUILD__}</p>
+        <p>{trx('Target accent: General American. Model audio is synthesized with Microsoft neural voices: Ava for texts and sentences, the English-only Ava voice for single words, with Andrew and Aria in listening drills. Recordings of a real American speaker (Wikimedia Commons, CC BY-SA; trimmed and volume-matched) are added for many single words: {0}. Every model word was checked automatically for clarity. Transcriptions come from the CMU Pronouncing Dictionary with flapping and weak forms applied, and were checked by hand where the dictionary is missing or ambiguous.', <a href="credits.html" target="_blank" rel="noopener">{tr('credits')}</a>)}</p>
+        <p>{tr('The on-device checker is Whisper base.en (OpenAI, MIT license), run with Transformers.js and ONNX Runtime. The sound-by-sound check uses wav2vec2-ljspeech-gruut (Bookbot, Apache 2.0).')}</p>
+        <p>{tr('Scores labeled “Measured” come directly from the checker. “Estimated” values are derived from other measurements. “Not measured” means the current checker cannot assess that feature reliably.')}</p>
+        <p>{trx('Version {0}', __BUILD__)}</p>
       </div>
     </div>
   );
@@ -193,30 +203,30 @@ function Account() {
   };
   return (
     <>
-      <h2 className="section-title" style={{ marginTop: 6 }}>Account</h2>
+      <h2 className="section-title" style={{ marginTop: 6 }}>{tr('Account')}</h2>
       <div className="card stack">
         <div>
           <b style={{ wordBreak: 'break-all' }}>{me.email}</b>
-          <div className="small muted">{me.school ? `${me.school} · ` : ''}{me.access.active ? `access until ${fmtDate(me.access.until)}${me.access.trial ? ' (free week)' : ''}` : 'no access'}</div>
+          <div className="small muted">{me.school ? `${me.school} · ` : ''}{me.access.active ? tr('access until {0}{1}', fmtDate(me.access.until), me.access.trial ? (' ' + tr('(free week)')) : '') : tr('no access')}</div>
         </div>
         <div>
-          <div className="small" style={{ fontWeight: 750, marginBottom: 6 }}>Signed in on {me.devices.length} of {me.maxDevices} devices</div>
+          <div className="small" style={{ fontWeight: 750, marginBottom: 6 }}>{trx('Signed in on {0} of {1} devices', me.devices.length, me.maxDevices)}</div>
           {me.devices.map(d => (
             <div key={d.id} className="acct-row">
-              <span className="grow">{d.device}<br /><span className="small muted">{d.current ? 'This device' : `Last used ${fmtDate(d.lastSeen)}`}</span></span>
-              {!d.current && <button className="btn small" disabled={!!busy} onClick={() => act(d.id, () => removeDevice(d.id))}>{busy === d.id ? '…' : 'Sign out'}</button>}
+              <span className="grow">{d.device}<br /><span className="small muted">{d.current ? tr('This device') : tr('Last used {0}', fmtDate(d.lastSeen))}</span></span>
+              {!d.current && <button className="btn small" disabled={!!busy} onClick={() => act(d.id, () => removeDevice(d.id))}>{busy === d.id ? '…' : tr('Sign out')}</button>}
             </div>
           ))}
         </div>
         {err && <div className="notice bad">{err}</div>}
-        <button className="btn" disabled={!!busy} onClick={() => act('out', signOut)}>Sign out on this device</button>
-        {!del ? <button className="btn ghost" onClick={() => setDel(true)}>Delete my account</button> : (
+        <button className="btn" disabled={!!busy} onClick={() => act('out', signOut)}>{tr('Sign out on this device')}</button>
+        {!del ? <button className="btn ghost" onClick={() => setDel(true)}>{tr('Delete my account')}</button> : (
           <div className="stack">
-            <p className="small">This deletes your e-mail and account from the server. Progress on this device stays until you reset it below.</p>
-            <input className="input" type="password" placeholder="Your password" autoComplete="current-password" value={pw} onChange={e => setPw(e.target.value)} />
+            <p className="small">{tr('This deletes your e-mail and account from the server. Progress on this device stays until you reset it below.')}</p>
+            <input className="input" type="password" placeholder={tr('Your password')} autoComplete="current-password" value={pw} onChange={e => setPw(e.target.value)} />
             <div className="row">
-              <button className="btn" style={{ background: 'var(--bad)', color: '#fff', boxShadow: 'none' }} disabled={!pw || !!busy} onClick={() => act('del', () => deleteAccount(pw))}>Delete account</button>
-              <button className="btn ghost" onClick={() => { setDel(false); setPw(''); }}>Cancel</button>
+              <button className="btn" style={{ background: 'var(--bad)', color: '#fff', boxShadow: 'none' }} disabled={!pw || !!busy} onClick={() => act('del', () => deleteAccount(pw))}>{tr('Delete account')}</button>
+              <button className="btn ghost" onClick={() => { setDel(false); setPw(''); }}>{tr('Cancel')}</button>
             </div>
           </div>
         )}

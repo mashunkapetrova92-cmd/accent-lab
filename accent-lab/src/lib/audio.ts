@@ -10,6 +10,7 @@
 import { useSyncExternalStore } from 'react';
 import type { Clip } from '../data/types';
 import { url } from '../data/load';
+import { tr } from '../i18n';
 
 const SR = 24000; // every published recording is 24 kHz mono
 type AnyWindow = Window & { webkitAudioContext?: typeof AudioContext; webkitOfflineAudioContext?: typeof OfflineAudioContext };
@@ -151,13 +152,13 @@ function player(): HTMLAudioElement {
     const t0 = p.currentTime, src = c.src;
     window.setTimeout(() => {
       if (current !== c || c.src !== src || p.paused || p.ended || p.currentTime > t0 + 0.05) return;
-      c.started = false; if (!retry(c)) { finish(c); fail('Tap the play button again to hear the recording.'); }
+      c.started = false; if (!retry(c)) { finish(c); fail(tr('Tap the play button again to hear the recording.')); }
     }, 4000);
   });
   p.addEventListener('ended', () => { const c = current; if (c && p.src === c.src) finish(c); });
   // paused by the system (a call, Siri, another app): the button must not keep showing "playing"
   p.addEventListener('pause', () => { const c = current; if (c && c.started && p.src === c.src && !p.ended) finish(c); });
-  p.addEventListener('error', () => { const c = current; if (c && p.src === c.src) { if (retry(c)) return; finish(c); fail('The recording could not be played in this browser.'); } });
+  p.addEventListener('error', () => { const c = current; if (c && p.src === c.src) { if (retry(c)) return; finish(c); fail(tr('The recording could not be played in this browser.')); } });
   el = p;
   (window as unknown as { __player?: HTMLAudioElement }).__player = p; // for automated checks
   return p;
@@ -230,7 +231,7 @@ function armTimer(c: Current) {
   const wait = !c.started ? 6 : isNaN(len) ? 2 : Math.max(0, len - (p.currentTime || 0)) + 1.5;
   c.timer = window.setTimeout(() => {
     if (current !== c) return;
-    if (!c.started) { if (retry(c)) return; finish(c); fail('Tap the play button again to hear the recording.'); return; }
+    if (!c.started) { if (retry(c)) return; finish(c); fail(tr('Tap the play button again to hear the recording.')); return; }
     if (p.ended || p.paused || (!isNaN(len) && p.currentTime >= len - 0.05)) finish(c); else armTimer(c);
   }, wait * 1000);
 }
@@ -274,7 +275,7 @@ function attempt(c: Current) {
       if (name !== 'NotAllowedError' && retry(c)) return;
       current = null; clear(c);
       if (playingId === c.id) { playingId = ''; emit(); }
-      fail(name === 'NotAllowedError' ? 'Tap the play button again to hear the recording.' : 'The recording could not be played in this browser.');
+      fail(name === 'NotAllowedError' ? tr('Tap the play button again to hear the recording.') : tr('The recording could not be played in this browser.'));
     });
   }
 }
@@ -320,7 +321,7 @@ export async function playRange(file: string, from: number, to: number | undefin
     try { P = await load(file); }
     catch (e) {
       if (playingId === o.id && !current) { playingId = ''; emit(); }
-      fail((e as Error).message === 'offline' ? 'The recording could not be loaded. Check your internet connection, or save lessons for offline use in Settings.' : 'The recording could not be loaded. Try again in a moment.');
+      fail((e as Error).message === 'offline' ? tr('The recording could not be loaded. Check your internet connection, or save lessons for offline use in Settings.') : tr('The recording could not be loaded. Try again in a moment.'));
       throw e;
     }
     if (playingId !== o.id || current) return; // another button was pressed meanwhile

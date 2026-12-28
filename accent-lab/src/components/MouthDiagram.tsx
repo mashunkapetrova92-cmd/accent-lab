@@ -1,5 +1,6 @@
 // Mid-sagittal diagram of the vocal tract (the face looks left), drawn from articulation parameters.
 import type { Diagram, VowelPos } from '../data/types';
+import { LANG, tr } from '../i18n';
 
 type Shape = { tip: [number, number]; blade: [number, number]; dorsum: [number, number]; jaw: number; round: number; lipsClosed?: boolean; lipTeeth?: boolean; nasal?: boolean; contact?: [number, number] | null; gap?: [number, number] | null };
 
@@ -82,14 +83,14 @@ export default function MouthDiagram({ d, color = '#0E7C86' }: { d: Diagram; col
   const velum = nasal ? 'M 168 86 C 186 90, 196 104, 194 128 C 191 132, 186 130, 186 124 C 186 108, 178 98, 166 96 Z' : 'M 168 86 C 186 86, 204 92, 212 104 C 214 110, 208 112, 204 108 C 196 100, 184 96, 166 96 Z';
 
   return (
-    <svg viewBox="0 0 260 236" role="img" aria-label="Side view of the mouth showing tongue, lips and airflow for this sound">
+    <svg viewBox="0 0 260 236" role="img" aria-label={tr('Side view of the mouth showing tongue, lips and airflow for this sound')}>
       <defs>
         <marker id="arw" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5B5BD6" /></marker>
       </defs>
       {/* head outline: nose, nasal cavity, palate, pharynx */}
       <path d="M 50 92 C 46 74, 36 62, 30 48 C 26 38, 34 30, 44 34 C 70 40, 120 46, 214 58 C 228 62, 232 72, 230 90 L 228 228" fill="none" stroke="#C4CCD8" strokeWidth="2" />
       <path d="M 58 92 C 90 72, 160 70, 214 80" fill="none" stroke="#DCE2EA" strokeWidth="1.5" strokeDasharray="4 4" />
-      <text x="120" y="68" fontSize="9" fill="#9AA4B8" fontFamily="inherit">nasal cavity</text>
+      <text x="120" y={LANG === 'ru' ? 60 : 68} fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('nasal cavity')}</text>
       {/* hard palate and alveolar ridge */}
       <path d="M 58 104 C 64 100, 70 94, 78 96 C 86 98, 92 92, 104 88 C 128 82, 150 82, 168 86 L 166 96 C 148 92, 126 92, 106 98 C 94 102, 86 106, 76 104 C 70 104, 64 108, 60 112 Z" fill="#E8D7CF" stroke="#C9AFA3" strokeWidth="1" />
       <path d={velum} fill="#E8C9BF" stroke="#C9AFA3" strokeWidth="1" />
@@ -123,9 +124,9 @@ export default function MouthDiagram({ d, color = '#0E7C86' }: { d: Diagram; col
       {d.puff && <g fill="#5B5BD6" opacity=".7"><circle cx="16" cy="114" r="3" /><circle cx="10" cy="120" r="2.5" /><circle cx="16" cy="127" r="3" /></g>}
       {a.contact && <circle cx={a.contact[0]} cy={a.contact[1]} r="5" fill="#CF3F4F" stroke="#fff" strokeWidth="1.5" />}
       {a.gap && <circle cx={a.gap[0]} cy={a.gap[1]} r="5" fill="none" stroke="#CF3F4F" strokeWidth="2" strokeDasharray="2 2" />}
-      <text x="198" y="210" fontSize="9" fill="#9AA4B8" fontFamily="inherit">vocal folds</text>
-      <text x="170" y="78" fontSize="9" fill="#9AA4B8" fontFamily="inherit">soft palate</text>
-      <text x="84" y="80" fontSize="9" fill="#9AA4B8" fontFamily="inherit">hard palate</text>
+      <text x={LANG === 'ru' ? 194 : 198} y={LANG === 'ru' ? 226 : 210} textAnchor={LANG === 'ru' ? 'end' : undefined} fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('vocal folds')}</text>
+      <text x="170" y="78" fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('soft palate')}</text>
+      <text x="84" y="80" fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('hard palate')}</text>
     </svg>
   );
 }
@@ -140,12 +141,12 @@ export function VowelChart({ d, symbol, color = '#0E7C86' }: { d: Diagram; symbo
   const s = d.kind === 'diphthong' || (d.kind === 'rhotic' && d.start) ? P(d.start!.height, d.start!.back) : null;
   const e = d.kind === 'diphthong' ? P(d.end!.height, d.end!.back) : d.kind === 'rhotic' ? P(d.height ?? 0.5, d.back ?? 0.55) : null;
   return (
-    <svg viewBox="0 0 250 182" role="img" aria-label={`Vowel chart showing the position of ${symbol}`}>
+    <svg viewBox="0 0 250 182" role="img" aria-label={tr('Vowel chart showing the position of {0}', symbol)}>
       <defs><marker id="arw2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill={color} /></marker></defs>
       <path d="M 30 22 L 226 22 L 226 150 L 84 150 Z" fill="#fff" stroke="#D3D9E3" strokeWidth="1.5" />
       <path d="M 48 65 L 226 65 M 66 108 L 226 108 M 128 22 L 155 150" stroke="#E9EDF3" strokeWidth="1" />
-      <text x="30" y="14" fontSize="10" fill="#9AA4B8">front</text><text x="200" y="14" fontSize="10" fill="#9AA4B8">back</text>
-      <text x="2" y="26" fontSize="10" fill="#9AA4B8">high</text><text x="40" y="160" fontSize="10" fill="#9AA4B8">low</text>
+      <text x="30" y="14" fontSize="10" fill="#9AA4B8">{tr('front')}</text><text x="200" y="14" fontSize="10" fill="#9AA4B8">{tr('back')}</text>
+      <text x="2" y="26" fontSize="10" fill="#9AA4B8">{tr('high')}</text><text x="40" y="160" fontSize="10" fill="#9AA4B8">{tr('low')}</text>
       {Object.entries(CHART).map(([k, [h, b]]) => { const [x, y] = P(h, b); return <text key={k} x={x} y={y + 5} fontSize="15" textAnchor="middle" fill="#A3ACBD" fontWeight={600}>{k}</text>; })}
       {cur && <><circle cx={cur[0]} cy={cur[1]} r="15" fill={color} /><text x={cur[0]} y={cur[1] + 6} fontSize="17" textAnchor="middle" fill="#fff" fontWeight={700}>{symbol}</text></>}
       {s && e && <><circle cx={s[0]} cy={s[1]} r="7" fill={color} /><path d={`M ${s[0]} ${s[1]} L ${e[0]} ${e[1]}`} stroke={color} strokeWidth="3" markerEnd="url(#arw2)" strokeDasharray="120" strokeDashoffset="120"><animate attributeName="stroke-dashoffset" values="120;0;0" keyTimes="0;0.6;1" dur="2.4s" repeatCount="indefinite" /></path></>}

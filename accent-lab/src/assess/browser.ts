@@ -7,6 +7,7 @@ import { localSupported, transcribe } from './asr';
 import { AssessError, type Assessment, type Engine, type Session, type StartOptions } from './types';
 import { key } from '../lib/text';
 import { setRecording } from '../lib/audio';
+import { tr } from '../i18n';
 
 type Alt = { transcript: string };
 type Rec = {
@@ -24,7 +25,7 @@ export const IS_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator
 
 /** Opened from the iPhone Home Screen as a web app (not in a Safari tab). */
 export const IOS_STANDALONE = IS_IOS && (matchMedia('(display-mode: standalone)').matches || !!(navigator as unknown as { standalone?: boolean }).standalone);
-export const STANDALONE_MSG = 'Apple’s speech recognition does not run in apps opened from the Home Screen. Choose “Automatic” or “On-device” checking in Settings, which work everywhere.';
+export const STANDALONE_MSG = tr('Apple’s speech recognition does not run in apps opened from the Home Screen. Choose “Automatic” or “On-device” checking in Settings, which work everywhere.');
 
 /** Error codes after which this browser's recognizer should not be used again automatically. */
 export const BROKEN_CODES = new Set(['service-not-allowed', 'network', 'language-not-supported', 'nostart', 'standalone', 'start']);
@@ -36,10 +37,10 @@ export function markNativeBroken() { broken = true; try { localStorage.setItem(B
 
 export const browserEngine: Engine = {
   id: 'browser',
-  name: 'Browser speech recognition',
+  name: tr('Browser speech recognition'),
   async start(o: StartOptions): Promise<Session> {
     const Ctor = SRCtor();
-    if (!Ctor) throw new AssessError('unsupported', 'This browser has no built-in speech recognition. Choose “Automatic” checking in Settings.');
+    if (!Ctor) throw new AssessError('unsupported', tr('This browser has no built-in speech recognition. Choose “Automatic” checking in Settings.'));
     // Our own recording runs alongside recognition where the device allows it (not on iPhone, where the two compete for the microphone).
     let cap: PcmRecorder | null = IS_IOS ? null : PcmRecorder.prepare();
     // without our own recording, still switch the iPhone to its recording audio mode while the recognizer listens
@@ -82,14 +83,14 @@ export const browserEngine: Engine = {
         if (e.error === 'no-speech' || e.error === 'aborted') return;
         if (e.error === 'audio-capture' && cap) { cap.cancel(); cap = null; return; }
         const msg: Record<string, string> = {
-          'not-allowed': 'The microphone or speech recognition is blocked for this site. Allow the microphone and try again. On iPhone, also turn on Settings → General → Keyboard → Enable Dictation.',
-          'service-not-allowed': 'This browser’s speech recognition is switched off. The app will use on-device checking instead — tap the button and speak again.',
-          'network': 'This browser’s speech recognition could not reach its server. The app will use on-device checking instead — tap the button and speak again.',
-          'audio-capture': 'No microphone was found. Connect one and try again.',
-          'language-not-supported': 'American English recognition is not available in this browser. The app will use on-device checking instead — tap the button and speak again.',
+          'not-allowed': tr('The microphone or speech recognition is blocked for this site. Allow the microphone and try again. On iPhone, also turn on Settings → General → Keyboard → Enable Dictation.'),
+          'service-not-allowed': tr('This browser’s speech recognition is switched off. The app will use on-device checking instead — tap the button and speak again.'),
+          'network': tr('This browser’s speech recognition could not reach its server. The app will use on-device checking instead — tap the button and speak again.'),
+          'audio-capture': tr('No microphone was found. Connect one and try again.'),
+          'language-not-supported': tr('American English recognition is not available in this browser. The app will use on-device checking instead — tap the button and speak again.'),
         };
         if (IOS_STANDALONE && (e.error === 'not-allowed' || e.error === 'service-not-allowed' || e.error === 'audio-capture')) { fatal = new AssessError('standalone', STANDALONE_MSG); active = false; return; }
-        fatal = new AssessError(e.error, msg[e.error] || `Recognition stopped (${e.error}). Try again.`);
+        fatal = new AssessError(e.error, msg[e.error] || tr('Recognition stopped ({0}). Try again.', e.error));
         active = false;
       };
       r.onend = () => {
@@ -107,11 +108,11 @@ export const browserEngine: Engine = {
       return r;
     };
     rec = build();
-    try { rec.start(); } catch { cap?.cancel(); release(); if (IOS_STANDALONE) throw new AssessError('standalone', STANDALONE_MSG); throw new AssessError('start', 'This browser’s speech recognition could not start. The app will use on-device checking instead — tap the button and speak again.'); }
+    try { rec.start(); } catch { cap?.cancel(); release(); if (IOS_STANDALONE) throw new AssessError('standalone', STANDALONE_MSG); throw new AssessError('start', tr('This browser’s speech recognition could not start. The app will use on-device checking instead — tap the button and speak again.')); }
     // a recognizer that never starts (seen in some browsers) must not leave the learner waiting
     const watchdog = setTimeout(() => {
       if (started || !active) return;
-      fatal = new AssessError('nostart', 'This browser’s speech recognition did not start. The app will use on-device checking instead — tap the button and speak again.');
+      fatal = new AssessError('nostart', tr('This browser’s speech recognition did not start. The app will use on-device checking instead — tap the button and speak again.'));
       active = false; try { rec.abort(); } catch { /* ignore */ }
       endResolve?.();
       // with our own recording running, the learner just carries on and the recording is checked on the device
@@ -142,8 +143,8 @@ export const browserEngine: Engine = {
         const hit = alts.find(a => a.toLowerCase().split(/\s+/).map(w => key(w.replace(/[^a-z']/g, ''))).includes(want));
         if (hit) transcript = want;
       }
-      if (!transcript && !started) throw new AssessError('nostart', 'This browser’s speech recognition did not start. The app will use on-device checking instead — tap the button and speak again.');
-      if (!transcript) throw new AssessError('nothing', 'Nothing was heard. Check the microphone, speak a little louder, and try again.');
+      if (!transcript && !started) throw new AssessError('nostart', tr('This browser’s speech recognition did not start. The app will use on-device checking instead — tap the button and speak again.'));
+      if (!transcript) throw new AssessError('nothing', tr('Nothing was heard. Check the microphone, speak a little louder, and try again.'));
       const r = transcriptAssessment('browser', o, transcript, dur, rest?.wav);
       return o.mode === 'sentence' && rest ? addSoundCheck(r, o, rest.all) : r;
     };

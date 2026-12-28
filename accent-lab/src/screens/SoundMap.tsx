@@ -5,6 +5,7 @@ import { loadSounds } from '../data/load';
 import { STAGES, useAsync, useStore, type SoundProgress } from '../lib/store';
 import { go } from '../router';
 import type { SoundNode } from '../data/types';
+import { tr, trx } from '../i18n';
 
 const XS = [50, 72, 80, 64, 40, 24, 22, 36];
 const ROW = 108;
@@ -42,17 +43,17 @@ export default function SoundMap() {
   }, [data]);
 
   if (error) return <div className="screen"><ErrorBox text={error} onRetry={() => location.reload()} /></div>;
-  if (!data) return <div className="screen"><div className="topbar"><h1>Phonetics</h1></div><Loading /></div>;
+  if (!data) return <div className="screen"><div className="topbar"><h1>{tr('Phonetics')}</h1></div><Loading /></div>;
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>Phonetics</h1><button className="icon-btn" aria-label="Settings" onClick={() => go('/settings')}><Icon name="gear" /></button></div>
+      <div className="topbar"><h1>{tr('Phonetics')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
       <div className="card">
         <div className="map-hero">
-          <div><div className="big">{mastered}<span className="muted" style={{ fontSize: 20, fontWeight: 650 }}> / {flat.length}</span></div><div className="small muted">sounds mastered</div></div>
+          <div><div className="big">{mastered}<span className="muted" style={{ fontSize: 20, fontWeight: 650 }}> / {flat.length}</span></div><div className="small muted">{tr('sounds mastered')}</div></div>
           <div className="grow">
             <div className="bar"><i style={{ width: `${mastered / flat.length * 100}%` }} /></div>
-            <div className="small muted" style={{ marginTop: 8 }}>{curIdx >= 0 ? <>Next: <b style={{ color: 'var(--ink)' }}>/{flat[curIdx].symbol}/ as in {flat[curIdx].key}</b></> : 'Every sound is mastered. Keep reviewing.'}</div>
+            <div className="small muted" style={{ marginTop: 8 }}>{curIdx >= 0 ? <>{trx('Next: {0}', <b style={{ color: 'var(--ink)' }}>{trx('/{0}/ as in {1}', flat[curIdx].symbol, flat[curIdx].key)}</b>)}</> : tr('Every sound is mastered. Keep reviewing.')}</div>
           </div>
         </div>
       </div>
@@ -84,9 +85,9 @@ export default function SoundMap() {
                 return (
                   <div key={node.id} className="node-row" style={{ position: 'absolute', top: k * ROW, left: 0, right: 0 }}>
                     <button ref={isCur ? currentRef : undefined} className={`node ${st}${isCur ? ' current' : ''}`} style={{ left: `${pts[k][0]}%`, ['--node-c' as string]: sec.color }}
-                      aria-label={`${node.symbol} as in ${node.key}, ${st === 'locked' ? 'locked' : st === 'mastered' ? 'mastered' : `${pct}% complete`}`}
-                      onClick={() => st === 'locked' ? setToast(`Master /${flat[idx - 1].symbol}/ first to unlock this sound. Completed sounds stay open for review.`) : go(`/sounds/${node.id}`)}>
-                      {isCur && <span className="start-tag">{pct ? 'CONTINUE' : 'START'}</span>}
+                      aria-label={tr('{0} as in {1}, {2}', node.symbol, node.key, st === 'locked' ? tr('locked') : st === 'mastered' ? tr('mastered') : tr('{0}% complete', pct))}
+                      onClick={() => st === 'locked' ? setToast(tr('Master /{0}/ first to unlock this sound. Completed sounds stay open for review.', flat[idx - 1].symbol)) : go(`/sounds/${node.id}`)}>
+                      {isCur && <span className="start-tag">{pct ? tr('CONTINUE') : tr('START')}</span>}
                       <span className="disc ipa" style={st === 'mastered' ? { background: sec.color } : undefined}>
                         {st !== 'locked' && st !== 'mastered' && pct > 0 && (
                           <svg className="ring" viewBox="0 0 88 88"><circle cx="44" cy="44" r={R} fill="none" stroke="#E3E7EE" strokeWidth="5" /><circle cx="44" cy="44" r={R} fill="none" stroke={sec.color} strokeWidth="5" strokeLinecap="round" strokeDasharray={L} strokeDashoffset={L * (1 - pct / 100)} /></svg>

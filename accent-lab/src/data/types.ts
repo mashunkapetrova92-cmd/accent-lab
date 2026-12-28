@@ -1,4 +1,5 @@
 // Shapes of the generated content files in /data.
+import { tr } from '../i18n';
 
 /** [sprite file, start, end] or, with a natural slow recording, [file, start, end, slowFile, slowStart, slowEnd] (seconds) */
 export type Clip = [string, number, number] | [string, number, number, string, number, number];
@@ -47,7 +48,7 @@ export interface Story {
 }
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-export const LEVEL_NAME: Record<Level, string> = { A1: 'Beginner', A2: 'Elementary', B1: 'Intermediate', B2: 'Upper intermediate', C1: 'Advanced', C2: 'Proficient' };
+export const LEVEL_NAME: Record<Level, string> = { A1: tr('Beginner'), A2: tr('Elementary'), B1: tr('Intermediate'), B2: tr('Upper intermediate'), C1: tr('Advanced'), C2: tr('Proficient') };
 export interface StoryMeta { id: string; title: string; topic: string; level?: Level; words: number; minutes: number; paras?: number; excerpt: string }
 /** word -> [sprite file, start, end] */
 export type WordMap = Record<string, Clip>;

@@ -1,6 +1,7 @@
 // Main-thread side of the on-device recognizer: starts the worker, reports the one-time model download,
 // and offers transcribe() and choose() as promises.
 import { useSyncExternalStore } from 'react';
+import { tr } from '../i18n';
 
 export const MODEL = 'whisper-base.en';
 /** approximate one-time download (model + runtime), shown before the first use */
@@ -46,7 +47,7 @@ function getWorker(): Worker {
     if (m.error) p.rej(new Error(m.error)); else p.res(m);
   };
   worker.onerror = (e) => {
-    const err = new Error(e.message || 'The speech model could not start.');
+    const err = new Error(e.message || tr('The speech model could not start.'));
     for (const p of pending.values()) p.rej(err);
     pending.clear(); status = 'error'; errorText = err.message; emit();
     worker?.terminate(); worker = null;

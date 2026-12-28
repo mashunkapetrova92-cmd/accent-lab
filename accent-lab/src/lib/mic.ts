@@ -1,14 +1,15 @@
 // Microphone access, recording of the learner's voice, and an input level meter.
 import { AssessError } from '../assess/types';
+import { tr } from '../i18n';
 
 export function micError(e: unknown): AssessError {
   console.warn('[mic]', (e as { name?: string })?.name, (e as Error)?.message);
   const name = (e as { name?: string })?.name || '';
-  if (!window.isSecureContext) return new AssessError('insecure', 'The microphone only works when the app is opened over HTTPS. Open the published https link, not a local file.');
-  if (name === 'NotAllowedError' || name === 'SecurityError') return new AssessError('denied', 'Microphone access is blocked. On iPhone: Settings → Safari → Microphone → Allow, or tap “aA” in the address bar → Website Settings → Microphone. Then try again.');
-  if (name === 'NotFoundError' || name === 'OverconstrainedError') return new AssessError('nomic', 'No microphone was found. Connect one or check that no other app is using it.');
-  if (name === 'NotReadableError') return new AssessError('busy', 'The microphone is being used by another app. Close it and try again.');
-  return new AssessError('mic', 'The microphone could not be started. ' + ((e as Error)?.message || ''));
+  if (!window.isSecureContext) return new AssessError('insecure', tr('The microphone only works when the app is opened over HTTPS. Open the published https link, not a local file.'));
+  if (name === 'NotAllowedError' || name === 'SecurityError') return new AssessError('denied', tr('Microphone access is blocked. On iPhone: Settings → Safari → Microphone → Allow, or tap “aA” in the address bar → Website Settings → Microphone. Then try again.'));
+  if (name === 'NotFoundError' || name === 'OverconstrainedError') return new AssessError('nomic', tr('No microphone was found. Connect one or check that no other app is using it.'));
+  if (name === 'NotReadableError') return new AssessError('busy', tr('The microphone is being used by another app. Close it and try again.'));
+  return new AssessError('mic', (tr('The microphone could not be started.') + ' ') + ((e as Error)?.message || ''));
 }
 
 export async function openMic(): Promise<MediaStream> {

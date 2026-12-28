@@ -1,6 +1,7 @@
 // Sign-in and access: talks to the accounts server (Cloudflare Worker).
 // When no server address is built in (VITE_API_URL empty), the app stays open to everyone.
 import { useSyncExternalStore } from 'react';
+import { LOCALE, tr } from '../i18n';
 
 export const API = (import.meta.env.VITE_API_URL as string | undefined || '').replace(/\/+$/, '');
 export const ACCOUNTS_ON = !!API;
@@ -137,24 +138,24 @@ export async function adminCall<T>(password: string, method: string, path: strin
 export function errorText(e: unknown): string {
   const err = e as ApiError;
   switch (err?.code) {
-    case 'offline': return 'No connection to the server. Check the internet and try again.';
-    case 'bad_code': return 'This access code is not valid. Check it with your school.';
-    case 'wrong_domain': return `Use your school e-mail (…@${String(err.data.domain || '')}).`;
-    case 'email_taken': return 'An account with this e-mail already exists. Sign in instead.';
-    case 'wrong_login': return 'Wrong e-mail or password.';
-    case 'blocked': return 'This account is switched off. Please contact your school.';
-    case 'too_many_attempts': return 'Too many attempts. Please wait a few minutes and try again.';
-    case 'too_many_devices': return `This account is already signed in on ${String(err.data.max || 2)} devices.`;
-    case 'wrong_password': return 'Wrong password.';
-    case 'wrong_admin_password': return 'Wrong admin password.';
-    case 'no_admin_password': return 'The server has no ADMIN_PASSWORD yet (see the setup guide).';
-    case 'code_taken': return 'This code already exists.';
-    case 'code_has_users': return 'Students are using this code. Switch it off instead of deleting it.';
-    case 'bad_domain': return 'The e-mail domain looks wrong (example: school.ua).';
-    case 'bad_code_format': return 'A code may use letters, digits and dashes, 4–24 characters.';
-    case 'bad_request': return 'Please fill in every field correctly.';
-    default: return 'Something went wrong on the server. Please try again.';
+    case 'offline': return tr('No connection to the server. Check the internet and try again.');
+    case 'bad_code': return tr('This access code is not valid. Check it with your school.');
+    case 'wrong_domain': return tr('Use your school e-mail (…@{0}).', String(err.data.domain || ''));
+    case 'email_taken': return tr('An account with this e-mail already exists. Sign in instead.');
+    case 'wrong_login': return tr('Wrong e-mail or password.');
+    case 'blocked': return tr('This account is switched off. Please contact your school.');
+    case 'too_many_attempts': return tr('Too many attempts. Please wait a few minutes and try again.');
+    case 'too_many_devices': return tr('This account is already signed in on {0} devices.', String(err.data.max || 2));
+    case 'wrong_password': return tr('Wrong password.');
+    case 'wrong_admin_password': return tr('Wrong admin password.');
+    case 'no_admin_password': return tr('The server has no ADMIN_PASSWORD yet (see the setup guide).');
+    case 'code_taken': return tr('This code already exists.');
+    case 'code_has_users': return tr('Students are using this code. Switch it off instead of deleting it.');
+    case 'bad_domain': return tr('The e-mail domain looks wrong (example: school.ua).');
+    case 'bad_code_format': return tr('A code may use letters, digits and dashes, 4–24 characters.');
+    case 'bad_request': return tr('Please fill in every field correctly.');
+    default: return tr('Something went wrong on the server. Please try again.');
   }
 }
 
-export const fmtDate = (t: number) => new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+export const fmtDate = (t: number) => new Date(t).toLocaleDateString(LOCALE, { month: 'short', day: 'numeric', year: 'numeric' });

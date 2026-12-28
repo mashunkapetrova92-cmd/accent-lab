@@ -1,5 +1,6 @@
 import type { Level, SoundsData, Story, StoryMeta, VocabItem, WordMap } from './types';
 import { key } from '../lib/text';
+import { LANG, tr } from '../i18n';
 
 const base = import.meta.env.BASE_URL;
 export const url = (p: string) => base + p.replace(/^\//, '');
@@ -8,7 +9,7 @@ const cache = new Map<string, Promise<unknown>>();
 function getJSON<T>(path: string): Promise<T> {
   if (!cache.has(path)) {
     const p = fetch(url(path)).then(r => {
-      if (!r.ok) throw new Error(`Could not load ${path} (${r.status})`);
+      if (!r.ok) throw new Error(tr('Could not load {0} ({1})', path, r.status));
       return r.json();
     });
     p.catch(() => cache.delete(path));
@@ -17,7 +18,19 @@ function getJSON<T>(path: string): Promise<T> {
   return cache.get(path) as Promise<T>;
 }
 
-export const loadSounds = () => getJSON<SoundsData>('data/sounds.json');
+/** Russian texts of a data file: { English: Russian }. Without them the English ones are shown. */
+export const loadRu = (name: string): Promise<Record<string, string>> => LANG === 'ru' ? getJSON<Record<string, string>>(`data/ru/${name}.json`).catch(() => ({})) : Promise.resolve({});
+
+let sounds: Promise<SoundsData> | null = null;
+const TEXTS = ['name', 'category', 'tongue', 'lips', 'jaw', 'voicing', 'airflow', 'feel', 'note', 'contrast'] as const;
+export function loadSounds(): Promise<SoundsData> {
+  if (LANG === 'en') return getJSON<SoundsData>('data/sounds.json');
+  return sounds ||= Promise.all([getJSON<SoundsData>('data/sounds.json'), loadRu('sounds')]).then(([d, ru]) => ({
+    ...d,
+    sections: d.sections.map(s => ({ ...s, title: ru[s.title] ?? s.title, blurb: ru[s.blurb] ?? s.blurb })),
+    nodes: d.nodes.map(n => { const o = { ...n }; for (const k of TEXTS) o[k] = ru[n[k]] ?? n[k]; return o; }),
+  })).catch(e => { sounds = null; throw e; });
+}
 export const loadLibrary = () => getJSON<StoryMeta[]>('data/stories/index.json');
 export const loadStory = (id: string) => getJSON<Story>(`data/stories/${id}.json`).then(s => {
   if (!s.keys) s.keys = s.paragraphs.flatMap(p => p.sents.flatMap(x => x.toks.flatMap(t => t.n.map(key))));

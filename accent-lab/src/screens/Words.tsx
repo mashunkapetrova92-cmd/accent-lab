@@ -5,6 +5,7 @@ import { loadVocab, loadVocabIndex } from '../data/load';
 import { LEVELS, LEVEL_NAME, type Level, type VocabItem } from '../data/types';
 import { setKnown, useAsync, useStore } from '../lib/store';
 import { go } from '../router';
+import { LOCALE, tr, trx } from '../i18n';
 
 const PAGE = 30;
 const POS_NAME: Record<string, string> = { n: 'noun', v: 'verb', adj: 'adjective', adv: 'adverb', prep: 'preposition', det: 'determiner', pron: 'pronoun', conj: 'conjunction', num: 'number', modal: 'modal verb', interj: 'interjection', particle: 'particle' };
@@ -65,27 +66,27 @@ export default function Words() {
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>New words</h1><button className="icon-btn" aria-label="Settings" onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      <p className="lead" style={{ marginBottom: 12 }}>Words for every level. Listen, read the meaning and the example, then mark the words you know.</p>
-      <div className="level-tabs" role="tablist" aria-label="Level">
+      <div className="topbar"><h1>{tr('New words')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
+      <p className="lead" style={{ marginBottom: 12 }}>{tr('Words for every level. Listen, read the meaning and the example, then mark the words you know.')}</p>
+      <div className="level-tabs" role="tablist" aria-label={tr('Level')}>
         {LEVELS.map(L => (
           <button key={L} role="tab" aria-selected={L === level && !q} onClick={() => { setLevel(L); setQ(''); }}>
-            <b>{L}</b><span>{knownIn[L] ? `${knownIn[L]}/${idx.data?.[L] ?? ''}` : idx.data?.[L] || 'soon'}</span>
+            <b>{L}</b><span>{knownIn[L] ? `${knownIn[L]}/${idx.data?.[L] ?? ''}` : idx.data?.[L] || tr('soon')}</span>
           </button>
         ))}
       </div>
       {!q && <div className="vw-level">
-        <div className="level-name" style={{ margin: 0 }}>{LEVEL_NAME[level]} · {total.toLocaleString('en-US')} words</div>
-        <div className="vw-meter" aria-label={`${pct}% known`}><i style={{ width: `${pct}%` }} /></div>
+        <div className="level-name" style={{ margin: 0 }}>{trx('{0} · {1} words', LEVEL_NAME[level], total.toLocaleString(LOCALE))}</div>
+        <div className="vw-meter" aria-label={tr('{0}% known', pct)}><i style={{ width: `${pct}%` }} /></div>
       </div>}
-      <div className="search-wrap"><Icon name="search" /><input className="search" type="search" placeholder="Search words" value={q} onChange={e => setQ(e.target.value)} aria-label="Search words" /></div>
+      <div className="search-wrap"><Icon name="search" /><input className="search" type="search" placeholder={tr('Search words')} value={q} onChange={e => setQ(e.target.value)} aria-label={tr('Search words')} /></div>
       <div className="chips">
-        {([['all', 'All'], ['learn', 'To learn'], ['known', 'Known']] as [Filter, string][]).map(([f, t]) => <button key={f} className="chip" aria-pressed={f === filter} onClick={() => setFilter(f)}>{t}</button>)}
+        {([['all', tr('All')], ['learn', tr('To learn')], ['known', tr('Known')]] as [Filter, string][]).map(([f, t]) => <button key={f} className="chip" aria-pressed={f === filter} onClick={() => setFilter(f)}>{t}</button>)}
       </div>
       {(idx.error || cur.error) && <ErrorBox text={idx.error || cur.error || ''} onRetry={() => location.reload()} />}
       {((!q && !cur.data) || (q && !all)) && !cur.error && <Loading lines={4} />}
-      {!q && idx.data && !ready && <p className="muted" style={{ padding: '18px 4px' }}>The words for this level are coming soon.</p>}
-      {list.length === 0 && (q ? all : cur.data) && (q || ready) && <p className="muted" style={{ padding: '18px 4px' }}>{q ? 'No words found.' : filter === 'known' ? 'No words marked as known yet.' : 'You know every word on this level!'}</p>}
+      {!q && idx.data && !ready && <p className="muted" style={{ padding: '18px 4px' }}>{tr('The words for this level are coming soon.')}</p>}
+      {list.length === 0 && (q ? all : cur.data) && (q || ready) && <p className="muted" style={{ padding: '18px 4px' }}>{q ? tr('No words found.') : filter === 'known' ? tr('No words marked as known yet.') : tr('You know every word on this level!')}</p>}
       <div className="stack" style={{ marginTop: 6 }}>
         {list.slice(0, n).map(({ l, x }) => {
           const k = kOf(l, x); const on = !!known[k];
@@ -94,22 +95,22 @@ export default function Words() {
               <div className="vw-head">
                 <div className="vw-word">
                   <h3>{x.w}</h3>
-                  <div className="vw-sub"><span className="ipa">{x.i}</span><span className="vw-pos">{POS_NAME[x.p] || x.p}</span>{q && <span className="pill">{l}</span>}</div>
+                  <div className="vw-sub"><span className="ipa">{x.i}</span><span className="vw-pos">{tr(POS_NAME[x.p] || x.p)}</span>{q && <span className="pill">{l}</span>}</div>
                 </div>
-                {x.c && <PlayButton clip={x.c} label={`Play ${x.w}`} />}
-                {x.c && x.c.length >= 6 && <PlayButton clip={x.c} slow label={`Play ${x.w} slowly`} />}
+                {x.c && <PlayButton clip={x.c} label={tr('Play {0}', x.w)} />}
+                {x.c && x.c.length >= 6 && <PlayButton clip={x.c} slow label={tr('Play {0} slowly', x.w)} />}
               </div>
               <p className="vw-def">{x.d}</p>
               <Example text={x.e} word={x.w} />
               <button className="vw-know" aria-pressed={on} onClick={() => setKnown(k, !on)}>
-                <Icon name="check" />{on ? 'Known' : 'I know this word'}
+                <Icon name="check" />{on ? tr('Known') : tr('I know this word')}
               </button>
             </article>
           );
         })}
       </div>
-      {list.length > n && <button className="btn block" style={{ marginTop: 14 }} onClick={() => setN(n + PAGE * 2)}>Show more ({list.length - n} left)</button>}
-      <p className="small muted" style={{ marginTop: 18, textAlign: 'center' }}>Word lists: CEFR-J Wordlist v1.5 (Tono Laboratory, TUFS) and Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0). <a href={`${import.meta.env.BASE_URL}credits.html#words`}>Credits</a></p>
+      {list.length > n && <button className="btn block" style={{ marginTop: 14 }} onClick={() => setN(n + PAGE * 2)}>{trx('Show more ({0} left)', list.length - n)}</button>}
+      <p className="small muted" style={{ marginTop: 18, textAlign: 'center' }}>{trx('Word lists: CEFR-J Wordlist v1.5 (Tono Laboratory, TUFS) and Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0). {0}', <a href={`${import.meta.env.BASE_URL}credits.html#words`}>{tr('Credits')}</a>)}</p>
     </div>
   );
 }

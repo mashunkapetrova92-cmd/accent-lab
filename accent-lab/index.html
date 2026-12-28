@@ -106,7 +106,10 @@
   var api="%VITE_API_URL%",accounts=!!api&&api.indexOf("%")<0;
   function go(mode){
     try{sessionStorage.setItem("accentlab.started","1");sessionStorage.setItem("accentlab.authmode",mode)}catch(e){}
-    location.hash="#/home";close();
+    location.hash="#/home";
+    // the app under this page was started in the other language: start it again
+    try{if(window.foxLang&&window.foxLang!==lang&&localStorage.getItem(KEY)===lang){location.reload();return}}catch(e){}
+    close();
     window.dispatchEvent(new CustomEvent("accentlab-authmode",{detail:mode}));
   }
   document.getElementById("w-register").addEventListener("click",function(){

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import Icon from '../components/Icon';
 import { ApiError, errorText, fmtDate, refresh, register, signIn, signOut, type Device, type Me } from '../lib/account';
+import { tr, trx } from '../i18n';
 
 // The closed entrance: create an account with a school access code, or sign in.
 
@@ -53,60 +54,58 @@ export default function Auth() {
   return (
     <div className="auth">
       <div className="auth-card">
-        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Foxaloud</div>
-        <h1 className="auth-title">{mode === 'up' ? 'Create your account' : 'Welcome back'}</h1>
-        <p className="lead auth-lead">{mode === 'up' ? 'Use the access code from your school. The first 7 days are free.' : 'Sign in to continue practicing.'}</p>
+        <div className="auth-brand">{trx('{0}Foxaloud', <span className="home-dot" aria-hidden="true">æ</span>)}</div>
+        <h1 className="auth-title">{mode === 'up' ? tr('Create your account') : tr('Welcome back')}</h1>
+        <p className="lead auth-lead">{mode === 'up' ? tr('Use the access code from your school. The first 7 days are free.') : tr('Sign in to continue practicing.')}</p>
 
-        <div className="seg auth-seg" role="tablist" aria-label="Account">
-          <button role="tab" aria-selected={mode === 'up'} aria-pressed={mode === 'up'} onClick={() => switchMode('up')}>Create account</button>
-          <button role="tab" aria-selected={mode === 'in'} aria-pressed={mode === 'in'} onClick={() => switchMode('in')}>Sign in</button>
+        <div className="seg auth-seg" role="tablist" aria-label={tr('Account')}>
+          <button role="tab" aria-selected={mode === 'up'} aria-pressed={mode === 'up'} onClick={() => switchMode('up')}>{tr('Create account')}</button>
+          <button role="tab" aria-selected={mode === 'in'} aria-pressed={mode === 'in'} onClick={() => switchMode('in')}>{tr('Sign in')}</button>
         </div>
 
         <form className="stack" onSubmit={submit} noValidate>
           {mode === 'up' && (
             <div className="field">
-              <label htmlFor="a-code">Access code</label>
+              <label htmlFor="a-code">{tr('Access code')}</label>
               <input id="a-code" className="input auth-code" autoCapitalize="characters" autoCorrect="off" spellCheck={false} autoComplete="off"
                 placeholder="SCHOOL-XXXX" value={code} onChange={e => setCode(e.target.value.toUpperCase())} />
             </div>
           )}
           <div className="field">
-            <label htmlFor="a-email">{mode === 'up' ? 'School e-mail' : 'E-mail'}</label>
+            <label htmlFor="a-email">{mode === 'up' ? tr('School e-mail') : 'E-mail'}</label>
             <input id="a-email" className="input" type="email" inputMode="email" autoCapitalize="off" autoCorrect="off" spellCheck={false}
               autoComplete={mode === 'up' ? 'email' : 'username'} value={email} onChange={e => setEmail(e.target.value)} />
           </div>
           <div className="field">
-            <label htmlFor="a-pw">Password</label>
+            <label htmlFor="a-pw">{tr('Password')}</label>
             <div className="auth-pw">
               <input id="a-pw" className="input" type={show ? 'text' : 'password'} autoComplete={mode === 'up' ? 'new-password' : 'current-password'}
                 value={pw} onChange={e => setPw(e.target.value)} />
-              <button type="button" className="auth-show" onClick={() => setShow(!show)} aria-pressed={show}>{show ? 'Hide' : 'Show'}</button>
+              <button type="button" className="auth-show" onClick={() => setShow(!show)} aria-pressed={show}>{show ? tr('Hide') : tr('Show')}</button>
             </div>
-            {mode === 'up' && <span className="small muted">At least 8 characters.{pw.length > 0 && pw.length < 8 ? ` ${8 - pw.length} more.` : ''}</span>}
+            {mode === 'up' && <span className="small muted">{trx('At least 8 characters.{0}', pw.length > 0 && pw.length < 8 ? ' ' + tr('{0} more.', 8 - pw.length) : '')}</span>}
           </div>
           {mode === 'up' && (
             <label className="auth-agree">
               <input type="checkbox" checked={agree} onChange={e => setAgree(e.target.checked)} />
-              <span className="small">I agree to the <a href={`${import.meta.env.BASE_URL}privacy.html`} target="_blank" rel="noopener">privacy policy</a>: the app keeps my e-mail to run my account.</span>
+              <span className="small">{trx('I agree to the {0}: the app keeps my e-mail to run my account.', <a href={`${import.meta.env.BASE_URL}privacy.html`} target="_blank" rel="noopener">{tr('privacy policy')}</a>)}</span>
             </label>
           )}
 
           {err && <div className="notice bad" role="alert">{err}</div>}
           {devices && (
             <div className="notice">
-              <b>Signed in on:</b>
-              <ul className="auth-devices">{devices.map((d, i) => <li key={i}>{d.device} <span className="muted">· last used {fmtDate(d.lastSeen)}</span></li>)}</ul>
-              Sign out on one of them (Settings → Account), or ask your school to reset your devices.
+              {trx('{0}{1}Sign out on one of them (Settings → Account), or ask your school to reset your devices.', <b>{tr('Signed in on:')}</b>, <ul className="auth-devices">{devices.map((d, i) => <li key={i}>{d.device} <span className="muted">{trx('· last used {0}', fmtDate(d.lastSeen))}</span></li>)}</ul>)}
             </div>
           )}
 
           <button className="btn primary block" type="submit" disabled={!ready || busy}>
-            {busy ? 'Please wait…' : mode === 'up' ? 'Start free week' : 'Sign in'}
+            {busy ? tr('Please wait…') : mode === 'up' ? tr('Start free week') : tr('Sign in')}
           </button>
         </form>
 
         <p className="small muted auth-foot">
-          {mode === 'in' ? 'Forgot your password? Ask your school: they can set a new one for you.' : 'One account works on up to 2 devices.'}
+          {mode === 'in' ? tr('Forgot your password? Ask your school: they can set a new one for you.') : tr('One account works on up to 2 devices.')}
         </p>
       </div>
     </div>
@@ -120,18 +119,17 @@ export function Expired({ me }: { me: Me }) {
   return (
     <div className="auth">
       <div className="auth-card">
-        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Foxaloud</div>
-        <h1 className="auth-title">{off ? 'Access is paused' : me.access.trial ? 'Your free week has ended' : 'Your access has ended'}</h1>
+        <div className="auth-brand">{trx('{0}Foxaloud', <span className="home-dot" aria-hidden="true">æ</span>)}</div>
+        <h1 className="auth-title">{off ? tr('Access is paused') : me.access.trial ? tr('Your free week has ended') : tr('Your access has ended')}</h1>
         <p className="lead auth-lead">
-          {off ? 'Your school has paused access for now.' : `Access ended on ${fmtDate(me.access.until)}.`} Your school renews access every month.
-          Please ask your teacher, then tap “Check again”.
+          {trx('{0} Your school renews access every month. Please ask your teacher, then tap “Check again”.', off ? tr('Your school has paused access for now.') : tr('Access ended on {0}.', fmtDate(me.access.until)))}
         </p>
-        <p className="small muted">Your progress is saved on this device and will be here when access opens.</p>
+        <p className="small muted">{tr('Your progress is saved on this device and will be here when access opens.')}</p>
         <div className="stack" style={{ marginTop: 18 }}>
           <button className="btn primary block" disabled={busy} onClick={async () => { setBusy(true); await refresh(); setBusy(false); }}>
-            <Icon name="replay" /> {busy ? 'Checking…' : 'Check again'}
+            <Icon name="replay" /> {busy ? tr('Checking…') : tr('Check again')}
           </button>
-          <button className="btn block" onClick={() => signOut()}>Sign out ({me.email})</button>
+          <button className="btn block" onClick={() => signOut()}>{trx('Sign out ({0})', me.email)}</button>
         </div>
       </div>
     </div>

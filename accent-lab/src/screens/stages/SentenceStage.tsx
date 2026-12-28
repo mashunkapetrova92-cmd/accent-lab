@@ -7,6 +7,7 @@ import { recordSentenceScore, soundProgress, useStore } from '../../lib/store';
 import { normTokens, key } from '../../lib/text';
 import type { Assessment } from '../../assess/types';
 import type { SentenceItem, SoundNode } from '../../data/types';
+import { tr, trx } from '../../i18n';
 
 export function SentenceText({ s, r, onWord }: { s: SentenceItem; r?: Assessment | null; onWord?: (i: number) => void }) {
   return (
@@ -26,17 +27,17 @@ export function SentenceResultView({ s, r, marks, knownIpa }: { s: SentenceItem;
   return (
     <div className="stack" style={{ animation: 'pop .3s ease both' }}>
       <div className="row">
-        <ScoreRing value={r.overall} label="score" />
+        <ScoreRing value={r.overall} label={tr('score')} />
         <div className="grow">
-          <div style={{ fontWeight: 750, fontSize: 18 }}>{r.overall >= 90 ? 'Clear sentence.' : r.overall >= 70 ? 'Mostly clear.' : 'Practice the marked words.'}</div>
-          <div className="small muted">Green: clear · Yellow: partly accurate · Red: needs work</div>
+          <div style={{ fontWeight: 750, fontSize: 18 }}>{r.overall >= 90 ? tr('Clear sentence.') : r.overall >= 70 ? tr('Mostly clear.') : tr('Practice the marked words.')}</div>
+          <div className="small muted">{tr('Green: clear · Yellow: partly accurate · Red: needs work')}</div>
         </div>
       </div>
       <SentenceText s={s} r={r} />
       <Compare r={r} model={s.clip} />
       {problems.length > 0 && (
         <div className="card" style={{ padding: 14, boxShadow: 'none', background: 'var(--surface-2)' }}>
-          <div className="eyebrow" style={{ marginBottom: 6 }}>Most important to fix</div>
+          <div className="eyebrow" style={{ marginBottom: 6 }}>{tr('Most important to fix')}</div>
           {problems.map(w => {
             const p = wordProblem(w, s.tokIpa[w.idx], knownIpa);
             return (
@@ -67,10 +68,10 @@ export default function SentenceStage({ node, onDone }: { node: SoundNode; onDon
   useEffect(() => { if (rec.state === 'done' && rec.result) recordSentenceScore(node.id, i, rec.result.overall, rec.result.engine); }, [rec.state]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="stack">
-      <p className="lead">Read each sentence aloud. Words with the target sound are colored. Record at least {need} sentences to complete this stage.</p>
+      <p className="lead">{trx('Read each sentence aloud. Words with the target sound are colored. Record at least {0} sentences to complete this stage.', need)}</p>
       <div className="row" style={{ justifyContent: 'center', gap: 6 }}>
         {node.sentences.map((_, k) => (
-          <button key={k} className="chip" aria-pressed={k === i} onClick={() => setI(k)} aria-label={`Sentence ${k + 1}`}>
+          <button key={k} className="chip" aria-pressed={k === i} onClick={() => setI(k)} aria-label={tr('Sentence {0}', k + 1)}>
             {k + 1}{scores[k] !== undefined && <span className={`pill ${scores[k] >= 90 ? 'good' : scores[k] >= 70 ? 'warn' : 'bad'}`}>{scores[k]}</span>}
           </button>
         ))}
@@ -79,17 +80,17 @@ export default function SentenceStage({ node, onDone }: { node: SoundNode; onDon
         {rec.state !== 'done' && <SentenceText s={s} />}
         <div className="ipa muted" style={{ fontSize: 17 }}><IpaMark ipa={s.ipa} marks={node.marks} /></div>
         <div className="row">
-          <PlayButton clip={s.clip} label="Play at natural speed" /><span className="small">Natural</span>
-          <PlayButton clip={s.clip} slow label="Play slowly" /><span className="small">Slow</span>
+          <PlayButton clip={s.clip} label={tr('Play at natural speed')} /><span className="small">{tr('Natural')}</span>
+          <PlayButton clip={s.clip} slow label={tr('Play slowly')} /><span className="small">{tr('Slow')}</span>
         </div>
-        <RecordButton mode="sentence" rec={rec} onStart={() => { const k = normTokens(s.text).map(key); rec.start(s.text, k, 'sentence', { phones: s.ph?.length === k.length ? s.ph : undefined }); }} labelIdle="Tap and read the sentence" />
+        <RecordButton mode="sentence" rec={rec} onStart={() => { const k = normTokens(s.text).map(key); rec.start(s.text, k, 'sentence', { phones: s.ph?.length === k.length ? s.ph : undefined }); }} labelIdle={tr('Tap and read the sentence')} />
         {rec.state === 'done' && rec.result && <SentenceResultView s={s} r={rec.result} marks={node.marks} />}
       </div>
       <StepBar
         prev={i > 0 ? () => setI(i - 1) : undefined}
-        next={i < node.sentences.length - 1 ? () => setI(i + 1) : undefined} nextLabel="Next sentence"
+        next={i < node.sentences.length - 1 ? () => setI(i + 1) : undefined} nextLabel={tr('Next sentence')}
         left={Math.max(0, need - done)} unit="sentence"
-        onDone={onDone} doneLabel="Final test" />
+        onDone={onDone} doneLabel={tr('Final test')} />
     </div>
   );
 }

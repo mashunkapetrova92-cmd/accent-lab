@@ -5,6 +5,7 @@ import Icon from './Icon';
 import { playClip, stop as stopAudio, usePlaying } from '../lib/audio';
 import type { Clip, WordItem } from '../data/types';
 import type { Metric } from '../assess/types';
+import { tr, trx } from '../i18n';
 
 export function PlayButton({ clip, slow, real, label, onPlay }: { clip: Clip | null; slow?: boolean; real?: boolean; label?: string; onPlay?: () => void }) {
   const hasSlow = !!clip && clip.length >= 6;
@@ -13,7 +14,7 @@ export function PlayButton({ clip, slow, real, label, onPlay }: { clip: Clip | n
   const off = !clip || (!!slow && !hasSlow);
   return (
     <button className={`play${slow ? ' slow' : ''}${real ? ' real' : ''}${on ? ' playing' : ''}`} disabled={off}
-      aria-label={label || (slow ? 'Play slowly' : 'Play')}
+      aria-label={label || (slow ? tr('Play slowly') : tr('Play'))}
       onClick={() => { onPlay?.(); if (on) { stopAudio(); return; } playClip(clip, !!slow, id).catch(() => {}); }}>
       <Icon name={on ? 'pause' : slow ? 'slow' : real ? 'wave' : 'play'} />
     </button>
@@ -73,8 +74,8 @@ export function MetricGrid({ metrics, note }: { metrics: Metric[]; note?: string
     <>
       {(hidden.length > 0 || note) && (
         <div className="metrics-help">
-          <button className="help-btn" onClick={() => setHelp(h => !h)} aria-expanded={help} aria-label="Which measures are not assessed">?</button>
-          {help && <div className="help-note" role="note">{note ? note + ' ' : ''}{hidden.length > 0 && <>Not assessed here: {hidden.map(m => m.label.toLowerCase()).join(', ')}.{!note ? ' ' + [...new Set(hidden.map(m => m.note).filter(Boolean))].join(' ') : ''}</>}</div>}
+          <button className="help-btn" onClick={() => setHelp(h => !h)} aria-expanded={help} aria-label={tr('Which measures are not assessed')}>?</button>
+          {help && <div className="help-note" role="note">{note ? note + ' ' : ''}{hidden.length > 0 && <>{trx('Not assessed here: {0}.{1}', hidden.map(m => m.label.toLowerCase()).join(', '), !note ? ' ' + [...new Set(hidden.map(m => m.note).filter(Boolean))].join(' ') : '')}</>}</div>}
         </div>
       )}
       <div className="metrics">
@@ -82,7 +83,7 @@ export function MetricGrid({ metrics, note }: { metrics: Metric[]; note?: string
           <div key={m.key} className="metric" title={m.note}>
             <div className="row" style={{ gap: 6, justifyContent: 'space-between' }}>
               <span className="k">{m.label}</span>
-              <span className={`tag ${m.kind === 'measured' ? 'm' : 'e'}`}>{m.kind === 'measured' ? 'Measured' : 'Estimated'}</span>
+              <span className={`tag ${m.kind === 'measured' ? 'm' : 'e'}`}>{m.kind === 'measured' ? tr('Measured') : tr('Estimated')}</span>
             </div>
             <div className="val">{m.value}{m.unit ? <small> {m.unit}</small> : <small>/100</small>}</div>
             {!m.unit && <div className="meter"><i style={{ width: `${m.value}%`, background: m.value! >= 85 ? 'var(--good)' : m.value! >= 65 ? 'var(--warn)' : 'var(--bad)' }} /></div>}
@@ -138,7 +139,7 @@ export function Loading({ lines = 3 }: { lines?: number }) {
 }
 
 export function ErrorBox({ text, onRetry }: { text: string; onRetry?: () => void }) {
-  return <div className="notice bad" role="alert">{text}{onRetry && <div style={{ marginTop: 8 }}><button className="btn small" onClick={onRetry}>Try again</button></div>}</div>;
+  return <div className="notice bad" role="alert">{text}{onRetry && <div style={{ marginTop: 8 }}><button className="btn small" onClick={onRetry}>{tr('Try again')}</button></div>}</div>;
 }
 
 /** Shows playback problems (no connection, file missing) instead of failing silently. */

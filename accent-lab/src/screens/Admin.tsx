@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { ACCOUNTS_ON, adminCall, errorText, fmtDate, stretch, type Access } from '../lib/account';
+import { tr, trx } from '../i18n';
 
 // The owner's page (#/admin): school codes, "Paid for a month", students and their devices.
 
@@ -58,7 +59,7 @@ export default function Admin() {
     setConfirm(''); f();
   };
 
-  if (!ACCOUNTS_ON) return <div className="screen"><h1>Admin</h1><div className="notice">This build has no accounts server address yet (VITE_API_URL).</div></div>;
+  if (!ACCOUNTS_ON) return <div className="screen"><h1>{tr('Admin')}</h1><div className="notice">{tr('This build has no accounts server address yet (VITE_API_URL).')}</div></div>;
 
   if (!pw) return (
     <div className="auth">
@@ -67,37 +68,37 @@ export default function Admin() {
         if (!typed) return;
         if (await load(typed)) { setPw(typed); try { sessionStorage.setItem(K, typed); } catch { /* ignore */ } }
       }}>
-        <div className="auth-brand"><span className="home-dot" aria-hidden="true">æ</span>Admin</div>
+        <div className="auth-brand">{trx('{0}Admin', <span className="home-dot" aria-hidden="true">æ</span>)}</div>
         <div className="field">
-          <label htmlFor="adm-pw">Admin password</label>
+          <label htmlFor="adm-pw">{tr('Admin password')}</label>
           <input id="adm-pw" className="input" type="password" autoComplete="current-password" value={typed} onChange={e => setTyped(e.target.value)} />
         </div>
         {err && <div className="notice bad">{err}</div>}
-        <button className="btn primary block" type="submit" disabled={!typed || busy === 'load'}>{busy === 'load' ? 'Checking…' : 'Open'}</button>
+        <button className="btn primary block" type="submit" disabled={!typed || busy === 'load'}>{busy === 'load' ? tr('Checking…') : tr('Open')}</button>
       </form>
     </div>
   );
 
   const now = Date.now();
   const status = (c: Code) => {
-    if (!c.active) return { cls: 'off', text: 'Switched off' };
-    if (c.paidUntil <= now) return { cls: 'unpaid', text: c.paidUntil ? `Not paid since ${fmtDate(c.paidUntil)}` : 'Not paid yet' };
-    if (c.paidUntil - now < 3 * DAY) return { cls: 'soon', text: `Paid until ${fmtDate(c.paidUntil)}` };
-    return { cls: 'paid', text: `Paid until ${fmtDate(c.paidUntil)}` };
+    if (!c.active) return { cls: 'off', text: tr('Switched off') };
+    if (c.paidUntil <= now) return { cls: 'unpaid', text: c.paidUntil ? tr('Not paid since {0}', fmtDate(c.paidUntil)) : tr('Not paid yet') };
+    if (c.paidUntil - now < 3 * DAY) return { cls: 'soon', text: tr('Paid until {0}', fmtDate(c.paidUntil)) };
+    return { cls: 'paid', text: tr('Paid until {0}', fmtDate(c.paidUntil)) };
   };
 
   return (
     <div className="screen">
       <div className="topbar">
-        <h1>Admin</h1>
-        <button className="btn small" onClick={() => { setPw(''); setCodes(null); try { sessionStorage.removeItem(K); } catch { /* ignore */ } }}>Lock</button>
+        <h1>{tr('Admin')}</h1>
+        <button className="btn small" onClick={() => { setPw(''); setCodes(null); try { sessionStorage.removeItem(K); } catch { /* ignore */ } }}>{tr('Lock')}</button>
       </div>
-      <p className="lead" style={{ marginBottom: 12 }}>When a school pays, press <b>Paid for a month</b>. New students get 7 free days, then use the school's paid month.</p>
+      <p className="lead" style={{ marginBottom: 12 }}>{trx('When a school pays, press {0}. New students get 7 free days, then use the school\'s paid month.', <b>{tr('Paid for a month')}</b>)}</p>
       {err && <div className="notice bad" role="alert" style={{ marginBottom: 12 }}>{err}</div>}
       {note && <div className="notice info" style={{ marginBottom: 12 }}>{note}</div>}
 
       <div className="stack">
-        {codes?.length === 0 && <p className="muted">No school codes yet. Create the first one below.</p>}
+        {codes?.length === 0 && <p className="muted">{tr('No school codes yet. Create the first one below.')}</p>}
         {codes?.map(c => {
           const st = status(c);
           return (
@@ -108,42 +109,41 @@ export default function Admin() {
               </div>
               <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
                 <span className="adm-code">{c.code}</span>
-                <button className="btn ghost small" onClick={() => { navigator.clipboard?.writeText(c.code).then(() => setNote(`Code ${c.code} copied.`)).catch(() => {}); }}>Copy</button>
-                <span className="small muted">{c.students} student{c.students === 1 ? '' : 's'}{c.onTrial ? ` · ${c.onTrial} on the free week` : ''}{c.domain ? ` · only @${c.domain}` : ''}</span>
+                <button className="btn ghost small" onClick={() => { navigator.clipboard?.writeText(c.code).then(() => setNote(tr('Code {0} copied.', c.code))).catch(() => {}); }}>{tr('Copy')}</button>
+                <span className="small muted">{trx(c.students === 1 ? '{0} student{1}{2}' : '{0} students{1}{2}', c.students, c.onTrial ? ' ' + tr('· {0} on the free week', c.onTrial) : '', c.domain ? ' ' + tr('· only @{0}', c.domain) : '')}</span>
               </div>
               <div className="adm-actions">
-                <button className="btn primary small" disabled={!!busy || !c.active} onClick={() => codeAction(c.code, 'paid', { months: 1 })}>{busy === c.code + 'paid' ? 'Saving…' : 'Paid for a month'}</button>
-                {c.paidUntil > now && <button className="btn small" disabled={!!busy} onClick={() => twice(c.code + 'undo', () => codeAction(c.code, 'unpaid', { months: 1 }))}>{confirm === c.code + 'undo' ? 'Tap again: remove a month' : 'Undo a month'}</button>}
-                <button className="btn small" disabled={!!busy} onClick={() => { if (open === c.code) { setOpen(null); setStudents(null); } else { setOpen(c.code); setStudents(null); setTemp(null); loadStudents(c.code); } }}>{open === c.code ? 'Hide students' : 'Students'}</button>
+                <button className="btn primary small" disabled={!!busy || !c.active} onClick={() => codeAction(c.code, 'paid', { months: 1 })}>{busy === c.code + 'paid' ? tr('Saving…') : tr('Paid for a month')}</button>
+                {c.paidUntil > now && <button className="btn small" disabled={!!busy} onClick={() => twice(c.code + 'undo', () => codeAction(c.code, 'unpaid', { months: 1 }))}>{confirm === c.code + 'undo' ? tr('Tap again: remove a month') : tr('Undo a month')}</button>}
+                <button className="btn small" disabled={!!busy} onClick={() => { if (open === c.code) { setOpen(null); setStudents(null); } else { setOpen(c.code); setStudents(null); setTemp(null); loadStudents(c.code); } }}>{open === c.code ? tr('Hide students') : tr('Students')}</button>
                 <button className="btn small" disabled={!!busy} onClick={() => twice(c.code + 'act', () => codeAction(c.code, 'active', { active: !c.active }, 'act'))}>
-                  {confirm === c.code + 'act' ? 'Tap again to confirm' : c.active ? 'Switch off' : 'Switch on'}
+                  {confirm === c.code + 'act' ? tr('Tap again to confirm') : c.active ? tr('Switch off') : tr('Switch on')}
                 </button>
               </div>
 
               {open === c.code && (
                 <div>
-                  {!students && <p className="small muted">Loading…</p>}
-                  {students?.length === 0 && <p className="small muted">No students have used this code yet.</p>}
+                  {!students && <p className="small muted">{tr('Loading…')}</p>}
+                  {students?.length === 0 && <p className="small muted">{tr('No students have used this code yet.')}</p>}
                   {students?.map(u => (
                     <div key={u.id} className="adm-user stack" style={{ gap: 8 }}>
                       <div className="adm-user-mail">{u.email}</div>
                       <div className="small muted">
-                        {u.blocked ? 'Blocked' : u.access.active ? `Access until ${fmtDate(u.access.until)}${u.access.trial ? ' (free week)' : ''}` : 'No access'}
-                        {' · '}{u.devices} of 2 devices{u.lastSeen ? ` · last seen ${fmtDate(u.lastSeen)}` : ''} · joined {fmtDate(u.created)}
+                        {trx('{0}{1}{2} of 2 devices{3} · joined {4}', u.blocked ? tr('Blocked') : u.access.active ? tr('Access until {0}{1}', fmtDate(u.access.until), u.access.trial ? (' ' + tr('(free week)')) : '') : tr('No access'), ' · ', u.devices, u.lastSeen ? ' ' + tr('· last seen {0}', fmtDate(u.lastSeen)) : '', fmtDate(u.created))}
                       </div>
-                      {temp?.email === u.email && <div className="notice info">New password for {u.email}: <span className="adm-temp">{temp.pw}</span><br /><span className="small">Send it to the student. They can sign in with it now.</span></div>}
+                      {temp?.email === u.email && <div className="notice info">{trx('New password for {0}: {1}{2}{3}', u.email, <span className="adm-temp">{temp.pw}</span>, <br />, <span className="small">{tr('Send it to the student. They can sign in with it now.')}</span>)}</div>}
                       <div className="adm-actions">
-                        <button className="btn small" disabled={!!busy || !u.devices} onClick={() => userAction(u, 'devices')}>Sign out all devices</button>
+                        <button className="btn small" disabled={!!busy || !u.devices} onClick={() => userAction(u, 'devices')}>{tr('Sign out all devices')}</button>
                         <button className="btn small" disabled={!!busy} onClick={async () => {
                           const abc = 'abcdefghjkmnpqrstuvwxyz23456789';
                           const p = Array.from(crypto.getRandomValues(new Uint8Array(10)), x => abc[x % abc.length]).join('');
                           if (await userAction(u, 'password', { key: await stretch(u.email, p) })) setTemp({ email: u.email, pw: p });
-                        }}>New password</button>
+                        }}>{tr('New password')}</button>
                         <button className="btn small" disabled={!!busy} onClick={() => twice(u.id + 'blk', () => userAction(u, u.blocked ? 'unblock' : 'block'))}>
-                          {confirm === u.id + 'blk' ? 'Tap again to confirm' : u.blocked ? 'Unblock' : 'Block'}
+                          {confirm === u.id + 'blk' ? tr('Tap again to confirm') : u.blocked ? tr('Unblock') : tr('Block')}
                         </button>
                         <button className="btn small" disabled={!!busy} style={confirm === u.id + 'del' ? { background: 'var(--bad)', color: '#fff', boxShadow: 'none' } : undefined}
-                          onClick={() => twice(u.id + 'del', () => userAction(u, 'delete'))}>{confirm === u.id + 'del' ? 'Tap again to delete' : 'Delete'}</button>
+                          onClick={() => twice(u.id + 'del', () => userAction(u, 'delete'))}>{confirm === u.id + 'del' ? tr('Tap again to delete') : tr('Delete')}</button>
                       </div>
                     </div>
                   ))}
@@ -154,35 +154,35 @@ export default function Admin() {
         })}
       </div>
 
-      <h2 className="section-title">New school code</h2>
+      <h2 className="section-title">{tr('New school code')}</h2>
       <form className="card stack" onSubmit={async e => {
         e.preventDefault();
         const r = await run('create', () => adminCall<{ codes: Code[] }>(pw, 'POST', '/codes', form));
-        if (r) { setCodes(r.codes); setForm({ school: '', domain: '', code: '' }); setNote('Code created. Give it to the school.'); }
+        if (r) { setCodes(r.codes); setForm({ school: '', domain: '', code: '' }); setNote(tr('Code created. Give it to the school.')); }
       }}>
         <div className="field">
-          <label htmlFor="n-school">School name</label>
+          <label htmlFor="n-school">{tr('School name')}</label>
           <input id="n-school" className="input" value={form.school} onChange={e => setForm({ ...form, school: e.target.value })} />
         </div>
         <div className="field">
-          <label htmlFor="n-domain">Only e-mails ending with <span className="muted">(optional)</span></label>
-          <input id="n-domain" className="input" placeholder="school.ua" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={form.domain} onChange={e => setForm({ ...form, domain: e.target.value })} />
-          <span className="small muted">Fill this in if every student has a school e-mail, for example @school.ua. Leave empty to allow any e-mail.</span>
+          <label htmlFor="n-domain">{trx('Only e-mails ending with {0}', <span className="muted">{tr('(optional)')}</span>)}</label>
+          <input id="n-domain" className="input" placeholder={tr('school.ua')} autoCapitalize="off" autoCorrect="off" spellCheck={false} value={form.domain} onChange={e => setForm({ ...form, domain: e.target.value })} />
+          <span className="small muted">{tr('Fill this in if every student has a school e-mail, for example @school.ua. Leave empty to allow any e-mail.')}</span>
         </div>
         <div className="field">
-          <label htmlFor="n-code">Code <span className="muted">(optional)</span></label>
-          <input id="n-code" className="input auth-code" placeholder="Made automatically" autoCapitalize="characters" autoCorrect="off" spellCheck={false} value={form.code} onChange={e => setForm({ ...form, code: e.target.value.toUpperCase() })} />
+          <label htmlFor="n-code">{trx('Code {0}', <span className="muted">{tr('(optional)')}</span>)}</label>
+          <input id="n-code" className="input auth-code" placeholder={tr('Made automatically')} autoCapitalize="characters" autoCorrect="off" spellCheck={false} value={form.code} onChange={e => setForm({ ...form, code: e.target.value.toUpperCase() })} />
         </div>
-        <button className="btn primary" type="submit" disabled={!form.school.trim() || !!busy}>{busy === 'create' ? 'Creating…' : 'Create code'}</button>
+        <button className="btn primary" type="submit" disabled={!form.school.trim() || !!busy}>{busy === 'create' ? tr('Creating…') : tr('Create code')}</button>
       </form>
 
-      <h2 className="section-title">Reminders</h2>
+      <h2 className="section-title">{tr('Reminders')}</h2>
       <div className="card stack">
-        <p className="small muted">The server e-mails you 3 days before a school's paid month ends.</p>
+        <p className="small muted">{tr('The server e-mails you 3 days before a school\'s paid month ends.')}</p>
         <button className="btn" disabled={!!busy} onClick={async () => {
           const r = await run('mail', () => adminCall<{ sent: boolean }>(pw, 'POST', '/test-email'));
-          if (r) setNote(r.sent ? 'Test e-mail sent. Check your inbox (and the spam folder).' : 'E-mail is not set up on the server yet (RESEND_API_KEY and OWNER_EMAIL).');
-        }}>Send a test e-mail</button>
+          if (r) setNote(r.sent ? tr('Test e-mail sent. Check your inbox (and the spam folder).') : tr('E-mail is not set up on the server yet (RESEND_API_KEY and OWNER_EMAIL).'));
+        }}>{tr('Send a test e-mail')}</button>
       </div>
     </div>
   );

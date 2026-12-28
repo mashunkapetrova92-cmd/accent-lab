@@ -1,6 +1,7 @@
 // Main-thread side of the on-device sound recognizer (see phon.worker.ts): one-time download, then
 // phonemes(audio) → the sounds it heard. Downloaded only when the learner turns sound checking on.
 import { useSyncExternalStore } from 'react';
+import { tr } from '../i18n';
 
 export const PHON_MODEL = 'wav2vec2-ljspeech-gruut-ONNX';
 export const PHON_MB = 90;
@@ -36,7 +37,7 @@ function getWorker(): Worker {
     if (m.error) p.rej(new Error(m.error)); else p.res(m);
   };
   worker.onerror = (e) => {
-    const err = new Error(e.message || 'The sound checker could not start.');
+    const err = new Error(e.message || tr('The sound checker could not start.'));
     for (const p of pending.values()) p.rej(err);
     pending.clear(); status = 'error'; errorText = err.message; emit(); worker?.terminate(); worker = null;
   };

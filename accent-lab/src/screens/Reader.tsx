@@ -12,11 +12,12 @@ import WordSheet from './reading/WordSheet';
 import SentenceSheet from './reading/SentenceSheet';
 import ReadingResults from './reading/ReadingResults';
 import type { Assessment } from '../assess/types';
+import { topicName, tr, trx } from '../i18n';
 
 const FEATURES = [
-  { k: 'stress', label: 'Sentence stress', c: '#14213D' }, { k: 'weak', label: 'Weak forms', c: '#8790A6' },
-  { k: 'link', label: 'Linking', c: '#0E7C86' }, { k: 'flap', label: 'Flap T', c: '#5B5BD6' },
-  { k: 'r', label: 'American R', c: '#D4952A' }, { k: 'tune', label: 'Intonation', c: '#5B5BD6' },
+  { k: 'stress', label: tr('Sentence stress'), c: '#14213D' }, { k: 'weak', label: tr('Weak forms'), c: '#8790A6' },
+  { k: 'link', label: tr('Linking'), c: '#0E7C86' }, { k: 'flap', label: tr('Flap T'), c: '#5B5BD6' },
+  { k: 'r', label: tr('American R'), c: '#D4952A' }, { k: 'tune', label: tr('Intonation'), c: '#5B5BD6' },
 ] as const;
 
 export default function Reader({ id }: { id: string }) {
@@ -147,7 +148,7 @@ function ReaderInner({ story }: { story: Story }) {
     return (
       <Fragment key={t.i}>
         {t.pre}<span className={cls.join(' ')} onClick={() => { touch(); setWordSheet(t.i); }}>{t.d}</span>{t.post}
-        {study && feat.tune && last && s.tune !== 'none' && <span className="into" aria-label={s.tune === 'rise' ? 'rising intonation' : 'falling intonation'}>{s.tune === 'rise' ? '↗' : '↘'}</span>}
+        {study && feat.tune && last && s.tune !== 'none' && <span className="into" aria-label={s.tune === 'rise' ? tr('rising intonation') : tr('falling intonation')}>{s.tune === 'rise' ? '↗' : '↘'}</span>}
         {study && feat.link && f & F.LINK ? <span className="lk" aria-hidden="true">‿</span> : ' '}
       </Fragment>
     );
@@ -162,23 +163,23 @@ function ReaderInner({ story }: { story: Story }) {
   return (
     <div className="screen reader">
       <div className="topbar">
-        <button className="icon-btn" onClick={() => back('/reading')} aria-label="Back to the library"><Icon name="back" /></button>
+        <button className="icon-btn" onClick={() => back('/reading')} aria-label={tr('Back to the library')}><Icon name="back" /></button>
         <div className="title-sm">{story.title}</div>
       </div>
-      <div className="eyebrow" style={{ marginBottom: 8 }}>{story.level || 'C1'} · {story.topic} · {story.minutes} min · {story.words} words</div>
+      <div className="eyebrow" style={{ marginBottom: 8 }}>{trx('{0} · {1} · {2} min · {3} words', story.level || 'C1', topicName(story.topic), story.minutes, story.words)}</div>
 
-      <div className="para-dots" role="group" aria-label="Paragraphs">
+      <div className="para-dots" role="group" aria-label={tr('Paragraphs')}>
         {story.paragraphs.map((_, k) => (
-          <button key={k} aria-current={k === pi ? 'step' : undefined} aria-label={`Paragraph ${k + 1}${best[k] !== undefined ? `, best score ${best[k]}` : ''}`} onClick={() => setPi(k)}
+          <button key={k} aria-current={k === pi ? 'step' : undefined} aria-label={tr('Paragraph {0}{1}', k + 1, best[k] !== undefined ? tr(', best score {0}', best[k]) : '')} onClick={() => setPi(k)}
             className={best[k] === undefined ? '' : best[k] >= 90 ? 'good' : best[k] >= 70 ? 'warn' : 'bad'}>{k + 1}</button>
         ))}
-        <button aria-current={pi === nP ? 'step' : undefined} aria-label="Summary" onClick={() => setPi(nP)} className="sum"><Icon name="check" /></button>
+        <button aria-current={pi === nP ? 'step' : undefined} aria-label={tr('Summary')} onClick={() => setPi(nP)} className="sum"><Icon name="check" /></button>
       </div>
 
       {para ? (<>
         <div className="row para-head">
-          <div className="grow"><b>Paragraph {pi + 1}</b> <span className="muted">of {nP}</span></div>
-          <button className="chip" aria-pressed={study} onClick={() => setStudy(v => !v)}>Study marks</button>
+          <div className="grow"><b>{trx('Paragraph {0}', pi + 1)}</b> <span className="muted">{trx('of {0}', nP)}</span></div>
+          <button className="chip" aria-pressed={study} onClick={() => setStudy(v => !v)}>{tr('Study marks')}</button>
         </div>
         {study && (
           <div className="feature-toggles">
@@ -192,7 +193,7 @@ function ReaderInner({ story }: { story: Story }) {
               const si = sents.indexOf(s);
               return (
                 <Fragment key={si}>
-                  {study && <button className="pill accent" style={{ marginRight: 4, verticalAlign: 2 }} onClick={() => setSentSheet(si)} aria-label={`Notes for sentence ${si + 1}`}>¶</button>}
+                  {study && <button className="pill accent" style={{ marginRight: 4, verticalAlign: 2 }} onClick={() => setSentSheet(si)} aria-label={tr('Notes for sentence {0}', si + 1)}>¶</button>}
                   {s.toks.map((t, k) => renderTok(t, s, k === s.toks.length - 1))}
                 </Fragment>
               );
@@ -206,43 +207,43 @@ function ReaderInner({ story }: { story: Story }) {
           </div>
         )}
 
-        <div className="read-dock" role="group" aria-label="Listen and record">
+        <div className="read-dock" role="group" aria-label={tr('Listen and record')}>
           <RecordButton part="status" mode="passage" rec={rec} onStart={startRec}
-            labelIdle={result ? `Saved · score ${result.r.overall}. Details below the text` : playing ? 'Listening to the model…' : 'Listen first, then tap the mic and read'} />
+            labelIdle={result ? tr('Saved · score {0}. Details below the text', result.r.overall) : playing ? tr('Listening to the model…') : tr('Listen first, then tap the mic and read')} />
           <div className="row dock-row">
-            <button className="icon-btn" disabled={pi === 0} onClick={() => setPi(pi - 1)} aria-label="Previous paragraph"><Icon name="back" /></button>
-            <button className="dock-play" onClick={toggle} aria-label={playing ? 'Pause' : 'Play the model'}><Icon name={playing ? 'pause' : 'play'} /></button>
-            <button className="dock-spd" disabled={!story.slowAudio} onClick={switchSpeed} aria-label={slow ? 'Switch to natural speed' : 'Switch to the slow recording'}>{slow ? 'Slow' : '1×'}</button>
+            <button className="icon-btn" disabled={pi === 0} onClick={() => setPi(pi - 1)} aria-label={tr('Previous paragraph')}><Icon name="back" /></button>
+            <button className="dock-play" onClick={toggle} aria-label={playing ? tr('Pause') : tr('Play the model')}><Icon name={playing ? 'pause' : 'play'} /></button>
+            <button className="dock-spd" disabled={!story.slowAudio} onClick={switchSpeed} aria-label={slow ? tr('Switch to natural speed') : tr('Switch to the slow recording')}>{slow ? tr('Slow') : '1×'}</button>
             <RecordButton part="button" mode="passage" rec={rec} onStart={startRec} />
-            <button className={`btn grow dock-next${recorded ? ' primary' : ''}`} onClick={() => setPi(pi + 1)} aria-label={last ? 'Finish the text' : 'Next paragraph'}>{last ? 'Finish' : 'Next'} <Icon name="next" /></button>
+            <button className={`btn grow dock-next${recorded ? ' primary' : ''}`} onClick={() => setPi(pi + 1)} aria-label={last ? tr('Finish the text') : tr('Next paragraph')}>{last ? tr('Finish') : tr('Next')} <Icon name="next" /></button>
           </div>
         </div>
       </>) : (
         <div className="card stack">
           <div className="row">
-            <ScoreRing value={textScore} label="text" />
+            <ScoreRing value={textScore} label={tr('text')} />
             <div className="grow">
-              <div style={{ fontWeight: 800, fontSize: 19 }}>{textScore === null ? `${done} of ${nP} paragraphs read` : 'Whole text read.'}</div>
-              <div className="small muted">{textScore === null ? 'Read every paragraph to get a score for the whole text.' : 'Your best score of each paragraph, weighted by length.'}</div>
+              <div style={{ fontWeight: 800, fontSize: 19 }}>{textScore === null ? tr('{0} of {1} paragraphs read', done, nP) : tr('Whole text read.')}</div>
+              <div className="small muted">{textScore === null ? tr('Read every paragraph to get a score for the whole text.') : tr('Your best score of each paragraph, weighted by length.')}</div>
             </div>
           </div>
           {story.paragraphs.map((_, k) => (
             <button key={k} className="list-row" style={{ width: '100%', textAlign: 'left' }} onClick={() => setPi(k)}>
               <span className={`pill ${best[k] === undefined ? '' : best[k] >= 90 ? 'good' : best[k] >= 70 ? 'warn' : 'bad'}`}>{best[k] ?? '–'}</span>
-              <span className="grow">Paragraph {k + 1}<br /><span className="small muted">{story.paragraphs[k].sents[0].toks.slice(0, 7).map(t => (t.pre || '') + t.d + (t.post || '')).join(' ').replace(/[,;:]$/, '')}…</span></span>
+              <span className="grow">{trx('Paragraph {0}{1}{2}', k + 1, <br />, <span className="small muted">{story.paragraphs[k].sents[0].toks.slice(0, 7).map(t => (t.pre || '') + t.d + (t.post || '')).join(' ').replace(/[,;:]$/, '')}…</span>)}</span>
               <Icon name="next" size={18} />
             </button>
           ))}
           <div className="row">
-            <button className="btn grow" onClick={() => setPi(0)}>Start again</button>
-            <button className="btn primary grow" onClick={() => back('/reading')}>Library</button>
+            <button className="btn grow" onClick={() => setPi(0)}>{tr('Start again')}</button>
+            <button className="btn primary grow" onClick={() => back('/reading')}>{tr('Library')}</button>
           </div>
         </div>
       )}
 
       <WordSheet story={story} tokIndex={wordSheet} onClose={() => setWordSheet(null)} result={result ? { r: result.r, first: result.first } : null}
         onSentence={i => { setWordSheet(null); setSentSheet(sentOf(i)); }} />
-      <Sheet open={sentSheet !== null} onClose={() => setSentSheet(null)} label="Sentence practice">
+      <Sheet open={sentSheet !== null} onClose={() => setSentSheet(null)} label={tr('Sentence practice')}>
         {sentSheet !== null && <SentenceSheet story={story} si={sentSheet} sent={sents[sentSheet]} toks={toks} />}
       </Sheet>
     </div>

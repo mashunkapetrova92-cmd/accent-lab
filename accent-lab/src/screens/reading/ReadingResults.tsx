@@ -6,6 +6,7 @@ import { recordReading, useStore } from '../../lib/store';
 import type { Story, Tok } from '../../data/types';
 import type { Assessment } from '../../assess/types';
 import { tokenAt } from './WordSheet';
+import { tr, trx } from '../../i18n';
 
 export default function ReadingResults({ story, result, onWord, onSentence, onAgain }: {
   story: Story; toks: Tok[]; result: { r: Assessment; scope: string; first: number; saved?: boolean };
@@ -36,18 +37,18 @@ export default function ReadingResults({ story, result, onWord, onSentence, onAg
   return (
     <div className="stack">
       <div className="row">
-        <ScoreRing value={r.overall} label="score" />
+        <ScoreRing value={r.overall} label={tr('score')} />
         <div className="grow">
-          <div style={{ fontWeight: 800, fontSize: 19 }}>{r.overall >= 90 ? 'Excellent reading.' : r.overall >= 75 ? 'Good, with a few words to polish.' : 'Practice the highlighted words, then read again.'}</div>
-          <div className="small muted">{good} of {r.words.length} words clear · {Math.round(r.durationSec)} s</div>
-          {delta !== null && <div className={`pill ${delta >= 0 ? 'good' : 'bad'}`} style={{ marginTop: 6 }}>{delta >= 0 ? '▲' : '▼'} {Math.abs(delta)} vs previous attempt ({prev!.overall})</div>}
+          <div style={{ fontWeight: 800, fontSize: 19 }}>{r.overall >= 90 ? tr('Excellent reading.') : r.overall >= 75 ? tr('Good, with a few words to polish.') : tr('Practice the highlighted words, then read again.')}</div>
+          <div className="small muted">{trx('{0} of {1} words clear · {2} s', good, r.words.length, Math.round(r.durationSec))}</div>
+          {delta !== null && <div className={`pill ${delta >= 0 ? 'good' : 'bad'}`} style={{ marginTop: 6 }}>{trx('{0} {1} vs previous attempt ({2})', delta >= 0 ? '▲' : '▼', Math.abs(delta), prev!.overall)}</div>}
         </div>
       </div>
-      <MetricGrid metrics={r.metrics} note={r.engine !== 'azure' ? 'Word recognition checks whether each word was understood. It cannot hear vowel quality, stress or intonation; Azure (Settings) scores sound by sound.' : undefined} />
+      <MetricGrid metrics={r.metrics} note={r.engine !== 'azure' ? tr('Word recognition checks whether each word was understood. It cannot hear vowel quality, stress or intonation; Azure (Settings) scores sound by sound.') : undefined} />
 
       {problems.length > 0 && (
         <div>
-          <div className="eyebrow" style={{ margin: '6px 0 4px' }}>Fix these first</div>
+          <div className="eyebrow" style={{ margin: '6px 0 4px' }}>{tr('Fix these first')}</div>
           {problems.map(({ w, tok }) => {
             const p = wordProblem(w, story.ipa[tok!.n[0]]);
             return (
@@ -63,8 +64,8 @@ export default function ReadingResults({ story, result, onWord, onSentence, onAg
 
       {history.length > 1 && (
         <div>
-          <div className="eyebrow" style={{ margin: '6px 0 6px' }}>Your attempts{scope !== 'all' ? ` · paragraph ${Number(scope.slice(1)) + 1}` : ''}</div>
-          <svg viewBox="0 0 300 70" style={{ width: '100%', height: 70 }} role="img" aria-label="Scores of your attempts">
+          <div className="eyebrow" style={{ margin: '6px 0 6px' }}>{trx('Your attempts{0}', scope !== 'all' ? ' ' + tr('· paragraph {0}', Number(scope.slice(1)) + 1) : '')}</div>
+          <svg viewBox="0 0 300 70" style={{ width: '100%', height: 70 }} role="img" aria-label={tr('Scores of your attempts')}>
             {[50, 75, 100].map(v => <line key={v} x1="0" x2="300" y1={66 - v * 0.6} y2={66 - v * 0.6} stroke="#E9EDF3" />)}
             <polyline fill="none" stroke="var(--accent)" strokeWidth="2.5" points={history.slice(-12).map((h, i, a) => `${a.length === 1 ? 150 : i / (a.length - 1) * 290 + 5},${66 - h.overall * 0.6}`).join(' ')} />
             {history.slice(-12).map((h, i, a) => <circle key={i} cx={a.length === 1 ? 150 : i / (a.length - 1) * 290 + 5} cy={66 - h.overall * 0.6} r={i === a.length - 1 ? 5 : 3} fill="var(--accent)" />)}
@@ -72,10 +73,10 @@ export default function ReadingResults({ story, result, onWord, onSentence, onAg
         </div>
       )}
       <div className="row" style={{ flexWrap: 'wrap' }}>
-        {problems[0] && <button className="btn grow" onClick={() => onSentence(sentIndex(first + problems[0].w.idx))}>Practice a sentence</button>}
-        <button className="btn primary grow" onClick={onAgain}><Icon name="mic" /> Record again</button>
+        {problems[0] && <button className="btn grow" onClick={() => onSentence(sentIndex(first + problems[0].w.idx))}>{tr('Practice a sentence')}</button>}
+        <button className="btn primary grow" onClick={onAgain}><Icon name="mic" />{' '}{tr('Record again')}</button>
       </div>
-      <p className="small muted">Tap any colored word in the text for its transcription, the model audio{r.audio ? ', your own pronunciation' : ''} and a practice recorder.</p>
+      <p className="small muted">{trx('Tap any colored word in the text for its transcription, the model audio{0} and a practice recorder.', r.audio ? tr(', your own pronunciation') : '')}</p>
     </div>
   );
 }

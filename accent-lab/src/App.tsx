@@ -19,6 +19,7 @@ import ErrorBoundary from './components/ErrorBoundary';
 import Auth, { Expired } from './screens/Auth';
 import Admin from './screens/Admin';
 import { ACCOUNTS_ON, hasAccess, refresh, useAccount } from './lib/account';
+import { tr } from './i18n';
 
 export default function App() {
   const route = useRoute();
@@ -57,12 +58,12 @@ export default function App() {
     <div className={`app${(top === 'sounds' || top === 'reading' || top === 'grammar') && id ? ' lesson' : ''}`}>
       <main><ErrorBoundary resetKey={route.join('/')}>{screen}</ErrorBoundary></main>
       <AudioToast />
-      <nav className="nav" aria-label="Main">
+      <nav className="nav" aria-label={tr('Main')}>
         <div className="nav-inner">
-          <a href="#/home" aria-current={tab === 'home' ? 'page' : undefined}><Icon name="home" />Home</a>
-          <a href="#/sounds" aria-current={tab === 'sounds' ? 'page' : undefined}><Icon name="map" />Phonetics</a>
-          <a href="#/reading" aria-current={tab === 'reading' ? 'page' : undefined}><Icon name="book" />Reading</a>
-          <a href="#/progress" aria-current={tab === 'progress' ? 'page' : undefined}><Icon name="chart" />Progress</a>
+          <a href="#/home" aria-current={tab === 'home' ? 'page' : undefined}><Icon name="home" />{tr('Home')}</a>
+          <a href="#/sounds" aria-current={tab === 'sounds' ? 'page' : undefined}><Icon name="map" />{tr('Phonetics')}</a>
+          <a href="#/reading" aria-current={tab === 'reading' ? 'page' : undefined}><Icon name="book" />{tr('Reading')}</a>
+          <a href="#/progress" aria-current={tab === 'progress' ? 'page' : undefined}><Icon name="chart" />{tr('Progress')}</a>
         </div>
       </nav>
     </div>

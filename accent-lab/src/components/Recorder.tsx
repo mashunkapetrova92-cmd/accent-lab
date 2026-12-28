@@ -7,6 +7,7 @@ import { MODEL_MB, useModel } from '../assess/asr';
 import { PHON_MB, usePhonModel } from '../assess/phon';
 import { stop as stopAudio } from '../lib/audio';
 import { learnFrom, touch } from '../lib/store';
+import { tr, trx } from '../i18n';
 
 export type RecState = 'idle' | 'starting' | 'listening' | 'analyzing' | 'done' | 'error';
 type Mode = StartOptions['mode'];
@@ -75,7 +76,7 @@ export function useRecorder() {
   return { state, level, partial, result, error, errorCode, engineId, start, stop, reset };
 }
 
-export function RecordButton({ rec, onStart, big, labelIdle = 'Tap to record', mode = 'sentence', part }: { rec: ReturnType<typeof useRecorder>; onStart: () => void; big?: boolean; labelIdle?: string; mode?: Mode; part?: 'button' | 'status' }) {
+export function RecordButton({ rec, onStart, big, labelIdle = tr('Tap to record'), mode = 'sentence', part }: { rec: ReturnType<typeof useRecorder>; onStart: () => void; big?: boolean; labelIdle?: string; mode?: Mode; part?: 'button' | 'status' }) {
   const on = rec.state === 'listening' || rec.state === 'starting';
   const busy = rec.state === 'analyzing';
   const model = useModel();
@@ -84,19 +85,19 @@ export function RecordButton({ rec, onStart, big, labelIdle = 'Tap to record', m
   const phDl = mode === 'sentence' && ph.status === 'loading' && busy && !(usesModel && model.status === 'loading');
   const downloading = (usesModel && model.status === 'loading' && (on || busy)) || phDl;
   const btn = (
-      <button className={`rec${on ? ' on' : ''}${big ? ' big' : ''}${part ? ' small' : ''}`} disabled={busy} aria-label={on ? 'Stop recording' : 'Start recording'}
+      <button className={`rec${on ? ' on' : ''}${big ? ' big' : ''}${part ? ' small' : ''}`} disabled={busy} aria-label={on ? tr('Stop recording') : tr('Start recording')}
         onClick={() => (on ? rec.stop() : onStart())}>
         {busy ? <svg className="spin" viewBox="0 0 24 24" width="34" height="34"><circle cx="12" cy="12" r="9" fill="none" stroke="#fff" strokeWidth="2.5" strokeDasharray="40 20" /></svg> : <Icon name={on ? 'stop' : 'mic'} />}
       </button>);
   if (part === 'button') return btn;
-  const label = <div className="rec-label">{busy ? (downloading ? 'Preparing the speech checker…' : 'Checking…') : rec.state === 'starting' ? 'Starting the microphone…' : on ? (mode === 'word' ? 'Listening — say the word' : 'Listening — tap to finish') : labelIdle}</div>;
+  const label = <div className="rec-label">{busy ? (downloading ? tr('Preparing the speech checker…') : tr('Checking…')) : rec.state === 'starting' ? tr('Starting the microphone…') : on ? (mode === 'word' ? tr('Listening — say the word') : tr('Listening — tap to finish')) : labelIdle}</div>;
   if (part === 'status') return (
     <div className="rec-status">
       <div className="row" style={{ gap: 8, justifyContent: 'center' }}>{on ? <Level v={rec.level} /> : null}{label}</div>
       {downloading && (
         <div className="model-dl" role="status">
           <div className="bar"><i style={{ width: `${Math.round((phDl ? ph.progress : model.progress) * 100)}%` }} /></div>
-          <span className="small muted">One-time download of the speech checker (about {phDl ? PHON_MB : MODEL_MB} MB): {Math.round((phDl ? ph.progress : model.progress) * 100)}%</span>
+          <span className="small muted">{trx('One-time download of the speech checker (about {0} MB): {1}%', phDl ? PHON_MB : MODEL_MB, Math.round((phDl ? ph.progress : model.progress) * 100))}</span>
         </div>
       )}
       {rec.state === 'error' && <div className="notice bad small" role="alert">{rec.error}</div>}
@@ -106,16 +107,16 @@ export function RecordButton({ rec, onStart, big, labelIdle = 'Tap to record', m
       {btn}
       {on ? <Level v={rec.level} /> : null}
       {label}
-      {on && rec.engineId === 'browser' && <div className="live-text">{rec.partial ? `“${rec.partial.split(' ').slice(-10).join(' ')}”` : 'Start speaking'}</div>}
+      {on && rec.engineId === 'browser' && <div className="live-text">{rec.partial ? `“${rec.partial.split(' ').slice(-10).join(' ')}”` : tr('Start speaking')}</div>}
       {on && rec.engineId !== 'browser' && mode === 'passage' && rec.partial && <div className="live-text">“{rec.partial.split(' ').slice(-10).join(' ')}”</div>}
       {downloading && (
         <div className="model-dl" role="status">
           <div className="bar"><i style={{ width: `${Math.round((phDl ? ph.progress : model.progress) * 100)}%` }} /></div>
-          <span className="small muted">{phDl ? `One-time download of the sound checker (about ${PHON_MB} MB)` : `One-time download of the speech checker (about ${MODEL_MB} MB)`}: {Math.round((phDl ? ph.progress : model.progress) * 100)}%</span>
+          <span className="small muted">{phDl ? tr('One-time download of the sound checker (about {0} MB)', PHON_MB) : tr('One-time download of the speech checker (about {0} MB)', MODEL_MB)}: {Math.round((phDl ? ph.progress : model.progress) * 100)}%</span>
         </div>
       )}
       {rec.state === 'error' && <div className="notice bad" role="alert" style={{ maxWidth: 440 }}>{rec.error}</div>}
-      {(rec.state === 'idle' || rec.state === 'done') && <div className="small muted">Checked by {engineLabel(mode)}</div>}
+      {(rec.state === 'idle' || rec.state === 'done') && <div className="small muted">{trx('Checked by {0}', engineLabel(mode))}</div>}
     </div>
   );
 }

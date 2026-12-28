@@ -4,6 +4,7 @@
 import { micError } from '../lib/mic';
 import { setRecording } from '../lib/audio';
 import { AssessError } from './types';
+import { tr } from '../i18n';
 
 export const SR = 16000;
 const FRAME = 320; // 20 ms at 16 kHz
@@ -94,7 +95,7 @@ export class PcmRecorder {
 
   async start(o: PcmOptions, stream?: MediaStream): Promise<MediaStream> {
     this.o = o;
-    if (!this.ctx) { setRecording(false); throw new AssessError('unsupported', 'This browser cannot record audio. Update it or use another browser.'); }
+    if (!this.ctx) { setRecording(false); throw new AssessError('unsupported', tr('This browser cannot record audio. Update it or use another browser.')); }
     setRecording(true);
     try {
       this.stream = stream || await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: true, channelCount: 1 } });

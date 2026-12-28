@@ -5,6 +5,7 @@ import { loadLibrary } from '../data/load';
 import { LEVELS, LEVEL_NAME, type Level } from '../data/types';
 import { useAsync, useStore } from '../lib/store';
 import { go } from '../router';
+import { topicName, tr, trx } from '../i18n';
 
 export default function Library() {
   const { data, error } = useAsync(loadLibrary, []);
@@ -44,33 +45,33 @@ export default function Library() {
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>Reading</h1><button className="icon-btn" aria-label="Settings" onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      <p className="lead" style={{ marginBottom: 12 }}>Choose your level. Go paragraph by paragraph: listen to the model, read it aloud yourself and get word-by-word feedback.</p>
-      <div className="level-tabs" role="tablist" aria-label="Level">
+      <div className="topbar"><h1>{tr('Reading')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
+      <p className="lead" style={{ marginBottom: 12 }}>{tr('Choose your level. Go paragraph by paragraph: listen to the model, read it aloud yourself and get word-by-word feedback.')}</p>
+      <div className="level-tabs" role="tablist" aria-label={tr('Level')}>
         {LEVELS.map(L => (
           <button key={L} role="tab" aria-selected={L === level && !q} onClick={() => { setLevel(L); setQ(''); }}>
             <b>{L}</b><span>{counts[L].done ? `${counts[L].done}/${counts[L].n}` : counts[L].n || ''}</span>
           </button>
         ))}
       </div>
-      {!q && <div className="level-name">{LEVEL_NAME[level]} · {counts[level].n} texts</div>}
-      <div className="search-wrap"><Icon name="search" /><input className="search" type="search" placeholder="Search texts" value={q} onChange={e => setQ(e.target.value)} aria-label="Search texts" /></div>
-      <div className="chips">{topics.map(t => <button key={t} className="chip" aria-pressed={t === topic} onClick={() => setTopic(t)}>{t}</button>)}</div>
+      {!q && <div className="level-name">{trx('{0} · {1} texts', LEVEL_NAME[level], counts[level].n)}</div>}
+      <div className="search-wrap"><Icon name="search" /><input className="search" type="search" placeholder={tr('Search texts')} value={q} onChange={e => setQ(e.target.value)} aria-label={tr('Search texts')} /></div>
+      <div className="chips">{topics.map(t => <button key={t} className="chip" aria-pressed={t === topic} onClick={() => setTopic(t)}>{topicName(t)}</button>)}</div>
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}
       {!data && !error && <Loading lines={4} />}
       <div className="stack" style={{ marginTop: 6 }}>
         {list.map(s => (
           <button key={s.id} className="lib-card" onClick={() => go(`/reading/${s.id}`)}>
             <div className="lib-meta">
-              {q && <span className="pill">{lv(s)}</span>}<span>{s.topic}</span><span>·</span><span>{s.minutes} min</span><span>·</span><span>{s.words} words</span>
+              {q && <span className="pill">{lv(s)}</span>}<span>{topicName(s.topic)}</span><span>·</span><span>{trx('{0} min', s.minutes)}</span><span>·</span><span>{trx('{0} words', s.words)}</span>
               <span className="grow" />
-              {best.m[s.id] !== undefined ? <span className={`pill ${best.m[s.id] >= 90 ? 'good' : best.m[s.id] >= 70 ? 'warn' : 'bad'}`}>{best.m[s.id]}</span> : best.part[s.id] ? <span className="pill accent">{best.part[s.id]} of {s.paras} paragraphs</span> : practiced.has(s.id) ? <span className="pill accent">Started</span> : null}
+              {best.m[s.id] !== undefined ? <span className={`pill ${best.m[s.id] >= 90 ? 'good' : best.m[s.id] >= 70 ? 'warn' : 'bad'}`}>{best.m[s.id]}</span> : best.part[s.id] ? <span className="pill accent">{trx('{0} of {1} paragraphs', best.part[s.id], s.paras)}</span> : practiced.has(s.id) ? <span className="pill accent">{tr('Started')}</span> : null}
             </div>
             <h3>{s.title}</h3>
             <p>{s.excerpt}</p>
           </button>
         ))}
-        {data && !list.length && <p className="muted center" style={{ padding: 24 }}>No texts match your search.</p>}
+        {data && !list.length && <p className="muted center" style={{ padding: 24 }}>{tr('No texts match your search.')}</p>}
       </div>
     </div>
   );

@@ -6,6 +6,7 @@ import { phonemes, phonStatus } from './phon';
 import { getState } from '../lib/store';
 import type { Assessment, Metric, PhonemeResult, StartOptions, WordResult } from './types';
 import { isVowel } from './azure';
+import { tr } from '../i18n';
 
 /** recognizer symbols → the app's notation (the one Azure results and the lessons use) */
 const APP: Record<string, string> = { 'ɹ': 'r', 't͡ʃ': 'tʃ', 'd͡ʒ': 'dʒ', 'g': 'ɡ' };
@@ -69,15 +70,15 @@ export async function addSoundCheck(r: Assessment, o: StartOptions, audio16k: Fl
     // a recognized word with a wrong sound is no longer "good"
     const score = w.status === 'good' ? Math.min(100, Math.round(per[i].reduce((s, p) => s + p.score, 0) / per[i].length)) : w.score;
     const status = w.status !== 'good' ? w.status : worst < 60 ? 'poor' : worst < 80 ? 'fair' : 'good';
-    return { ...w, phonemes: per[i], score, status, error: status === 'good' ? w.error : w.error || 'A sound differs' };
+    return { ...w, phonemes: per[i], score, status, error: status === 'good' ? w.error : w.error || tr('A sound differs') };
   });
   const all = words.flatMap(w => w.phonemes || []);
   const avg = (a: number[]) => a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length) : null;
-  const note = 'On-device sound check (free): compares the sounds it heard with the expected ones.';
+  const note = tr('On-device sound check (free): compares the sounds it heard with the expected ones.');
   const m: Record<string, Metric> = {
-    phoneme: { key: 'phoneme', label: 'Phoneme accuracy', value: avg(all.map(p => p.score)), kind: 'measured', note },
-    vowel: { key: 'vowel', label: 'Vowel accuracy', value: avg(all.filter(p => isVowel(p.p)).map(p => p.score)), kind: 'measured', note },
-    consonant: { key: 'consonant', label: 'Consonant accuracy', value: avg(all.filter(p => !isVowel(p.p)).map(p => p.score)), kind: 'measured', note },
+    phoneme: { key: 'phoneme', label: tr('Phoneme accuracy'), value: avg(all.map(p => p.score)), kind: 'measured', note },
+    vowel: { key: 'vowel', label: tr('Vowel accuracy'), value: avg(all.filter(p => isVowel(p.p)).map(p => p.score)), kind: 'measured', note },
+    consonant: { key: 'consonant', label: tr('Consonant accuracy'), value: avg(all.filter(p => !isVowel(p.p)).map(p => p.score)), kind: 'measured', note },
   };
   const metrics = r.metrics.map(x => m[x.key] && m[x.key].value !== null ? m[x.key] : x);
   const ok = words.filter(w => w.status === 'good').length;
