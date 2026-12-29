@@ -48,17 +48,19 @@ export default function Settings() {
   const isText = (f: string) => f.startsWith('audio/p/') || f.startsWith('audio/w/') || f.startsWith('data/stories/') || f === 'data/words.json' || f === 'data/checks.json';
   // a text's own files: audio/p/<id>-hash.mp3, audio/p/<id>.slow-hash.mp3, data/stories/<id>.json; the word recordings are shared by all levels
   const storyOf = (f: string) => { const m = f.match(/^audio\/p\/(.+?)(?:\.slow)?-[0-9a-f]{8}\.mp3$/) || f.match(/^data\/stories\/(.+)\.json$/); return m && m[1] !== 'index' ? m[1] : null; };
-  const group = (g: 'sounds' | 'texts') => {
+  const group = (g: 'sounds' | 'texts' | 'phrasal') => {
     const all = files?.files || [];
-    if (g === 'sounds') return all.filter(f => !isText(f[0]));
+    const isPhrasal = (f: string) => f.startsWith('audio/v/');
+    if (g === 'phrasal') return all.filter(f => isPhrasal(f[0]));
+    if (g === 'sounds') return all.filter(f => !isText(f[0]) && !isPhrasal(f[0]));
     // the build lists each level's files, including only the word recordings its texts use
     const lv = files?.levels?.[dlLevel];
     if (lv) { const want = new Set([...lv, 'data/stories/index.json', 'data/words.json', 'data/checks.json']); return all.filter(f => want.has(f[0])); }
     return all.filter(f => { if (!isText(f[0])) return false; const id = storyOf(f[0]); return !id || levelOf[id] === dlLevel; });
   };
-  const mb = (g: 'sounds' | 'texts') => Math.max(1, Math.round(group(g).reduce((a, f) => a + f[1], 0) / 1e6));
+  const mb = (g: 'sounds' | 'texts' | 'phrasal') => Math.max(1, Math.round(group(g).reduce((a, f) => a + f[1], 0) / 1e6));
 
-  const download = async (g: 'sounds' | 'texts') => {
+  const download = async (g: 'sounds' | 'texts' | 'phrasal') => {
     const reg = await navigator.serviceWorker?.ready.catch(() => null);
     if (!reg?.active || !files) { setDl({ done: 0, total: 0, bytes: 0, err: tr('Saving for offline use works when the app is opened from its https address.'), group: g }); return; }
     const list = group(g);
@@ -112,6 +114,7 @@ export default function Settings() {
         <p className="small">{tr('Lessons you open are saved automatically. You can also save recordings in advance.')}</p>
         <div className="row" style={{ flexWrap: 'wrap' }}>
           <button className="btn" onClick={() => download('sounds')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{trx('Sounds course{0}', files ? ` · ${mb('sounds')} MB` : '')}</button>
+          <button className="btn" onClick={() => download('phrasal')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{tr('Phrasal verbs')}{files ? ` · ${mb('phrasal')} MB` : ''}</button>
         </div>
         <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
           <div className="seg small" role="group" aria-label={tr('Level to save')}>{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>

@@ -5,7 +5,8 @@ import { soundDone, useCourse } from '../lib/course';
 import { Loading } from '../components/ui';
 import { loadLibrary, loadSounds } from '../data/load';
 import { PH_NODE } from '../assess/feedback';
-import { GRAMMAR_PASS, dayStreak, useAsync, useStore } from '../lib/store';
+import { GRAMMAR_PASS, PHRASAL_PASS, dayStreak, useAsync, useStore } from '../lib/store';
+import { loadPhrasalIndex } from '../lib/phrasal';
 import { loadGrammarIndex } from '../lib/grammar';
 import { back, go } from '../router';
 import { LEVELS, type SoundNode } from '../data/types';
@@ -16,6 +17,7 @@ export default function Progress() {
   const { data: sounds } = useAsync(loadSounds, []);
   const { data: lib } = useAsync(loadLibrary, []);
   const { data: gidx } = useAsync(loadGrammarIndex, []);
+  const { data: pidx } = useAsync(loadPhrasalIndex, []);
   const st = useStore(s => s);
   const nodes = sounds?.nodes || [];
   const byId = useMemo(() => Object.fromEntries(nodes.map(n => [n.id, n])), [nodes]);
@@ -76,10 +78,11 @@ export default function Progress() {
   const head = <div className="lesson-head"><button className="icon-btn" onClick={() => back('/home')} aria-label={tr('Back')}><Icon name="back" /></button><div className="grow"><h1>{tr('My progress')}</h1></div></div>;
   if (!sounds) return <div className="screen">{head}<Loading /></div>;
   const known = Object.keys(st.known).length, rules = Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length;
-  const empty = !st.points.length && !known && !rules && !c.finished?.();
+  const topics = Object.values(st.phrasal).filter(p => (p.best || 0) >= PHRASAL_PASS).length;
+  const empty = !topics && !st.points.length && !known && !rules && !c.finished?.();
   const maxY = 100, W = 320, H = 130;
   if (empty) return <div className="screen">{head}<div className="card stack center" style={{ padding: 28 }}><h2 style={{ fontSize: 24 }}>{tr('Your results will appear here')}</h2><p className="lead">{tr('Finish the first lesson, and you’ll see how you grow.')}</p><button className="btn primary block" onClick={() => go('/home')}>{tr('Go to the lesson')}</button></div></div>;
-  const rows: Record<SectionId, [number, number]> = { sounds: [nodes.filter(n => soundDone(st.sounds[n.id])).length, nodes.length], words: [known, 9658], grammar: [rules, gidx ? Object.values(gidx).flat().length : 161], reading: [stats.texts, lib?.length ?? 500] };
+  const rows: Record<SectionId, [number, number]> = { sounds: [nodes.filter(n => soundDone(st.sounds[n.id])).length, nodes.length], words: [known, 9658], phrasal: [topics, pidx ? Object.values(pidx).flat().length : 32], grammar: [rules, gidx ? Object.values(gidx).flat().length : 161], reading: [stats.texts, lib?.length ?? 500] };
   const work = insights.length > 0 || weak.length > 0 || attention.length > 0;
 
   return (

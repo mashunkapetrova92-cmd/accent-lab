@@ -9,10 +9,10 @@ import { ChoiceButtons, Feedback } from '../grammar/parts';
 import { Answer, Dots, Example, Meaning, Sub } from './parts';
 import { tr, trx } from '../../i18n';
 
-export interface GameProps { set: Entry[]; pool: Record<string, Entry[]>; onExit: () => void; onFinish?: (m: Marks) => void }
+export interface GameProps { set: Entry[]; pool: Record<string, Entry[]>; onExit: () => void; onFinish?: (m: Marks) => void; /** not from "My words": own records, no strength dots */ rec?: string }
 
 // ---------------------------------------------------------------- what a game changes in the strength of the words
-type Marks = Record<string, { ok: number; bad: number }>;
+export type Marks = Record<string, { ok: number; bad: number }>;
 /** collects the answers; saves them once: at the end, or when the learner leaves in the middle */
 function useMarks(full: number) {
   const marks = useRef<Marks>({}), saved = useRef(false);
@@ -208,7 +208,7 @@ function Card({ e, onNext }: { e: Entry; onNext: () => void }) {
 // ---------------------------------------------------------------- Pairs
 const PAIRS = 5;
 const longest = (e: Entry) => Math.max(...e.x.w.split(/[ -]/).map(w => w.length));
-export function Pairs({ set, onExit }: GameProps) {
+export function Pairs({ set, onExit, onFinish, rec: own }: GameProps) {
   const make = () => { const s = shuffle(set), out: Entry[][] = []; const size = s.length > PAIRS && s.length < 8 ? 4 : PAIRS; for (let a = 0; a < s.length; a += size) out.push(s.slice(a, a + size)); return out; };
   const [rounds, setRounds] = useState(make);
   const [r, setR] = useState(0);
@@ -223,10 +223,10 @@ export function Pairs({ set, onExit }: GameProps) {
   const [secs, setSecs] = useState(0);
   const { marks, mark, save, reset } = useMarks(1);
   const [over, setOver] = useState<{ t: number; rec: boolean; m: Marks } | null>(null);
-  const rec = `vpairs:${set.length}`, best = useStore(s => s.gbest)[rec];
+  const rec = `${own || 'v'}pairs:${set.length}`, best = useStore(s => s.gbest)[rec];
   useEffect(() => { if (over) return; const id = setInterval(() => setSecs(Math.floor((Date.now() - start.current) / 1000)), 500); return () => clearInterval(id); }, [over]);
   const again = () => { reset(); setRounds(make()); setR(0); setGone([]); setGoneR([]); setA(null); setB(null); setBad(null); setMiss(0); setSecs(0); start.current = Date.now(); setOver(null); window.scrollTo(0, 0); };
-  if (over) return <Over title={over.rec ? tr('New record') : tr('All pairs found')} big={trStr(over.t)} sub={miss ? tr('Wrong pairs: {0}', miss) : tr('Not a single wrong pair')} record={best !== undefined ? tr('Your record: {0}', trStr(-best)) : undefined} set={set} marks={over.m} onAgain={again} onExit={onExit} />;
+  if (over) return <Over lesson={!!own} title={over.rec ? tr('New record') : tr('All pairs found')} big={trStr(over.t)} sub={miss ? tr('Wrong pairs: {0}', miss) : tr('Not a single wrong pair')} record={best !== undefined ? tr('Your record: {0}', trStr(-best)) : undefined} set={set} marks={over.m} onAgain={again} onExit={onExit} />;
   const list = rounds[r];
   const tryPair = (ka: string, kb: string) => {
     const ea = list.find(e => e.k === ka)!, eb = list.find(e => e.k === kb)!;
@@ -239,7 +239,7 @@ export function Pairs({ set, onExit }: GameProps) {
       if (r + 1 < rounds.length) { setR(r + 1); setGone([]); setGoneR([]); return; }
       const t = Math.max(1, Math.round((Date.now() - start.current) / 1000));
       const old = getState().gbest[rec]; grammarRecord(rec, -t);
-      save(true); setOver({ t, rec: old !== undefined && -t > old, m: { ...marks.current } }); window.scrollTo(0, 0);
+      save(true); onFinish?.({ ...marks.current }); setOver({ t, rec: old !== undefined && -t > old, m: { ...marks.current } }); window.scrollTo(0, 0);
     }, 420);
   };
   return (
@@ -267,8 +267,8 @@ function claims(set: Entry[], pool: Record<string, Entry[]>): Claim[] {
   }
   return out;
 }
-export function Speed({ set, pool, onExit }: GameProps) {
-  const rec = 'vspeed', best = useStore(s => s.gbest)[rec];
+export function Speed({ set, pool, onExit, onFinish, rec: own }: GameProps) {
+  const rec = `${own || 'v'}speed`, best = useStore(s => s.gbest)[rec];
   const [deck, setDeck] = useState(() => claims(set, pool));
   const [i, setI] = useState(0);
   const [left, setLeft] = useState(SECONDS);
@@ -284,7 +284,8 @@ export function Speed({ set, pool, onExit }: GameProps) {
     return () => clearInterval(id);
   }, [over, stop]);
   const end = !over && !stop && (left <= 0 || i >= deck.length);
-  useEffect(() => { if (end) { save(true); setOver({ rec: grammarRecord(rec, score), m: { ...marks.current } }); window.scrollTo(0, 0); } }, [end, save, score, marks]);
+  const done = useRef(onFinish); done.current = onFinish;
+  useEffect(() => { if (end) { save(true); done.current?.({ ...marks.current }); setOver({ rec: grammarRecord(rec, score), m: { ...marks.current } }); window.scrollTo(0, 0); } }, [end, save, score, marks, rec]);
   const mult = combo >= 10 ? 4 : combo >= 6 ? 3 : combo >= 3 ? 2 : 1;
   const answer = useCallback((says: boolean) => {
     const c = deck[i]; if (over || stop || !c || left <= 0) return;
@@ -292,7 +293,7 @@ export function Speed({ set, pool, onExit }: GameProps) {
     if (ok) { setScore(s => s + 10 * mult); setCombo(k => k + 1); setI(i + 1); } else { setCombo(0); setStop(true); }
   }, [deck, i, over, stop, left, mult, mark]);
   useEffect(() => { const h = (e: KeyboardEvent) => { if (e.key === 'ArrowLeft') answer(false); if (e.key === 'ArrowRight') answer(true); }; window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h); }, [answer]);
-  if (over) return <Over title={over.rec ? tr('New record') : tr('Time is up')} big={String(score)} record={best !== undefined ? tr('Your record: {0}', best) : undefined} set={set} marks={over.m} onExit={onExit}
+  if (over) return <Over lesson={!!own} title={over.rec ? tr('New record') : tr('Time is up')} big={String(score)} record={best !== undefined ? tr('Your record: {0}', best) : undefined} set={set} marks={over.m} onExit={onExit}
     onAgain={() => { reset(); setDeck(claims(set, pool)); setI(0); setLeft(SECONDS); setScore(0); setCombo(0); setStop(false); setOver(null); window.scrollTo(0, 0); }} />;
   const c = deck[Math.min(i, deck.length - 1)];
   return (
@@ -311,8 +312,8 @@ export function Speed({ set, pool, onExit }: GameProps) {
 
 // ---------------------------------------------------------------- Falling words: choose the meaning before the word lands
 const LIVES = 3;
-export function Rain({ set, pool, onExit }: GameProps) {
-  const rec = 'vrain', best = useStore(s => s.gbest)[rec];
+export function Rain({ set, pool, onExit, onFinish, rec: own }: GameProps) {
+  const rec = `${own || 'v'}rain`, best = useStore(s => s.gbest)[rec];
   const { marks, mark, save, reset } = useMarks(1);
   const deal = useCallback((prev?: Entry): Q => { const c = set.length > 1 && prev ? set.filter(e => e !== prev) : set; const e = c[Math.floor(Math.random() * c.length)]; return { t: 'mean', e, o: shuffle([e, ...decoys(e, set.filter(s => s !== e), pool[e.l] || [], 2)]) }; }, [set, pool]);
   const [q, setQ] = useState<Q>(() => deal());
@@ -330,10 +331,10 @@ export function Rain({ set, pool, onExit }: GameProps) {
     if (ok) setScore(s => s + 1); else setLives(l => l - 1);
     const dead = !ok && lives <= 1;
     setTimeout(() => {
-      if (dead) { save(true); setOver({ rec: grammarRecord(rec, score), m: { ...marks.current } }); window.scrollTo(0, 0); return; }
+      if (dead) { save(true); onFinish?.({ ...marks.current }); setOver({ rec: grammarRecord(rec, score), m: { ...marks.current } }); window.scrollTo(0, 0); return; }
       setQ(deal(q.e)); setY(0); setX(8 + Math.random() * 50); setN(k => k + 1); setRes(null);
     }, ok ? 420 : 1700);
-  }, [res, over, mark, q, lives, save, score, marks, deal]);
+  }, [res, over, mark, q, lives, save, score, marks, deal, rec, onFinish]);
   const land = useRef(settle); land.current = settle;
   useEffect(() => {
     if (res || over) return;
@@ -342,7 +343,7 @@ export function Rain({ set, pool, onExit }: GameProps) {
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
   }, [n, res, over]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (over) return <Over title={over.rec ? tr('New record') : tr('Words caught')} big={String(score)} record={best !== undefined ? tr('Your record: {0}', best) : undefined} set={set} marks={over.m} onExit={onExit}
+  if (over) return <Over lesson={!!own} title={over.rec ? tr('New record') : tr('Words caught')} big={String(score)} record={best !== undefined ? tr('Your record: {0}', best) : undefined} set={set} marks={over.m} onExit={onExit}
     onAgain={() => { reset(); setScore(0); setLives(LIVES); setQ(deal()); setY(0); setRes(null); setN(k => k + 1); setOver(null); window.scrollTo(0, 0); }} />;
   return (
     <div className="g-arena vs-rain">

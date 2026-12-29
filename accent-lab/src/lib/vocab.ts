@@ -69,6 +69,7 @@ function forms(word: string): string[] {
 }
 /** [before, the word as it stands there, after], or null when the sentence has another form of it */
 export function split(e: Entry): [string, string, string] | null {
+  if (e.x.g) return e.x.g;
   const t = e.x.e;
   for (const f of forms(e.x.w)) {
     const m = new RegExp(`(^|[^A-Za-z'-])(${f.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?![A-Za-z-])`, 'i').exec(t);

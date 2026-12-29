@@ -1,0 +1,49 @@
+=== a1-day | My day ~~ Мой день
+> A phrasal verb is a verb with a small word. Together they get a new meaning. ~~ Фразовый глагол — это глагол и маленькое слово после него. Вместе у них новое значение.
+# UP and DOWN ~~ UP и DOWN
+| UP = higher ~~ UP = вверх | stand *up*, get *up* |
+| DOWN = lower ~~ DOWN = вниз | sit *down*, lie *down* |
+wake up | i | to stop sleeping | просыпаться | I *wake up* at seven every day. | What time did you *wake up* today?
+get up | i | to leave your bed after sleeping | вставать с постели | She *gets up* early on Mondays. | I don't want to *get up*!
+stand up | i | to get on your feet | вставать на ноги | Please *stand up* when the teacher comes in. | He *stood up* and opened the window.
+sit down | i | to go from standing to sitting | садиться | Come in and *sit down*. | We *sat down* on the grass.
+lie down | i | to put your body flat on a bed or a sofa | ложиться, прилечь | I'm tired. I want to *lie down*. | The dog *lay down* near the door.
+hurry up | i | to do something faster | поторопиться | *Hurry up*! The bus is here. | We're late. Can you *hurry up*?
+go out | i | to leave home to have fun | выходить в город, развлекаться | We *go out* every Saturday night. | Do you want to *go out* tonight?
+come back | i | to return to a place | возвращаться | Dad *comes back* from work at six. | *Come back* soon!
+~ A busy morning ~~ Трудное утро
+Tom's phone rings at seven. He doesn't want to {wake up}, but he has work today. He {gets up} and goes to the kitchen. "Good morning! {Sit down} and eat your breakfast," says his wife. Then the bus comes. "{Hurry up}, Tom!" she says. On the bus there are no free seats, so he has to {stand up} all the way. In the evening he {comes back} home very tired. "Do you want to {go out} tonight?" asks his wife. "No, thank you," says Tom. "I want to {lie down}."
+
+=== a1-home | Things at home ~~ Дома
+> With things, the small word can move: turn on the light = turn the light on. ~~ Если есть предмет, маленькое слово может стоять в двух местах: turn on the light = turn the light on.
+# ON and OFF ~~ ON и OFF
+| ON = working, or on your body ~~ ON = работает или надето | turn *on* the TV, put *on* a hat |
+| OFF = not working, or not on your body ~~ OFF = не работает или снято | turn *off* the TV, take *off* a hat |
+| it, them = always in the middle ~~ it, them = всегда в середине | turn *it* off, take *them* off |
+turn on | s sth it | to make a light or a machine start | включать | It's dark. *Turn on* the light, please. | Where's the TV? *Turn* it *on*.
+turn off | s sth it | to make a light or a machine stop | выключать | *Turn off* your phone in class. | The radio is loud. *Turn* it *off*!
+put on | s sth it | to start wearing clothes | надевать | It's cold. *Put on* your coat. | Here's your hat. *Put* it *on*.
+take off | s sth them | to stop wearing clothes | снимать (одежду) | *Take off* your shoes, please. | Your boots are wet. *Take* them *off*.
+pick up | s sth it | to take something from the floor or a table | поднимать, брать в руку | She *picked up* the book from the floor. | Your pen is on the floor. *Pick* it *up*.
+put down | s sth it | to stop holding something and put it on a table or the floor | класть, ставить | *Put down* your bag and sit here. | That box is heavy. *Put* it *down*.
+look at | n sth it | to turn your eyes to something | смотреть на | *Look at* this photo! | He *looked at* me and smiled.
+look for | n sth it | to try to find something | искать | I'm *looking for* my keys. | What are you *looking for*?
+~ Where are my glasses? ~~ Где мои очки?
+Grandpa comes home. He {takes off} his coat and hat. The room is dark, so he {turns on} the light. "Where are my glasses?" he says. He {picks up} a newspaper from the floor. No glasses. He opens his bag. No glasses. "What are you doing?" asks Grandma. "I'm {looking for} my glasses!" "{Look at} me," says Grandma. "Now {put down} that bag and touch your head." Grandpa laughs. The glasses are on his head! He {puts on} the glasses and reads. At ten he {turns off} the light and goes to bed.
+
+=== a1-way | Here and there ~~ Туда и сюда
+> Come = to me. Go = from me. The small word shows where. ~~ Come = ко мне. Go = от меня. Маленькое слово показывает, куда.
+# Where to? ~~ Куда?
+| IN = into the room ~~ IN = внутрь | come *in* |
+| AWAY = far from here ~~ AWAY = прочь отсюда | go *away* |
+| BACK = to the same place again ~~ BACK = обратно | go *back* |
+come in | i | to enter a room or a house | входить | *Come in*! The door is open. | A man *came in* and sat down.
+come from | n sth it | to be born in or live in a place | быть родом из | I *come from* Vietnam. | Where do you *come from*?
+go back | i | to return to a place where you were before | идти или ехать обратно | It's late. Let's *go back* to the hotel. | I forgot my bag. I have to *go back*.
+go away | i | to leave a place or a person | уходить, уезжать | *Go away*! I'm busy. | The cat *went away* and didn't come home.
+get on | n sth it | to go into a bus, a train or a plane | садиться в (автобус, поезд, самолёт) | We *get on* the bus near the school. | Hurry! *Get on* the train!
+get off | n sth it | to leave a bus, a train or a plane | выходить из (автобуса, поезда, самолёта) | I *get off* the bus at the park. | Where do we *get off*?
+look out | i | used to tell someone about danger | берегись, осторожно | *Look out*! There's a car! | *Look out*! The floor is wet.
+come on | i | used to tell someone to hurry or to try | давай, ну же | *Come on*, we're late! | *Come on*! You can do it!
+~ A new city ~~ Новый город
+Lina is in a new city. She {comes from} a small town, and everything here is big. She {gets on} a bus and sits near the window. After ten minutes she {gets off} the bus near the museum. "{Look out}!" says a man. A bike goes past her very fast. The museum is closed today. "Oh no," says Lina, "I must {go back} to the hotel." But then she sees a small café. "{Come in}!" says a woman at the door. "We have hot soup." A big dog looks at Lina. "{Go away}, Rex!" says the woman. Then she smiles at Lina. "{Come on}, sit here. This is the best table!"

@@ -66,6 +66,7 @@ export default function Words() {
       <LevelTabs value={q ? null : level} onPick={L => { setLevel(L); setQ(''); }} />
       <div className="seg two" role="group" aria-label={tr('[step]Words')}><button aria-pressed={!dict} onClick={() => setDict(false)}>{tr('[tab]Learn')}</button><button aria-pressed={dict} onClick={() => setDict(true)}>{tr('Dictionary')}</button></div>
       {!dict && <MyWords level={level} />}
+      {!dict && <button className="home-link" style={{ marginTop: 14 }} onClick={() => go('/phrasal')}><span className="grow">{tr('Phrasal verbs')}</span><Icon name="next" /></button>}
       {dict && <>
       {!q && <p className="lv-name">{trx('{0} · {1} words', LEVEL_NAME[level], total.toLocaleString(LOCALE))}</p>}
       <div className="search-wrap"><Icon name="search" /><input className="search" type="search" placeholder={tr('Search words')} value={q} onChange={e => setQ(e.target.value)} aria-label={tr('Search words')} /></div>

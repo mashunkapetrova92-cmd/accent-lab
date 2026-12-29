@@ -1,0 +1,84 @@
+=== c2-words | The art of speaking ~~ Искусство речи
+> The verb gives the manner: harp on is tiresome, blurt out is sudden, gloss over is dishonest. ~~ Глагол показывает манеру: harp on — занудно, blurt out — внезапно, gloss over — нечестно.
+# How was it said? ~~ Как это сказали?
+| touch *on* | briefly ~~ вскользь |
+| spell *out* | in full detail ~~ разжевать |
+| harp *on* | again and again ~~ твердить одно и то же |
+gloss over | n sth it | to avoid talking about a problem, or mention it as if it were unimportant | обойти молчанием, замазать | The report *glosses over* the safety problems. | Let's not *gloss over* the fact that we lost money.
+brush aside | s sth it | to refuse to consider something seriously | отмахнуться от | The minister *brushed aside* their concerns. | I raised an objection, but she *brushed* it *aside*.
+harp on | n sth it | to talk about the same thing again and again in an annoying way | твердить об одном и том же | I wish he'd stop *harping on* his divorce. | Stop *harping on* the price! We've already paid.
+spell out | s sth it | to explain something in a very clear and detailed way | разъяснить, растолковать | The contract *spells out* your responsibilities. | Do I really have to *spell* it *out* for you?
+bear out | s sth it | to show that something is true | подтверждать | The figures *bear out* her theory. | It's a nice idea, but the facts don't *bear* it *out*.
+touch on | n sth it | to mention a subject briefly | вскользь затронуть | The lecture only *touched on* the causes of the war. | He *touched on* the budget, then changed the subject.
+reel off | s sth them | to say a long list quickly and without effort | выпалить без запинки, отбарабанить | She can *reel off* the names of all the kings of France. | He knows the figures by heart and *reeled* them *off*.
+blurt out | s sth it | to say something suddenly without thinking | выпалить, сболтнуть | He *blurted out* the secret at dinner. | I didn't mean to say it. I just *blurted* it *out*.
+~ The press conference ~~ Пресс-конференция
+The mayor began well. She {reeled off} a list of new schools, bridges and parks without once looking at her notes. She {touched on} the subject of taxes and moved swiftly on. Then a reporter asked about the stadium. "I won't {gloss over} the delays," said the mayor, and did precisely that. A second journalist produced figures that seemed to {bear out} the rumors: the project was three years late. The mayor {brushed aside} the question with a joke. "You people do like to {harp on} the past," she sighed. It might have worked. But at that moment her young assistant {blurted out}, "There isn't going to be a stadium!" In the silence that followed, nobody needed to {spell out} what it meant.
+
+=== c2-money | Rich and poor ~~ Богатство и бедность
+> The picture behind the verb helps: you rake in leaves, and you rake in money. ~~ Помогает образ: rake in — сгребать граблями, и листья, и деньги.
+# How much money? ~~ Сколько денег?
+| rake *in* | lots ~~ кучу |
+| scrape *by* | barely enough ~~ еле хватает |
+| eke *out* | make a little last ~~ растягивать |
+eke out | s sth it | to make a small amount of money or food last as long as possible | растягивать, с трудом зарабатывать | They *eked out* a living from the dry land. | We had one loaf of bread and *eked* it *out* for three days.
+scrape by | i | to have just enough money to live | кое-как сводить концы с концами | We *scraped by* on my mother's pension. | As a student I barely *scraped by*.
+splurge on | n sth it | to spend a lot of money on something you don't really need | потратиться на, раскошелиться | She *splurged on* a designer dress. | Once a year we *splurge on* a fancy hotel.
+tide over | m sb me | to help someone through a difficult time, usually with money | помочь продержаться | Could you lend me fifty dollars to *tide* me *over*? | A snack will *tide* you *over* until dinner.
+rake in | s sth it | to earn a lot of money easily | загребать (деньги) | The film *raked in* millions in its first week. | He bought the land early, and now he's *raking* it *in*.
+dole out | s sth it | to give something to people in small amounts | раздавать понемногу | Volunteers *doled out* soup to the homeless. | She keeps the candy in a jar and *doles* it *out* on Sundays.
+chip in | i | to give some money together with other people | скинуться | We all *chipped in* to buy her a present. | If everybody *chips in*, we can rent a boat.
+whittle down | s sth it | to reduce something gradually | постепенно сокращать | We *whittled down* the list to three names. | The debt was huge, but he slowly *whittled* it *down*.
+~ The theater on Elm Street ~~ Театр на улице Вязов
+For years our little theater barely {scraped by}. The actors {eked out} a living by teaching and waiting tables, while the multiplex across the road was {raking in} money. When the roof collapsed, the director called a meeting. She had {whittled down} the repair costs to eleven thousand dollars. It might as well have been a million. "I was going to {splurge on} a motorcycle," said Greg, the lighting man, "but never mind." Then others began to {chip in}. The baker next door offered a loan to {tide the company over} until spring, and somebody's grandmother {doled out} hot stew to the volunteers on the roof. We reopened in March with a comedy about money. It was sold out for weeks.
+
+=== c2-conflict | Conflict ~~ Конфликт
+> OUT is an explosion, OFF is defense, IN is surrender: lash out, fend off, cave in. ~~ OUT — взрыв, OFF — защита, IN — капитуляция: lash out, fend off, cave in.
+# Attack, defend, give up ~~ Нападать, защищаться, сдаться
+| lash *out* | attack with words ~~ наброситься |
+| fend *off* | protect yourself ~~ отбиться |
+| cave *in* | give up ~~ сдаться |
+butt in | i | to interrupt a conversation rudely | встревать, перебивать | Sorry to *butt in*, but your car is on fire. | He keeps *butting in* when I'm talking.
+lash out | i | to suddenly attack someone with words | сорваться, наброситься | Tired and hungry, she *lashed out* at the waiter. | When he's scared, he *lashes out*.
+fend off | s sb them | to defend yourself from an attack or unwanted questions | отбиться, отразить | He *fended off* questions about his private life. | Two dogs attacked her, but she *fended* them *off* with an umbrella.
+cave in | i | to agree to something after a lot of pressure | сдаться, поддаться | The management *caved in* to the workers' demands. | Don't *cave in* just because he's shouting.
+egg on | s sb him | to encourage someone to do something stupid | подначивать, подстрекать | The crowd *egged on* the two fighters. | He didn't want to jump, but his friends *egged* him *on*.
+patch up | s sth it | to repair a relationship after an argument | уладить, помириться | They finally *patched up* their differences. | Our friendship is in trouble. I want to *patch* it *up*.
+crack down on | n sth it | to start dealing with bad or illegal behavior much more strictly | принять жёсткие меры против | The city is *cracking down on* illegal parking. | Police *cracked down on* street racing.
+storm out | i | to leave a place angrily | в гневе уйти, вылететь | She *stormed out* and slammed the door. | He *stormed out* of the meeting.
+~ The neighbors' war ~~ Война соседей
+It began when the building manager decided to {crack down on} noise. No music after nine. Mrs. Orlov, who teaches the trumpet, {lashed out} at him in the lobby. "Excuse me for {butting in}," said Mr. Dell from 4B, "but some of us have to sleep." She {stormed out} without her umbrella. Over the next week both sides wrote notes on the elevator wall, while the teenagers from the sixth floor happily {egged on} the two enemies. The manager had to {fend off} thirty phone calls a day. In the end he {caved in}: music until ten, but no trumpets on Sundays. The two of them have since {patched up} their quarrel. On Thursdays Mr. Dell takes trumpet lessons.
+
+=== c2-mind | Inside the mind ~~ В голове
+> Prepositions paint a picture of thinking: an idea dawns on you, you mull it over, you zero in on it. ~~ Предлоги рисуют работу мысли: идея озаряет (dawn on), вы её обдумываете (mull over) и нацеливаетесь (zero in on).
+# The way of an idea ~~ Путь идеи
+| dawn *on* | it appears ~~ осенило |
+| toy *with*, mull *over* | you play with it, weigh it ~~ прикидываете, взвешиваете |
+| iron *out* | you fix the details ~~ доводите до ума |
+dawn on | n sb me | to become clear to someone suddenly | осенить, дойти (до кого-то) | It *dawned on* me that I had met him before. | The truth finally *dawned on* her.
+mull over | s sth it | to think carefully about something for a long time | обдумывать, размышлять | I need a few days to *mull over* your proposal. | It's a tempting offer. I'm still *mulling* it *over*.
+size up | s sb him | to look at someone or something and form an opinion | оценить (взглядом) | The two boxers *sized up* each other. | She *sized* him *up* in five seconds.
+zero in on | n sth it | to direct all your attention to one thing | сосредоточиться на, нацелиться на | The lawyer *zeroed in on* the weakest part of his story. | Let's *zero in on* the real problem.
+toy with | n sth it | to consider an idea, but not very seriously | подумывать о, играть (с идеей) | I'm *toying with* the idea of moving to Peru. | He *toyed with* the thought of quitting.
+conjure up | s sth it | to bring a picture or a memory into someone's mind | вызывать в воображении | The smell of pine *conjures up* memories of childhood. | He described the city so well that he *conjured* it *up* before our eyes.
+drown out | s sth it | to be so loud that another sound cannot be heard | заглушить | The music *drowned out* our conversation. | He tried to speak, but the crowd *drowned* him *out*.
+iron out | s sth them | to solve small remaining problems | уладить, утрясти (детали) | We still have to *iron out* a few details. | There are some problems, but we'll *iron* them *out*.
+~ The perfumer ~~ Парфюмер
+Clara could walk into a room and {size up} its inhabitants by smell alone. For months she had been {toying with} the idea of a perfume that would {conjure up} an entire afternoon: rain, a library, an orange being peeled. She {mulled over} the formula on trains and in the bath. Something was missing. One evening she was sitting in a café so noisy that it {drowned out} her own thoughts. A waiter struck a match, and it {dawned on} her: smoke. Not much, just a thread of it. She ran back to the lab and {zeroed in on} the exact proportion. There were still details to {iron out}, chiefly the price. She called it "Closing Time." It smells, people say, like something they once lost.
+
+=== c2-time | Endings and beginnings ~~ Концы и начала
+> Three ways to end: die down, peter out, wind down. And one way to never end: drag on. ~~ Три способа закончиться — die down, peter out, wind down — и один способ не кончаться: drag on.
+# How does it end? ~~ Как это заканчивается?
+| die *down* | it gets quieter ~~ стихает |
+| peter *out* | it slowly runs dry ~~ сходит на нет |
+| wind *down* | you end it on purpose ~~ сворачиваете |
+die down | i | to become less strong or loud | стихать, затихать | We waited for the wind to *die down*. | When the applause *died down*, she spoke again.
+peter out | i | to become gradually weaker and then stop | сойти на нет, иссякнуть | The path *petered out* in the middle of the forest. | Their friendship *petered out* after college.
+drag on | i | to continue for too long | затянуться | The trial *dragged on* for years. | How long can this meeting *drag on*?
+wind down | s sth it | to end something gradually; to relax | сворачивать; расслабляться | We're *winding down* our operations in Europe. | I take a hot bath to *wind down*.
+usher in | s sth it | to be at the start of something new, or make it start | положить начало, возвестить | The invention *ushered in* a new age. | Peace had come, and the bells *ushered* it *in*.
+root out | s sth it | to find and completely remove something bad | искоренить | The new chief promised to *root out* corruption. | Prejudice is hard to *root out*.
+hinge on | n sth it | to depend completely on something | целиком зависеть от | The whole case *hinges on* one witness. | Our success *hinges on* the weather.
+revert to | n sth it | to return to an earlier state or habit | вернуться к (прежнему) | After a week he *reverted to* his old habits. | Without care, the garden will *revert to* forest.
+~ The strike ~~ Забастовка
+The strike had {dragged on} for eleven weeks. By November the public's sympathy had begun to {peter out}, and the factory's owners were quietly {winding down} production. Everything {hinged on} a single meeting. The union's new leader, a soft-spoken woman called Ines, arrived with a thermos and a list. She wanted to {root out} the old system of favors, in which jobs went to the managers' nephews. There was uproar. She waited for the noise to {die down} and poured herself some tea. "We can {revert to} the way things were," she said, "or we can try something better." The deal signed at dawn {ushered in} twenty years of peace. The thermos is in the town museum.

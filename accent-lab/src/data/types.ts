@@ -54,4 +54,6 @@ export interface StoryMeta { id: string; title: string; topic: string; level?: L
 export type WordMap = Record<string, Clip>;
 
 /** one vocabulary entry: word, part of speech, IPA, simple definition, example sentence, word clip */
-export interface VocabItem { w: string; p: string; i: string; d: string; e: string; c?: Clip }
+export interface VocabItem { w: string; p: string; i: string; d: string; e: string; c?: Clip;
+  /** the example cut at the word, when it is known in advance: before, word, after */
+  g?: [string, string, string] }

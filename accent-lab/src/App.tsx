@@ -16,11 +16,13 @@ import LessonWords from './screens/words/LessonWords';
 import WordsSort from './screens/words/Sort';
 import GrammarHome, { GrammarGame } from './screens/grammar/GrammarHome';
 import GrammarLesson from './screens/grammar/Lesson';
+import PhrasalHome, { PhrasalGame } from './screens/phrasal/PhrasalHome';
+import PhrasalUnit from './screens/phrasal/Unit';
 import { setDurations, stop } from './lib/audio';
 import { loadDurations } from './data/load';
 import { AudioToast } from './components/ui';
 import { leaveLesson } from './lib/course';
-import { SECTIONS } from './components/Section';
+import { NAV } from './components/Section';
 import ErrorBoundary from './components/ErrorBoundary';
 import Auth, { Expired } from './screens/Auth';
 import Admin from './screens/Admin';
@@ -43,7 +45,7 @@ export default function App() {
     return () => document.removeEventListener('visibilitychange', h);
   }, []);
   const [top, id, sub, scope] = route;
-  const inner = !!id && (top === 'sounds' || top === 'reading' || top === 'grammar' || top === 'words');
+  const inner = !!id && (top === 'sounds' || top === 'reading' || top === 'grammar' || top === 'words' || top === 'phrasal');
   const newcomer = useStore(s => !s.plan.level);
   // the lesson is over for this visit as soon as the learner goes back to a section or home
   useEffect(() => { if (!inner) leaveLesson(); }, [inner, route.join('/')]);
@@ -65,9 +67,12 @@ export default function App() {
   else if (top === 'words') screen = <Words />;
   else if (top === 'grammar' && id === 'game') screen = <GrammarGame key={`${sub}/${scope}`} game={sub} scope={scope} />;
   else if (top === 'grammar' && id) screen = <GrammarLesson key={id} id={id} />;
+  else if (top === 'phrasal' && id === 'game') screen = <PhrasalGame key={`${sub}/${scope}`} game={sub} scope={scope} />;
+  else if (top === 'phrasal' && id) screen = <PhrasalUnit key={id} id={id} />;
+  else if (top === 'phrasal') screen = <PhrasalHome />;
   else if (top === 'grammar') screen = <GrammarHome />;
   else screen = <Home />;
-  const tab = SECTIONS.some(x => x.id === top) ? top : 'home';
+  const tab = NAV.some(x => x.id === top) ? top : 'home';
   return (
     <div className={`app${inner ? ' lesson' : ''}`}>
       <main>{ready && inner && <StepBanner path={'/' + route.join('/')} />}<ErrorBoundary resetKey={route.join('/')}>{screen}</ErrorBoundary></main>
@@ -75,7 +80,7 @@ export default function App() {
       {!(tab === 'home' && (top || 'home') === 'home' && ready && newcomer) && <nav className="nav" aria-label={tr('Main')}>
         <div className="nav-inner">
           <a href="#/home" aria-current={tab === 'home' ? 'page' : undefined}><Icon name="home" />{tr('Home')}</a>
-          {SECTIONS.map(x => <a key={x.id} href={`#/${x.id}`} className={`c-${x.id}`} aria-current={tab === x.id ? 'page' : undefined}><span className="nav-sign" aria-hidden="true">{x.sign}</span>{x.name}</a>)}
+          {NAV.map(x => <a key={x.id} href={`#/${x.id}`} className={`c-${x.id}`} aria-current={tab === x.id ? 'page' : undefined}><span className="nav-sign" aria-hidden="true">{x.sign}</span>{x.name}</a>)}
         </div>
       </nav>}
     </div>
