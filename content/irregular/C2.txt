@@ -1,0 +1,33 @@
+=== c2-lit | From old books ~~ Из старых книг
+> You won't need these at the store, but novels, headlines and jokes are full of them: smitten, forsaken, slain. ~~ В магазине они не пригодятся, но романы, заголовки и шутки ими полны: smitten, forsaken, slain.
+# Alive in the third form ~~ Живы в третьей форме
+| smitten | in love ~~ влюблён по уши |
+| forsaken | abandoned ~~ заброшенный |
+| a foregone conclusion | the result is already clear ~~ исход предрешён |
+forsake | forsook | forsaken | - | to leave someone who needs you | покидать, оставлять | He *forsook* his family for the sea. | She felt *forsaken* by her friends.
+slay | slew | slain | slayed | to kill in a violent way (literary) | убивать, сражать | The knight *slew* the dragon. | Three soldiers were *slain* in the battle.
+smite | smote | smitten | - | to hit hard; smitten: suddenly in love | поражать; smitten — влюблённый | The hero *smote* his enemy with a sword. | He was *smitten* with her from the first day.
+beget | begot | begotten | begat | to cause, to produce (formal) | порождать | Violence *begot* more violence. | One lie has *begotten* another.
+stride | strode | stridden | - | to walk with long steps | шагать | She *strode* into the office. | He has *stridden* across half of Scotland.
+partake | partook | partaken | - | to take part; to eat or drink something offered | участвовать, отведать | We *partook* of a simple meal. | They have *partaken* in the ceremony.
+forgo | forwent | forgone | - | to decide not to have something pleasant | отказаться от, обойтись без | She *forwent* her vacation to finish the book. | He has *forgone* his salary this year.
+befall | befell | befallen | - | to happen to someone (about something bad) | случиться с, постигнуть | A great misfortune *befell* the town. | No harm has *befallen* them.
+~ The dragon of Lower Wick ~~ Дракон из Нижнего Уика
+A sad fate {befell} the village of Lower Wick: a dragon settled on the hill. The knights {forsook} the place at once. One spring morning a stranger {strode} into the tavern and announced that he had {slain} nine dragons. The villagers believed him, for hope had {begotten} trust. He {partook} of their best cheese and asked for the hand of the miller's daughter. She, alas, was not {smitten}. "First the dragon," she said. He climbed the hill, saw the beast, and {forwent} the honor. The miller's daughter went up herself, with a bucket of soup. The dragon, it turned out, was merely hungry.
+
+=== c2-rare | Rare third forms ~~ Редкие третьи формы
+> The past is often regular here, but the third form is a surprise: mowed, but mown grass; sheared, but shorn sheep. ~~ Прошедшее здесь часто правильное, а третья форма удивляет: mowed, но mown grass; sheared, но shorn sheep.
+# Regular in the past, -N in the third form ~~ Прошедшее правильное, третья форма на -N
+| sow, mow | sowed, mowed | so*wn*, mo*wn* |
+| strew, hew | strewed, hewed | stre*wn*, he*wn* |
+| shear | sheared | sh*orn* |
+sow | sowed | sown | sowed | to put seeds in the ground | сеять | They *sowed* wheat in the spring. | The report has *sown* doubt.
+mow | mowed | mown | mowed | to cut grass | косить | He *mowed* the lawn on Saturday. | The field has just been *mown*.
+strew | strewed | strewn | strewed | to throw things around so they cover a surface | разбрасывать, усыпать | The children *strewed* petals along the path. | The floor was *strewn* with papers.
+hew | hewed | hewn | hewed | to cut wood or stone with an axe | рубить, высекать | They *hewed* a path through the forest. | The steps were *hewn* out of rock.
+shear | sheared | shorn | sheared | to cut the wool off a sheep | стричь (овец) | We *sheared* forty sheep in a day. | The sheep have been *shorn*.
+behold | beheld | beheld | - | to see something remarkable (literary) | узреть, созерцать | They *beheld* a city of gold. | I had never *beheld* such beauty.
+beseech | besought | besought | beseeched | to ask for something with great emotion | умолять | She *besought* him to stay. | They have *besought* the king for mercy.
+dwell | dwelt | dwelt | dwelled | to live somewhere (literary) | обитать, жить | A hermit once *dwelt* in this cave. | His family has *dwelt* here for centuries.
+~ The hermit ~~ Отшельник
+On a hillside {strewn} with stones there {dwelt} a hermit. He had {hewn} his own doorway out of the rock. In April he {sowed} a handful of barley, in June he {mowed} the grass for his only sheep, which, once {shorn}, provided a new sock every year. Kings' messengers {besought} him to return to court, where he had been a famous judge. He offered them water and said nothing. One evening a traveler climbed up and {beheld} the valley in the last light, gold from edge to edge. "Now I understand," he said. "Good," said the hermit. "Could you hold this sheep?"

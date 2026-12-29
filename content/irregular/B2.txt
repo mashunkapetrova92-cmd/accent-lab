@@ -1,0 +1,67 @@
+=== b2-prefix | Old verbs, new prefixes ~~ Старые глаголы с приставками
+> Good news: with a prefix the forms stay the same. If you know take, took, taken, you know undertake too. ~~ Хорошая новость: с приставкой формы не меняются. Знаете take, took, taken — знаете и undertake.
+# Find the old verb inside ~~ Найдите внутри знакомый глагол
+| under + go | under*went*, under*gone* |
+| with + draw | with*drew*, with*drawn* |
+| fore + see | fore*saw*, fore*seen* |
+undergo | underwent | undergone | - | to experience a change or an operation | подвергаться, претерпевать | The city *underwent* a huge change. | She has *undergone* two operations.
+undertake | undertook | undertaken | - | to start a big or difficult job | предпринимать, браться за | They *undertook* a dangerous journey. | He has *undertaken* a new project.
+withdraw | withdrew | withdrawn | - | to take back or take out; to leave | снимать (деньги), отзывать, отступать | I *withdrew* fifty dollars from my account. | The company has *withdrawn* its offer.
+overcome | overcame | overcome | - | to succeed in controlling a problem | преодолевать | He *overcame* his fear of flying. | They've *overcome* many difficulties.
+foresee | foresaw | foreseen | - | to know that something will happen | предвидеть | Nobody *foresaw* the crisis. | We should have *foreseen* this problem.
+mislead | misled | misled | - | to make someone believe something false | вводить в заблуждение | The advertisement *misled* customers. | I've been *misled* by the map.
+misunderstand | misunderstood | misunderstood | - | to understand something wrongly | понять неправильно | I *misunderstood* your message. | You've *misunderstood* me completely.
+undo | undid | undone | - | to open something tied; to cancel the effect | развязывать, отменять | He *undid* the top button of his shirt. | Someone has *undone* the knot.
+~ The expedition ~~ Экспедиция
+In 1911 a young doctor {undertook} an expedition to the north. His maps were old, and one of them {misled} the whole group. At the first camp the cook {undid} a sack of flour and found stones. Half of the sponsors {withdrew} their money. Nobody had {foreseen} so much bad luck. The local people warned them about the winter, but the doctor {misunderstood} the word for "six months" as "six weeks." Somehow they {overcame} hunger, cold and boredom. When he returned, he had {undergone} a complete change: the proudest man in London had learned to listen.
+
+=== b2-swept | Swept and fled ~~ Swept и fled
+> The vowel gets shorter, and the second and third forms are the same, just like keep, kept, kept. ~~ Гласная становится короче, вторая и третья формы одинаковые — как в keep, kept, kept.
+# Three small families ~~ Три маленькие семьи
+| sweep, weep, creep | sw*ept*, w*ept*, cr*ept* |
+| bind, wind | b*ou*nd, w*ou*nd |
+| flee, slide | fl*ed*, sl*id* |
+sweep | swept | swept | - | to clean the floor with a broom | подметать, сметать | He *swept* the kitchen floor. | The storm has *swept* away the bridge.
+weep | wept | wept | - | to cry (literary) | плакать, рыдать | She *wept* with joy. | He hasn't *wept* since he was a child.
+creep | crept | crept | - | to move quietly and slowly | красться, ползти | We *crept* up the stairs. | Doubt has *crept* into his mind.
+kneel | knelt | knelt | kneeled | to go down on your knees | становиться на колени | He *knelt* beside the child. | She has *knelt* there for an hour.
+flee | fled | fled | - | to run away from danger | бежать, спасаться | Thousands *fled* the city. | The thief has *fled* the country.
+slide | slid | slid | - | to move smoothly over a surface | скользить | The plate *slid* off the table. | The car has *slid* into a ditch.
+bind | bound | bound | - | to tie together; to unite | связывать, переплетать | They *bound* his hands with a rope. | A common language has *bound* them together.
+wind | wound | wound | winded | to turn or twist something round | наматывать, заводить (часы) | She *wound* a scarf around her neck. | I've *wound* the clock.
+~ The librarian ~~ Библиотекарь
+The night the river rose, most people {fled} to the hills. Only the old librarian stayed. He {wound} a scarf around his face, because the building was icy. He {knelt} by the lowest shelves and packed the oldest books into boxes. He {bound} each box with string. Then he {crept} up the dark stairs, box after box, until dawn. Once a whole tower of atlases {slid} from his hands and nearly hit him. When the water was gone, neighbors came and {swept} the mud out of the reading room. They found him asleep among nine hundred dry books, and the mayor herself {wept}.
+
+=== b2-woven | Woven and borne ~~ Woven и borne
+> Three different forms, the third one with -n. You meet these verbs in newspapers and good novels. ~~ Три разные формы, третья на -n. Эти глаголы живут в газетах и хороших романах.
+# Models you already know ~~ Знакомые модели
+| like write ~~ как write | arise, ar*o*se, aris*en* |
+| like speak ~~ как speak | weave, w*o*ve, wov*en* |
+| like take ~~ как take | mistake, mist*oo*k, mistak*en* |
+arise | arose | arisen | - | to happen, to appear (about problems) | возникать | A new problem *arose* last week. | Some questions have *arisen*.
+weave | wove | woven | weaved | to make cloth from threads | ткать, плести | The women *wove* carpets by hand. | She has *woven* a beautiful basket.
+mistake | mistook | mistaken | - | to think that someone is another person | принимать за другого, ошибаться | I *mistook* her for her sister. | You must have *mistaken* me for someone else.
+forbid | forbade | forbidden | forbid, forbad | to say that something is not allowed | запрещать | Her parents *forbade* her to go out. | Smoking is *forbidden* here.
+bear | bore | borne | born, beared | to accept something difficult; to carry | выносить, терпеть, нести | He *bore* the pain without a word. | She has *borne* a great deal. | About birth people say born: I was born in May. ~~ О рождении говорят born: I was born in May.
+strive | strove | striven | strived | to try very hard | стремиться, стараться изо всех сил | They *strove* for perfection. | She has always *striven* to be fair.
+swell | swelled | swollen | swelled | to become bigger and rounder | опухать, набухать | My ankle *swelled* after the fall. | Her eyes were *swollen* from crying.
+tread | trod | trodden | trod, treaded | to put your foot on something | ступать, наступать | I *trod* on a piece of glass. | The path was *trodden* by thousands of feet.
+~ The carpet ~~ Ковёр
+In our village the women {wove} carpets, and one woman was better than all the others. A rich collector heard about her and {strove} for years to buy her work. She always refused. Finally he came in person. He was so badly dressed that she {mistook} him for a beggar and gave him soup. His feet were {swollen} from the long walk, and she brought warm water. A question {arose}: should he tell her who he was? He {bore} the lie for one evening, and then he told her. She laughed. "I {forbade} my daughters to sell you this one," she said. "But a man who has {trodden} such a long road may have it as a gift."
+
+=== b2-usa | American choices ~~ Как говорят американцы
+> Some verbs have two correct forms. Here you learn the one Americans use most. ~~ У некоторых глаголов две верные формы. Здесь — та, которую чаще выбирают американцы.
+# America or Britain? ~~ Америка или Британия?
+| dive | *dove* in the US | dived in the UK ~~ dived в Британии |
+| sneak | *snuck* in the US | sneaked in the UK ~~ sneaked в Британии |
+| learn, burn, dream | *learned*, *burned*, *dreamed* | learnt, burnt, dreamt |
+dive | dove | dived | dived | to jump into water with your head first | нырять | She *dove* into the pool. | He has *dived* in every ocean.
+sneak | snuck | snuck | sneaked | to go somewhere quietly so that nobody sees you | прокрадываться | We *snuck* out of the house at night. | Someone has *snuck* into the kitchen.
+prove | proved | proven | proved | to show that something is true | доказывать | She *proved* that he was wrong. | The method has *proven* very successful.
+sew | sewed | sewn | sewed | to join cloth with a needle and thread | шить | My grandmother *sewed* all our clothes. | I've *sewn* the button back on.
+shine | shone | shone | shined | to give out light | светить, сиять | The sun *shone* all day. | The lamp has *shone* all night.
+spit | spat | spat | spit | to push something out of your mouth | плевать, выплёвывать | He *spat* the cherry stone into his hand. | The baby has *spat* out the medicine.
+spring | sprang | sprung | sprung | to jump suddenly | прыгать, вскакивать | The cat *sprang* onto the table. | New cafés have *sprung* up everywhere.
+stink | stank | stunk | stunk | to have a very bad smell | вонять | The old boat *stank* of fish. | This place has always *stunk*.
+~ The night swim ~~ Ночное купание
+At summer camp we were told never to swim at night, so of course we {snuck} out at midnight. The moon {shone} on the lake. Leo wore the ridiculous swim cap his mother had {sewn} for him. "I'll show you how it's done," he said and {dove} in. A second later he came up and {spat} out a mouthful of green water. "It {stank} like old eggs!" he told everyone later. Then something moved in the reeds. We {sprang} out of the water and ran. It was a duck. The night had {proven} two things: the counselors were right, and ducks have no sense of humor.

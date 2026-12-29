@@ -124,7 +124,7 @@ async def record():
         async with sem:
             for k in range(40):
                 # the service often accepts the connection and then stays silent: give up quickly and ask again
-                try: await asyncio.wait_for(edge_tts.Communicate(j[0], j[1], rate=j[2]).save(p + '.part'), 7 if len(j[0]) < 200 else 30); os.replace(p + '.part', p); return
+                try: await asyncio.wait_for(edge_tts.Communicate(j[0], j[1], rate=j[2]).save(p + '.part'), 7 if len(j[0]) < 200 else 120); os.replace(p + '.part', p); return
                 except Exception: await asyncio.sleep(.5)
             fail.append(j[0])
     todo = list(jobs()); await asyncio.gather(*(one(j) for j in todo)); print('recordings', len(todo), 'failed', fail)

@@ -33,7 +33,6 @@ export default function Home() {
       <div className="g-list">
         {SECTIONS.map(s => <button key={s.id} className="g-row sec" onClick={() => go(`/${s.id}`)}><Sign id={s.id} /><span className="grow"><b>{s.name}</b><span className="g-row-k">{s.text}</span></span><Icon name="next" /></button>)}
       </div>
-      <p className="home-soon">{tr('Coming soon: irregular verbs')}</p>
     </div>
   );
 }

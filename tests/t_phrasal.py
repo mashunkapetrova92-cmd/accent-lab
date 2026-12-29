@@ -59,5 +59,5 @@ with sync_playwright() as pw:
     for g in ['particle/'+LEVELS[0],'pairs/'+LEVELS[-1],'speed/'+LEVELS[-1],'rain/'+LEVELS[-1],'mistakes/all']:
         p.goto(U+'#/phrasal/game/'+g); p.wait_for_timeout(900); over(g); p.screenshot(path=S+f"p-{LANG}-g{g.split('/')[0]}.png"); print(g,p.locator('.g-exercise,.g-arena').count())
     p.goto(U+'#/progress'); p.wait_for_timeout(700); over('progress'); p.screenshot(path=S+f'p-{LANG}-prog.png',full_page=True)
-    p.goto(U+'#/words'); p.wait_for_timeout(500); p.locator('.home-link').click(); p.wait_for_timeout(300); ok(p.url.endswith('/phrasal'),'link from Words')
+    p.goto(U+'#/words'); p.wait_for_timeout(500); p.locator('.home-link').first.click(); p.wait_for_timeout(300); ok(p.url.endswith('/phrasal'),'link from Words')
     p.goto(U+'#/settings'); p.wait_for_timeout(700); over('settings'); print('errors',errs); b.close()

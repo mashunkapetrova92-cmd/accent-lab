@@ -16,6 +16,8 @@ import LessonWords from './screens/words/LessonWords';
 import WordsSort from './screens/words/Sort';
 import GrammarHome, { GrammarGame } from './screens/grammar/GrammarHome';
 import GrammarLesson from './screens/grammar/Lesson';
+import IrregularHome, { IrregularGame } from './screens/irregular/IrregularHome';
+import IrregularUnit from './screens/irregular/Unit';
 import PhrasalHome, { PhrasalGame } from './screens/phrasal/PhrasalHome';
 import PhrasalUnit from './screens/phrasal/Unit';
 import { setDurations, stop } from './lib/audio';
@@ -45,7 +47,7 @@ export default function App() {
     return () => document.removeEventListener('visibilitychange', h);
   }, []);
   const [top, id, sub, scope] = route;
-  const inner = !!id && (top === 'sounds' || top === 'reading' || top === 'grammar' || top === 'words' || top === 'phrasal');
+  const inner = !!id && (top === 'sounds' || top === 'reading' || top === 'grammar' || top === 'words' || top === 'phrasal' || top === 'irregular');
   const newcomer = useStore(s => !s.plan.level);
   // the lesson is over for this visit as soon as the learner goes back to a section or home
   useEffect(() => { if (!inner) leaveLesson(); }, [inner, route.join('/')]);
@@ -70,6 +72,9 @@ export default function App() {
   else if (top === 'phrasal' && id === 'game') screen = <PhrasalGame key={`${sub}/${scope}`} game={sub} scope={scope} />;
   else if (top === 'phrasal' && id) screen = <PhrasalUnit key={id} id={id} />;
   else if (top === 'phrasal') screen = <PhrasalHome />;
+  else if (top === 'irregular' && id === 'game') screen = <IrregularGame key={`${sub}/${scope}`} game={sub} scope={scope} />;
+  else if (top === 'irregular' && id) screen = <IrregularUnit key={id} id={id} />;
+  else if (top === 'irregular') screen = <IrregularHome />;
   else if (top === 'grammar') screen = <GrammarHome />;
   else screen = <Home />;
   const tab = NAV.some(x => x.id === top) ? top : 'home';

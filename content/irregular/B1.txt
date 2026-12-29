@@ -1,0 +1,65 @@
+=== b1-uck | Stuck and hung ~~ Stuck и hung
+> One vowel does all the work: I becomes U, and the second and third forms are the same. ~~ Всю работу делает одна гласная: I меняется на U, вторая и третья формы одинаковые.
+# I → U ~~ I → U
+| stick, strike | st*u*ck, str*u*ck |
+| swing, sting, cling | sw*u*ng, st*u*ng, cl*u*ng |
+| spin, dig, hang | sp*u*n, d*u*g, h*u*ng |
+stick | stuck | stuck | - | to fix with glue; to be unable to move | приклеивать, застревать | She *stuck* the photo on the wall. | The door has *stuck* again.
+dig | dug | dug | - | to make a hole in the ground | копать | The dog *dug* a hole under the fence. | They've *dug* a deep well.
+hang | hung | hung | hanged | to put something so that its top is fixed and the rest is free | вешать, висеть | We *hung* the picture over the sofa. | I've *hung* your coat in the hall. | About an execution people say hanged. ~~ О казни говорят hanged.
+strike | struck | struck | stricken | to hit something hard | ударять, поражать | Lightning *struck* the old tree. | The clock has *struck* twelve.
+swing | swung | swung | - | to move from side to side | качать(ся), размахивать | The gate *swung* open. | He has *swung* the bat too early.
+spin | spun | spun | - | to turn round very fast | вращать(ся), кружиться | The dancer *spun* across the stage. | The car has *spun* off the road.
+sting | stung | stung | - | to hurt you (about an insect or a plant) | жалить | A bee *stung* me on the arm. | I've been *stung* by a wasp.
+cling | clung | clung | - | to hold on to something very tightly | цепляться, крепко держаться | The child *clung* to his mother. | She has *clung* to that hope for years.
+~ The old clock ~~ Старые часы
+When we moved into the house, we {hung} an old clock in the hall. At midnight it {struck} thirteen. Then the kitchen door {swung} open by itself. My little sister {clung} to my arm. "There's a note here," she whispered. Somebody had {stuck} it behind the clock: "Look under the apple tree." The next morning we {dug} a hole there. An angry bee {stung} me on the nose, and I {spun} round and fell into the hole. That's how I found the box. It was full of old toy soldiers.
+
+=== b1-en | Hidden and torn ~~ Hidden и torn
+> The third form ends in -en or -n. You need it after have and in the passive: it was hidden. ~~ Третья форма на -en или -n. Она нужна после have и в пассиве: it was hidden.
+# Where you need the third form ~~ Где нужна третья форма
+| after have ~~ после have | I have *hidden* it |
+| passive ~~ пассив | I was *bitten* by a dog |
+hide | hid | hidden | hid | to put something where nobody can see it | прятать(ся) | She *hid* the letter in a book. | Where have you *hidden* the money?
+bite | bit | bitten | bit | to use your teeth on something | кусать | The dog *bit* the mailman. | I've been *bitten* by a mosquito.
+beat | beat | beaten | - | to win against someone; to hit many times | побеждать, бить | We *beat* them three to one. | Nobody has ever *beaten* him at chess.
+shake | shook | shaken | - | to move quickly from side to side or up and down | трясти, дрожать | We *shook* hands. | The news has *shaken* the whole country.
+rise | rose | risen | - | to go up | подниматься, вставать | The sun *rose* at six. | Prices have *risen* again.
+forgive | forgave | forgiven | - | to stop being angry with someone | прощать | She *forgave* him at once. | I've never *forgiven* them.
+swear | swore | sworn | - | to promise very seriously; to use bad words | клясться, ругаться | He *swore* that it was true. | They've *sworn* to keep it secret.
+tear | tore | torn | teared | to pull paper or cloth into pieces | рвать | I *tore* my jeans on the fence. | Someone has *torn* a page out of the book.
+~ The recipe ~~ Рецепт
+For ten years nobody {beat} my aunt Rosa in the village cake contest. Her recipe was a secret. She {swore} she would never tell anyone. One summer the famous recipe disappeared. "I've {hidden} it from the tourists," said her husband, "but I've forgotten where." Rosa's hands {shook} with anger. They searched for three days. Finally they found it in the dog's basket. He had {torn} it in half, and one corner was {bitten} off: the line about the sugar. Rosa guessed the amount, the cake {rose} beautifully, and she won again. Then, at last, she {forgave} her husband.
+
+=== b1-odd | Tricky ones ~~ Каверзные
+> Lie and lay confuse even native speakers. Lie is what you do yourself, lay is what you do to something. ~~ Lie и lay путают даже носители. Lie — лежать самому, lay — класть что-то.
+# LIE or LAY? ~~ LIE или LAY?
+| lie, *lay*, *lain* | I lay on the bed ~~ я лежал на кровати |
+| lay, *laid*, *laid* | I laid the book on the bed ~~ я положил книгу на кровать |
+| lie, *lied*, *lied* | I lied to him: regular ~~ я ему солгал: правильный |
+lie | lay | lain | lied | to be flat on something | лежать | He *lay* on the sofa all day. | The letter has *lain* there for a week.
+lay | laid | laid | - | to put something down carefully | класть | She *laid* the baby in the bed. | They've *laid* a new carpet.
+fight | fought | fought | - | to use force or words against someone | драться, бороться | My grandfather *fought* in the war. | She has *fought* for her rights.
+seek | sought | sought | - | to look for something (formal) | искать, стремиться к | They *sought* shelter from the rain. | He has *sought* help from a lawyer.
+deal | dealt | dealt | - | to do business; to give cards to players | иметь дело, раздавать (карты) | He *dealt* the cards. | I've *dealt* with worse problems.
+light | lit | lit | lighted | to make something start to burn | зажигать | We *lit* a fire on the beach. | Someone has *lit* the candles.
+bleed | bled | bled | - | to lose blood | кровоточить | His nose *bled* for ten minutes. | The cut has *bled* a lot.
+speed | sped | sped | speeded | to move very fast | мчаться | The police car *sped* past us. | The weeks have *sped* by.
+~ The storm ~~ Гроза
+A terrible storm {sped} across the mountains and caught four climbers. They {sought} shelter in an old cabin. One of them, Mark, had cut his hand, and it {bled} badly. Eva had once worked in a hospital and had {dealt} with much worse. She {laid} a clean cloth on the wound. Someone {lit} a candle. All night the wind {fought} with the little cabin, and nobody slept. In the morning everything was quiet. Fresh snow {lay} on the roof, the path and the four forgotten backpacks outside.
+
+=== b1-same | Still the same ~~ Всё так же
+> More verbs with one form for everything. Never add -ed: burst, not bursted. ~~ Ещё глаголы с одной формой на всё. Не добавляйте -ed: burst, а не bursted.
+# Yesterday or today? ~~ Вчера или сегодня?
+| It *spreads* fast | now: there is an -s ~~ сейчас: есть -s |
+| It *spread* fast | yesterday: no -s ~~ вчера: -s нет |
+bet | bet | bet | betted | to risk money on a result; to be sure | держать пари, спорить | I *bet* five dollars on the white horse. | He has *bet* all his money.
+burst | burst | burst | - | to break open suddenly | лопнуть, разорваться | The balloon *burst* with a loud bang. | A pipe has *burst* in the kitchen.
+fit | fit | fit | fitted | to be the right size | подходить по размеру | Last year this dress *fit* me perfectly. | These shoes have never *fit* me. | British English also uses fitted. ~~ В британском английском говорят и fitted.
+spread | spread | spread | - | to move over a larger area | распространять(ся), намазывать | The fire *spread* to the next house. | The news has *spread* quickly.
+split | split | split | - | to divide into parts | делить, раскалывать(ся) | We *split* the bill. | The group has *split* into two teams.
+upset | upset | upset | - | to make someone sad or worried | расстраивать | His words *upset* me. | The news has *upset* everybody.
+cast | cast | cast | casted | to choose actors for a film; to throw | подбирать актёров, бросать | They *cast* an unknown actor as the king. | The tree has *cast* a long shadow.
+shed | shed | shed | - | to lose leaves, hair or skin; to let fall | сбрасывать (листву), проливать (слёзы) | The trees *shed* their leaves early that year. | Our cat has *shed* hair on every chair.
+~ School theater ~~ Школьный театр
+Last fall our school decided to put on "Cinderella." Miss Bell {split} us into groups and {cast} me, the tallest girl in class, as a mouse. The news {spread} in five minutes. I {shed} a few tears in the restroom. The mouse costume {fit} my little brother, not me. "I {bet} you'll be the best mouse ever," said my friend. On the big night I jumped onto the stage, and the costume {burst} at the back. Nothing {upset} the audience, though. They laughed until they cried and clapped for five minutes. I'm going to be a comedian.

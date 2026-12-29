@@ -52,16 +52,18 @@ interface State {
   gbest: Record<string, number>; // best results of the grammar games
   phrasal: Record<string, PhrasalProgress>;
   pmiss: string[]; // phrasal verbs answered wrong, 'topic|verb', newest last
+  irr: Record<string, PhrasalProgress>; // the same for irregular verbs
+  imiss: string[];
   plan: Plan;
   settings: Settings;
 }
 
 const DEFAULT_SETTINGS: Settings = { engine: 'auto', azureEndpoint: '', slowReading: false, hvpt: true };
 const EMPTY_PLAN: Plan = { sounds: {}, done: {} };
-let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
+let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
 const subs = new Set<() => void>();
 const emit = () => subs.forEach(f => f());
-const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'grammar', 'gmiss', 'gbest', 'phrasal', 'pmiss', 'plan', 'settings'] as const;
+const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'grammar', 'gmiss', 'gbest', 'phrasal', 'pmiss', 'irr', 'imiss', 'plan', 'settings'] as const;
 
 export async function init() {
   const vals = await Promise.all(KEYS.map(k => db.get<unknown>(k)));
@@ -217,17 +219,19 @@ export function grammarRecord(game: string, v: number): boolean {
 
 // ---------- phrasal verbs ----------
 export const PHRASAL_PASS = 80;
-export function setPhrasal(id: string, p: PhrasalProgress) {
-  const cur = state.phrasal[id] || {}, next = { ...cur, ...p };
+const setVerbs = (part: 'phrasal' | 'irr') => (id: string, p: PhrasalProgress) => {
+  const cur = state[part][id] || {}, next = { ...cur, ...p };
   if (p.best !== undefined) next.best = Math.max(cur.best || 0, p.best);
   if (p.story !== undefined) next.story = Math.max(cur.story || 0, p.story);
-  update('phrasal', { ...state.phrasal, [id]: next });
-}
+  update(part, { ...state[part], [id]: next });
+};
+export const setPhrasal = setVerbs('phrasal'), setIrregular = setVerbs('irr');
 /** wrong ones go on the list, right ones leave it */
-export function phrasalMarks(m: Record<string, { ok: number; bad: number }>) {
+const verbMarks = (part: 'pmiss' | 'imiss') => (m: Record<string, { ok: number; bad: number }>) => {
   const ks = Object.keys(m); if (!ks.length) return;
-  update('pmiss', [...state.pmiss.filter(k => !m[k]), ...ks.filter(k => m[k].bad)].slice(-100));
-}
+  update(part, [...state[part].filter(k => !m[k]), ...ks.filter(k => m[k].bad)].slice(-100));
+};
+export const phrasalMarks = verbMarks('pmiss'), irregularMarks = verbMarks('imiss');
 
 // ---------- vocabulary ----------
 /** how many unknown words are learned at a time */
@@ -269,7 +273,7 @@ export function graduateWords(ks: string[]) {
 /** the level of the course; every section opens on it too */
 export function setCourseLevel(l: Level) {
   update('plan', { ...state.plan, level: l });
-  try { for (const k of ['level', 'vlevel', 'glevel', 'plevel']) localStorage.setItem('accentlab.' + k, l); } catch { /* ignore */ }
+  try { for (const k of ['level', 'vlevel', 'glevel', 'plevel', 'ilevel']) localStorage.setItem('accentlab.' + k, l); } catch { /* ignore */ }
 }
 export function giveSound(lesson: string, sound: string) {
   if (!state.plan.sounds[lesson]) update('plan', { ...state.plan, sounds: { ...state.plan.sounds, [lesson]: sound } });
@@ -285,7 +289,7 @@ export function setSettings(p: Partial<Settings>) { update('settings', { ...stat
 
 export async function resetAll() {
   await db.clearAll();
-  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], plan: EMPTY_PLAN, settings: state.settings };
+  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: state.settings };
   emit();
   db.set('settings', state.settings);
 }

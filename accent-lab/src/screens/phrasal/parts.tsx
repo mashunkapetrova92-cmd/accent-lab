@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
-import Icon from '../../components/Icon';
+import Line, { type Marks } from '../../components/Line';
 import { PlayButton } from '../../components/ui';
 import { playClip } from '../../lib/audio';
 import { partQuestion, type PartQ, type Verb } from '../../lib/phrasal';
@@ -74,30 +74,7 @@ export function plan(set: Verb[], pool: Entry[]): Q[] {
   const ask = (vs: Verb[], t: (i: number) => Kind) => shuffle(vs).map((v, i) => question(t(i), v, set, pool));
   return [...ask(set, i => i % 2 ? 'listen' : 'mean'), ...ask(set, () => 'part'), ...ask(set, () => 'gap'), ...ask(shuffle(set.filter(v => v.o)).slice(0, 4), () => 'order')];
 }
-export type Marks = Record<string, { ok: number; bad: number }>;
-/** a line of questions; a mistake comes back a little later */
+/** a line of questions about phrasal verbs */
 export function Trainer({ make, set, pool, onFinish }: { make: () => Q[]; set: Verb[]; pool: Entry[]; onFinish: (right: number, total: number, m: Marks) => void }) {
-  const [list, setList] = useState<{ q: Q; again?: boolean }[]>(() => make().map(q => ({ q })));
-  const [i, setI] = useState(0);
-  const [marks, setMarks] = useState<Marks>({});
-  const [streak, setStreak] = useState(0);
-  const [missed, setMissed] = useState(0); // wrong on the first try
-  const s = list[i];
-  const done = (ok: boolean) => {
-    const k = s.q.v.key, m = { ...marks, [k]: { ok: (marks[k]?.ok || 0) + (ok ? 1 : 0), bad: (marks[k]?.bad || 0) + (ok ? 0 : 1) } };
-    const next = list.slice(); if (!ok) next.splice(Math.min(next.length, i + 4), 0, { q: question(s.q.t, s.q.v, set, pool), again: true });
-    const bad = missed + (!ok && !s.again ? 1 : 0); setMissed(bad);
-    setMarks(m); setList(next); setStreak(ok ? streak + 1 : 0); window.scrollTo(0, 0);
-    if (i + 1 >= next.length) { const first = next.filter(x => !x.again).length; onFinish(first - bad, first, m); } else setI(i + 1);
-  };
-  return (
-    <div className="g-trainer">
-      <div className="g-bar-row">
-        <div className="g-bar" role="progressbar" aria-valuemin={0} aria-valuemax={list.length} aria-valuenow={i} aria-label={tr('Progress')}><i style={{ width: `${i / list.length * 100}%` }} /></div>
-        {streak >= 3 && <span className="g-streak" key={streak}><Icon name="flame" />{streak}</span>}
-        <span className="small muted">{i + 1}/{list.length}</span>
-      </div>
-      <Question key={i} q={s.q} again={s.again} onDone={done} />
-    </div>
-  );
+  return <Line make={make} keyOf={q => q.v.key} retry={q => question(q.t, q.v, set, pool)} onFinish={onFinish} render={(q, again, done) => <Question q={q} again={again} onDone={done} />} />;
 }

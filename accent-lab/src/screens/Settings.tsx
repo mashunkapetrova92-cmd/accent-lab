@@ -50,7 +50,7 @@ export default function Settings() {
   const storyOf = (f: string) => { const m = f.match(/^audio\/p\/(.+?)(?:\.slow)?-[0-9a-f]{8}\.mp3$/) || f.match(/^data\/stories\/(.+)\.json$/); return m && m[1] !== 'index' ? m[1] : null; };
   const group = (g: 'sounds' | 'texts' | 'phrasal') => {
     const all = files?.files || [];
-    const isPhrasal = (f: string) => f.startsWith('audio/v/');
+    const isPhrasal = (f: string) => f.startsWith('audio/v/') || f.startsWith('audio/i/');
     if (g === 'phrasal') return all.filter(f => isPhrasal(f[0]));
     if (g === 'sounds') return all.filter(f => !isText(f[0]) && !isPhrasal(f[0]));
     // the build lists each level's files, including only the word recordings its texts use
@@ -114,7 +114,7 @@ export default function Settings() {
         <p className="small">{tr('Lessons you open are saved automatically. You can also save recordings in advance.')}</p>
         <div className="row" style={{ flexWrap: 'wrap' }}>
           <button className="btn" onClick={() => download('sounds')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{trx('Sounds course{0}', files ? ` · ${mb('sounds')} MB` : '')}</button>
-          <button className="btn" onClick={() => download('phrasal')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{tr('Phrasal verbs')}{files ? ` · ${mb('phrasal')} MB` : ''}</button>
+          <button className="btn" onClick={() => download('phrasal')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{tr('Verbs')}{files ? ` · ${mb('phrasal')} MB` : ''}</button>
         </div>
         <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
           <div className="seg small" role="group" aria-label={tr('Level to save')}>{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>

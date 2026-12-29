@@ -9,7 +9,8 @@ import { ChoiceButtons, Feedback } from '../grammar/parts';
 import { Answer, Dots, Example, Meaning, Sub } from './parts';
 import { tr, trx } from '../../i18n';
 
-export interface GameProps { set: Entry[]; pool: Record<string, Entry[]>; onExit: () => void; onFinish?: (m: Marks) => void; /** not from "My words": own records, no strength dots */ rec?: string }
+export interface GameProps { set: Entry[]; pool: Record<string, Entry[]>; onExit: () => void; onFinish?: (m: Marks) => void; /** not from "My words": own records, no strength dots */ rec?: string;
+  /** own wrong answers instead of other words */ fake?: (e: Entry, n: number) => Entry[] }
 
 // ---------------------------------------------------------------- what a game changes in the strength of the words
 export type Marks = Record<string, { ok: number; bad: number }>;
@@ -93,7 +94,7 @@ function Question({ q, onDone, again }: { q: Q; onDone: (ok: boolean) => void; a
 }
 
 /** tap the letters one after another; a wrong letter does not go in */
-function Letters({ e, onDone }: { e: Entry; onDone: (ok: boolean) => void }) {
+export function Letters({ e, onDone }: { e: Entry; onDone: (ok: boolean) => void }) {
   const w = e.x.w, chars = useMemo(() => [...w], [w]);
   const need = useMemo(() => chars.map((c, i) => ({ c: c.toLowerCase(), i })).filter(x => isLetter(x.c)), [chars]);
   const tiles = useMemo(() => {
@@ -208,7 +209,7 @@ function Card({ e, onNext }: { e: Entry; onNext: () => void }) {
 // ---------------------------------------------------------------- Pairs
 const PAIRS = 5;
 const longest = (e: Entry) => Math.max(...e.x.w.split(/[ -]/).map(w => w.length));
-export function Pairs({ set, onExit, onFinish, rec: own }: GameProps) {
+export function Pairs({ set, onExit, onFinish, rec: own, fake }: GameProps) {
   const make = () => { const s = shuffle(set), out: Entry[][] = []; const size = s.length > PAIRS && s.length < 8 ? 4 : PAIRS; for (let a = 0; a < s.length; a += size) out.push(s.slice(a, a + size)); return out; };
   const [rounds, setRounds] = useState(make);
   const [r, setR] = useState(0);
@@ -245,7 +246,7 @@ export function Pairs({ set, onExit, onFinish, rec: own }: GameProps) {
   return (
     <div className="g-arena">
       <div className="g-hud"><span className="g-score">{trStr(secs)}</span><span className="muted small">{trx('Part {0} of {1}', r + 1, rounds.length)}</span></div>
-      <p className="small muted" style={{ marginBottom: 10 }}>{tr('Tap a word, then its meaning.')}</p>
+      <p className="small muted" style={{ marginBottom: 10 }}>{fake ? tr('Tap a verb, then its forms.') : tr('Tap a word, then its meaning.')}</p>
       <div className={`vs-pairs${list.some(e => longest(e) > 11) ? ' wide' : ''}`} key={r}>
         <div>{list.map(e => <button key={e.k} style={longest(e) > 16 ? { fontSize: 14 } : longest(e) > 12 ? { fontSize: 16 } : undefined} className={`w${gone.includes(e.k) ? ' gone' : ''}${bad?.[0] === e.k ? ' bad' : ''}`} aria-pressed={a === e.k} disabled={gone.includes(e.k)} onClick={() => { touch(); if (b) tryPair(e.k, b); else setA(a === e.k ? null : e.k); }}>{e.x.w}</button>)}</div>
         <div>{right.map(e => <button key={e.k} className={`m${goneR.includes(e.k) ? ' gone' : ''}${bad?.[1] === e.k ? ' bad' : ''}`} aria-pressed={b === e.k} disabled={goneR.includes(e.k)} onClick={() => { touch(); if (a) tryPair(a, e.k); else setB(b === e.k ? null : e.k); }}>{brief(e)}</button>)}</div>
@@ -258,18 +259,18 @@ const trStr = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2,
 // ---------------------------------------------------------------- True or false (60 seconds)
 const SECONDS = 60;
 interface Claim { e: Entry; m: Entry; ok: boolean }
-function claims(set: Entry[], pool: Record<string, Entry[]>): Claim[] {
+function claims(set: Entry[], pool: Record<string, Entry[]>, fake?: GameProps['fake']): Claim[] {
   const out: Claim[] = [];
   while (out.length < 80) {
     let round = shuffle(set);
     if (out.length && round.length > 1 && round[0] === out[out.length - 1].e) round = [...round.slice(1), round[0]];
-    for (const e of round) { const ok = Math.random() < .5, d = ok ? undefined : decoys(e, set.filter(s => s !== e), pool[e.l] || [], 1)[0]; out.push({ e, m: d || e, ok: !d }); }
+    for (const e of round) { const ok = Math.random() < .5, d = ok ? undefined : fake ? fake(e, 1)[0] : decoys(e, set.filter(s => s !== e), pool[e.l] || [], 1)[0]; out.push({ e, m: d || e, ok: !d }); }
   }
   return out;
 }
-export function Speed({ set, pool, onExit, onFinish, rec: own }: GameProps) {
+export function Speed({ set, pool, onExit, onFinish, rec: own, fake }: GameProps) {
   const rec = `${own || 'v'}speed`, best = useStore(s => s.gbest)[rec];
-  const [deck, setDeck] = useState(() => claims(set, pool));
+  const [deck, setDeck] = useState(() => claims(set, pool, fake));
   const [i, setI] = useState(0);
   const [left, setLeft] = useState(SECONDS);
   const [score, setScore] = useState(0);
@@ -294,7 +295,7 @@ export function Speed({ set, pool, onExit, onFinish, rec: own }: GameProps) {
   }, [deck, i, over, stop, left, mult, mark]);
   useEffect(() => { const h = (e: KeyboardEvent) => { if (e.key === 'ArrowLeft') answer(false); if (e.key === 'ArrowRight') answer(true); }; window.addEventListener('keydown', h); return () => window.removeEventListener('keydown', h); }, [answer]);
   if (over) return <Over lesson={!!own} title={over.rec ? tr('New record') : tr('Time is up')} big={String(score)} record={best !== undefined ? tr('Your record: {0}', best) : undefined} set={set} marks={over.m} onExit={onExit}
-    onAgain={() => { reset(); setDeck(claims(set, pool)); setI(0); setLeft(SECONDS); setScore(0); setCombo(0); setStop(false); setOver(null); window.scrollTo(0, 0); }} />;
+    onAgain={() => { reset(); setDeck(claims(set, pool, fake)); setI(0); setLeft(SECONDS); setScore(0); setCombo(0); setStop(false); setOver(null); window.scrollTo(0, 0); }} />;
   const c = deck[Math.min(i, deck.length - 1)];
   return (
     <div className="g-arena">
@@ -305,17 +306,17 @@ export function Speed({ set, pool, onExit, onFinish, rec: own }: GameProps) {
         <button className="no" disabled={stop} onClick={() => answer(false)}><Icon name="close" />{tr('False')}</button>
         <button className="yes" disabled={stop} onClick={() => answer(true)}><Icon name="check" />{tr('True')}</button>
       </div>
-      {stop && <Feedback ok={false} title={c.ok ? tr('This one was true') : tr('It means something else')} onNext={() => { setStop(false); setI(i + 1); }}><Answer e={c.e} /></Feedback>}
+      {stop && <Feedback ok={false} title={c.ok ? tr('This one was true') : fake ? tr('Look at the right forms') : tr('It means something else')} onNext={() => { setStop(false); setI(i + 1); }}><Answer e={c.e} /></Feedback>}
     </div>
   );
 }
 
 // ---------------------------------------------------------------- Falling words: choose the meaning before the word lands
 const LIVES = 3;
-export function Rain({ set, pool, onExit, onFinish, rec: own }: GameProps) {
+export function Rain({ set, pool, onExit, onFinish, rec: own, fake }: GameProps) {
   const rec = `${own || 'v'}rain`, best = useStore(s => s.gbest)[rec];
   const { marks, mark, save, reset } = useMarks(1);
-  const deal = useCallback((prev?: Entry): Q => { const c = set.length > 1 && prev ? set.filter(e => e !== prev) : set; const e = c[Math.floor(Math.random() * c.length)]; return { t: 'mean', e, o: shuffle([e, ...decoys(e, set.filter(s => s !== e), pool[e.l] || [], 2)]) }; }, [set, pool]);
+  const deal = useCallback((prev?: Entry): Q => { const c = set.length > 1 && prev ? set.filter(e => e !== prev) : set; const e = c[Math.floor(Math.random() * c.length)]; return { t: 'mean', e, o: shuffle([e, ...(fake ? fake(e, 2) : decoys(e, set.filter(s => s !== e), pool[e.l] || [], 2))]) }; }, [set, pool, fake]);
   const [q, setQ] = useState<Q>(() => deal());
   const [n, setN] = useState(0);
   const [y, setY] = useState(0);

@@ -1,0 +1,50 @@
+=== c1-prefix | Uphold and withstand ~~ Uphold и withstand
+> Formal verbs from the news and from contracts. Inside each one there is a verb you have known for years. ~~ Официальные глаголы из новостей и договоров. Внутри каждого — глагол, который вы давно знаете.
+# WITH, UP, OVER, OUT ~~ WITH, UP, OVER, OUT
+| withstand | with*stood* | resist ~~ устоять |
+| withhold | with*held* | not give ~~ удержать |
+| override | over*rode*, over*ridden* | cancel ~~ отменить |
+withstand | withstood | withstood | - | to be strong enough not to be damaged | выдерживать, устоять | The bridge *withstood* the earthquake. | The theory has *withstood* the test of time.
+withhold | withheld | withheld | - | to refuse to give something | удерживать, утаивать | The bank *withheld* the payment. | The police have *withheld* his name.
+uphold | upheld | upheld | - | to support a law or a decision | поддерживать, оставлять в силе | The court *upheld* the decision. | She has always *upheld* these principles.
+oversee | oversaw | overseen | - | to be in charge of work and watch it | курировать, надзирать | He *oversaw* the construction of the airport. | She has *overseen* several projects.
+override | overrode | overridden | - | to use your power to cancel a decision | отменять (решение), брать верх над | The president *overrode* the committee. | Safety concerns have *overridden* everything else.
+overtake | overtook | overtaken | - | to pass and become bigger or faster than someone | обгонять | A motorcycle *overtook* us on the bend. | Their sales have *overtaken* ours.
+outgrow | outgrew | outgrown | - | to become too big or too old for something | вырастать из, перерастать | He *outgrew* his shoes in a month. | The company has *outgrown* its office.
+undercut | undercut | undercut | - | to sell something more cheaply than a rival | сбивать цену, продавать дешевле | The new store *undercut* everyone on the street. | Foreign producers have *undercut* local farmers.
+~ The family firm ~~ Семейная фирма
+For forty years Helga {oversaw} the production of umbrellas in a small factory by the harbor. The firm had {withstood} two recessions and a fire. Then a discount chain {undercut} its prices and within a year had {overtaken} it in sales. Helga's sons wanted to move production abroad; she used her majority vote and {overrode} them. The bank {withheld} a promised loan, and a former partner took her to court. The judge {upheld} her right to the family name. That same autumn it rained for sixty days without a break. By Christmas the firm had {outgrown} the old building by the harbor.
+
+=== c1-ung | Flung and ground ~~ Flung и ground
+> Two sound models: -ing or -ink with U, and -ind with OU. Second and third forms are the same. ~~ Две звуковые модели: -ing и -ink с U, -ind с OU. Вторая и третья формы одинаковые.
+# U and OU ~~ U и OU
+| fling, sling, string, wring | fl*u*ng, sl*u*ng, str*u*ng, wr*u*ng |
+| slink, overhang | sl*u*nk, overh*u*ng |
+| grind, unwind | gr*ou*nd, unw*ou*nd |
+fling | flung | flung | - | to throw something with force or without care | швырять | She *flung* the letter into the fire. | He has *flung* the window open.
+sling | slung | slung | - | to throw or hang something loosely | перекинуть, закинуть | He *slung* his bag over his shoulder. | Someone had *slung* a hammock between the trees.
+string | strung | strung | - | to put things on a thread; to hang in a line | нанизывать, натягивать | She *strung* the beads on a thread. | They've *strung* lights across the street.
+wring | wrung | wrung | - | to twist something wet to get the water out | выжимать, выкручивать | He *wrung* out his wet shirt. | I've *wrung* the towel dry.
+slink | slunk | slunk | slinked | to move quietly, as if ashamed | уйти крадучись, улизнуть | The dog *slunk* away with its tail down. | He has *slunk* out of the meeting again.
+grind | ground | ground | - | to break something into powder | молоть, перемалывать | She *ground* the coffee by hand. | I've *ground* some pepper.
+unwind | unwound | unwound | - | to undo something wound; to relax | разматывать; расслабляться | He *unwound* the bandage. | After a week by the sea I had finally *unwound*.
+overhang | overhung | overhung | - | to stick out over something | нависать над | Old trees *overhung* the path. | The house is *overhung* by a cliff.
+~ Before the wedding ~~ Перед свадьбой
+Two hours before the wedding everything was still going wrong. Ivy {overhung} the garden gate, and the photographer had walked straight into it. Rain had soaked the tablecloths; the bride's father {wrung} them out one by one. The cousins {strung} paper lanterns between the apple trees. In the kitchen Aunt Mia {ground} almonds for a second cake, since the dog had eaten the first. It had {slunk} off under the porch and wouldn't come out. The groom {slung} his jacket over a chair, {flung} open the window and shouted, "The sun!" By midnight even the bride's father had {unwound}. He was dancing with the photographer.
+
+=== c1-thrust | One form, advanced ~~ Одна форма, сложнее
+> Business and media English loves these: broadcast, forecast, offset. No -ed needed. ~~ Их любят в бизнесе и СМИ: broadcast, forecast, offset. Окончание -ed не нужно.
+# The second part decides ~~ Решает вторая часть
+| cast, cast, cast | broad*cast*, fore*cast* |
+| set, set, set | off*set*, re*set* |
+| let, let, let | sub*let* |
+thrust | thrust | thrust | - | to push something suddenly and with force | толкать, совать | He *thrust* the papers into my hands. | Fame has been *thrust* upon her.
+slit | slit | slit | - | to make a long narrow cut | надрезать, разрезать вдоль | She *slit* the envelope with a knife. | Someone had *slit* the tires.
+broadcast | broadcast | broadcast | broadcasted | to send out a program on radio or TV | транслировать | The station *broadcast* the match live. | They've *broadcast* the interview twice.
+forecast | forecast | forecast | forecasted | to say what will probably happen | прогнозировать | Experts *forecast* a mild winter last year. | Snow has been *forecast* for Friday.
+offset | offset | offset | - | to balance the effect of something | компенсировать, уравновешивать | Higher sales *offset* the losses. | The savings have *offset* the cost.
+rid | rid | rid | ridded | to make a place free of something bad | избавлять | A single cat *rid* the barn of mice. | We've finally *rid* ourselves of the debt.
+reset | reset | reset | - | to set a device or a system again | сбрасывать, перезапускать | I *reset* the router, and it worked. | Have you *reset* your password?
+sublet | sublet | sublet | - | to rent to someone a place that you rent yourself | сдавать в субаренду | He *sublet* his apartment for the summer. | She has *sublet* the office to a friend.
+~ Radio Attic ~~ Радио «Чердак»
+Jonas {sublet} a freezing attic and turned it into a radio station. He {slit} open old mattresses and nailed the foam to the walls. On the first night he {broadcast} forty minutes of jazz to an audience of three. The meteorological office had {forecast} a quiet winter, but in January a blizzard cut off the whole town. The mayor climbed the stairs and {thrust} a list of emergency numbers at him. Jonas read it out every hour. When the power failed, he {reset} the transmitter with frozen fingers. Donations soon {offset} his costs and {rid} him of his debts. The station now has a heater. The jazz remains.

@@ -38,6 +38,8 @@ export const loadStory = (id: string) => getJSON<Story>(`data/stories/${id}.json
 });
 /** topics of phrasal verbs of a level (shapes: lib/phrasal.ts) */
 export const loadPhrasalFile = <T>(name: string) => getJSON<T>(`data/phrasal/${name}.json`);
+/** groups of irregular verbs of a level (shapes: lib/irregular.ts) */
+export const loadIrregularFile = <T>(name: string) => getJSON<T>(`data/irregular/${name}.json`);
 export const loadWordMap = () => getJSON<WordMap>('data/words.json');
 /** words of the texts: [check, ref, ...confusable words] (see WordCheck) */
 export const loadCheckMap = () => getJSON<Record<string, (string | number)[]>>('data/checks.json');
