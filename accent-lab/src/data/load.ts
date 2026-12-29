@@ -44,3 +44,6 @@ export const loadVocabIndex = () => getJSON<Record<Level, number>>('data/vocab/i
 export const loadVocab = (l: Level) => getJSON<VocabItem[]>(`data/vocab/${l}.json`);
 /** translations of a level's words: { 'word|part of speech': Russian } */
 export const loadVocabRu = (l: Level) => getJSON<Record<string, string>>(`data/ru/vocab-${l}.json`).catch(() => ({} as Record<string, string>));
+/** the lessons of every level: text id, its title, grammar topic, ten words 'LEVEL|word|part of speech' */
+export interface CourseLesson { r: string; t: string; g: string; w: string[] }
+export const loadCourse = () => getJSON<Record<Level, CourseLesson[]>>('data/course.json');

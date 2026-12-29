@@ -1,5 +1,7 @@
 import { useMemo, useState } from 'react';
 import Icon from '../components/Icon';
+import { SectionHero } from '../components/Section';
+import { LevelTabs } from './course';
 import { ErrorBox, Loading } from '../components/ui';
 import { loadLibrary } from '../data/load';
 import { LEVELS, LEVEL_NAME, type Level } from '../data/types';
@@ -40,21 +42,18 @@ export default function Library() {
   }, [data, best]);
   // a search looks through every level
   const inLevel = (data || []).filter(s => q ? true : lv(s) === level);
+  const mine = (data || []).filter(s => lv(s) === level);
+  const next = mine.find(s => s.id in best.part) || mine.find(s => best.m[s.id] === undefined);
   const topics = useMemo(() => ['All', ...Array.from(new Set(inLevel.map(s => s.topic))).sort()], [inLevel]);
   const list = inLevel.filter(s => (topic === 'All' || s.topic === topic) && (!q || (s.title + ' ' + s.excerpt).toLowerCase().includes(q.toLowerCase())));
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>{tr('Reading')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      <p className="lead" style={{ marginBottom: 12 }}>{tr('Choose your level. Go paragraph by paragraph: listen to the model, read it aloud yourself and get word-by-word feedback.')}</p>
-      <div className="level-tabs" role="tablist" aria-label={tr('Level')}>
-        {LEVELS.map(L => (
-          <button key={L} role="tab" aria-selected={L === level && !q} onClick={() => { setLevel(L); setQ(''); }}>
-            <b>{L}</b><span>{counts[L].done ? `${counts[L].done}/${counts[L].n}` : counts[L].n || ''}</span>
-          </button>
-        ))}
-      </div>
-      {!q && <div className="level-name">{trx('{0} · {1} texts', LEVEL_NAME[level], counts[level].n)}</div>}
+      <SectionHero id="reading" meter={data && { n: counts[level].done, of: counts[level].n, label: tr('{0} of {1} texts, level {2}', counts[level].done, counts[level].n, level) }}
+        next={next && { label: next.id in best.part || practiced.has(next.id) ? tr('Continue') : counts[level].done ? tr('Next text') : tr('Start with this text'), name: next.title, onClick: () => go(`/reading/${next.id}`) }} />
+      {!practiced.size && <ol className="how"><li>{tr('Listen to a paragraph')}</li><li>{tr('Read it aloud into the microphone')}</li><li>{tr('See which words to say again')}</li></ol>}
+      <LevelTabs value={q ? null : level} onPick={L => { setLevel(L); setQ(''); }} />
+      {!q && <p className="lv-name">{trx('{0} · {1} texts', LEVEL_NAME[level], counts[level].n)}</p>}
       <div className="search-wrap"><Icon name="search" /><input className="search" type="search" placeholder={tr('Search texts')} value={q} onChange={e => setQ(e.target.value)} aria-label={tr('Search texts')} /></div>
       <div className="chips">{topics.map(t => <button key={t} className="chip" aria-pressed={t === topic} onClick={() => setTopic(t)}>{topicName(t)}</button>)}</div>
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}

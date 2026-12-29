@@ -32,8 +32,8 @@ export default function Sort({ level }: { level: string }) {
       <div className="vs-fill" aria-label={tr('{0} of {1} words chosen', n, SET_MAX)}>{Array.from({ length: SET_MAX }, (_, k) => <i key={k} className={k < n ? 'on' : ''} />)}</div>
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}
       {!deck && !error && <Loading lines={2} />}
-      {deck && full && <div className="g-title words center" style={{ marginTop: 14 }}><h2>{tr('Ten words are ready')}</h2><p>{tr('Practice them, and then choose the next ten.')}</p><button className="btn block" onClick={() => go('/words/practice')}>{tr('Practice')}</button></div>}
-      {deck && !full && !e && <div className="card center stack" style={{ marginTop: 14 }}><p className="lead">{tr('That was the last word of this level.')}</p>{n > 0 && <button className="btn primary block" onClick={() => go('/words/practice')}>{tr('Practice')}</button>}</div>}
+      {deck && full && <div className="g-title words center" style={{ marginTop: 14 }}><h2>{tr('Ten words are ready')}</h2><p>{tr('Practice them, and then choose the next ten.')}</p><button className="btn block" onClick={() => go('/words')}>{tr('Practice')}</button></div>}
+      {deck && !full && !e && <div className="card center stack" style={{ marginTop: 14 }}><p className="lead">{tr('That was the last word of this level.')}</p>{n > 0 && <button className="btn primary block" onClick={() => go('/words')}>{tr('Practice')}</button>}</div>}
       {e && !full && <>
         <article key={e.k} className="vs-card sort">
           <span className="pill">{l}</span>
@@ -48,7 +48,7 @@ export default function Sort({ level }: { level: string }) {
       </>}
       <div className="row" style={{ justifyContent: 'space-between', marginTop: 12, minHeight: 48 }}>
         {last && <button className="btn ghost" onClick={undo}><Icon name="back" />{' '}{tr('Undo: {0}', last.e.x.w)}</button>}
-        {!full && n > 0 && <button className="btn small" style={{ marginLeft: 'auto' }} onClick={() => go('/words/practice')}>{tr('Practice {0}', n)}</button>}
+        {!full && n > 0 && <button className="btn small" style={{ marginLeft: 'auto' }} onClick={() => go('/words')}>{tr('Practice {0}', n)}</button>}
       </div>
     </div>
   );

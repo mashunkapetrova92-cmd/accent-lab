@@ -48,7 +48,7 @@ export default function TestStage({ node, onNext }: { node: SoundNode; data: Sou
   if (step === -1) return (
     <div className="card stack">
       <h2 style={{ fontSize: 22 }}>{trx('Final test for /{0}/', node.symbol)}</h2>
-      <p className="lead">{trx('The test combines {0}listening, word pronunciation and one sentence. You need {1} to master this sound and unlock the next one. Unlimited attempts.', hasId ? (tr('sound identification,') + ' ') : '', <b>{PASS}/100</b>)}</p>
+      <p className="lead">{trx('The test combines {0}listening, word pronunciation and one sentence. You need {1} to master this sound. Unlimited attempts.', hasId ? (tr('sound identification,') + ' ') : '', <b>{PASS}/100</b>)}</p>
       <div className="stack small">
         {parts.map(p => <div key={p} className="row"><span className="pill accent">{weights[p]}%</span>{{ id: tr('Which word contains the sound? (4 questions)'), disc: tr('Listening discrimination ({0} questions)', hasId ? 6 : 8), word: tr('Say 3 words'), sent: tr('Read 1 sentence') }[p]}</div>)}
       </div>
@@ -64,7 +64,7 @@ export default function TestStage({ node, onNext }: { node: SoundNode; data: Sou
     const advise: Record<Part, string> = { id: tr('Review the Words stage and notice which spellings carry the sound.'), disc: tr('Repeat the Listen stage until you reach 90% or more.'), word: tr('Go back to the Say stage and compare your recordings with the model.'), sent: tr('Practice the Sentences stage, slowly first.') };
     return (
       <div className="stack">
-        {celebrate && <Celebrate title={tr('/{0}/ mastered', node.symbol)} text={tr('The next sound is now unlocked.')} onDone={() => setCelebrate(false)} />}
+        {celebrate && <Celebrate title={tr('/{0}/ mastered', node.symbol)} text={tr('You can move on to the next sound.')} onDone={() => setCelebrate(false)} />}
         <div className="card stack center">
           <div style={{ display: 'grid', placeItems: 'center' }}><ScoreRing value={final.total} label="/100" /></div>
           <h2 style={{ fontSize: 22 }}>{final.passed ? tr('Mastered!') : tr('Not yet — you need 90.')}</h2>

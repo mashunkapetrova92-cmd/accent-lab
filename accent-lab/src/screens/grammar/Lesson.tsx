@@ -28,7 +28,7 @@ function LessonInner({ topic, next }: { topic: Topic; next?: Topic }) {
   const [play, setPlay] = useState<Play | null>(null);
   const open = (t: Tab) => { touch(); setPlay(null); setTab(t); window.scrollTo(0, 0); };
   const mastered = (p?.best || 0) >= GRAMMAR_PASS;
-  const TABS: [Tab, string, boolean][] = [['rule', tr('Rule'), !!p?.read], ['practice', tr('Practice'), mastered], ['play', tr('[tab]Play'), (p?.scene || 0) >= 100]];
+  const TABS: [Tab, string, boolean][] = [['rule', tr('Rule'), !!p?.read], ['practice', tr('Practice'), mastered], ['play', tr('[tab]Games'), (p?.scene || 0) >= 100]];
   return (
     <div className="screen g-lesson">
       <div className="lesson-head">

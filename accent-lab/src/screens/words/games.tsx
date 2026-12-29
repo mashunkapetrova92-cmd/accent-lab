@@ -9,7 +9,7 @@ import { ChoiceButtons, Feedback } from '../grammar/parts';
 import { Answer, Dots, Example, Meaning, Sub } from './parts';
 import { tr, trx } from '../../i18n';
 
-export interface GameProps { set: Entry[]; pool: Record<string, Entry[]>; onExit: () => void }
+export interface GameProps { set: Entry[]; pool: Record<string, Entry[]>; onExit: () => void; onFinish?: (m: Marks) => void }
 
 // ---------------------------------------------------------------- what a game changes in the strength of the words
 type Marks = Record<string, { ok: number; bad: number }>;
@@ -31,10 +31,10 @@ function useMarks(full: number) {
 }
 
 /** the end of every game: the result and every word with its strength */
-function Over({ title, big, sub, record, set, marks, onAgain, onExit }: { title: string; big: string; sub?: string; record?: string; set: Entry[]; marks: Marks; onAgain: () => void; onExit: () => void }) {
+function Over({ title, big, sub, record, set, marks, onAgain, onExit, lesson }: { lesson?: boolean; title: string; big: string; sub?: string; record?: string; set: Entry[]; marks: Marks; onAgain: () => void; onExit: () => void }) {
   const vset = useStore(s => s.vset);
   const learned = set.filter(e => (vset[e.k] ?? 0) >= SET_GOAL);
-  const rows = set.filter(e => e.k in vset).sort((a, b) => (marks[b.k]?.bad || 0) - (marks[a.k]?.bad || 0));
+  const rows = set.filter(e => lesson || e.k in vset).sort((a, b) => (marks[b.k]?.bad || 0) - (marks[a.k]?.bad || 0));
   return (
     <div className="stack">
       <div className="g-title words center">
@@ -43,7 +43,7 @@ function Over({ title, big, sub, record, set, marks, onAgain, onExit }: { title:
       </div>
       {learned.length > 0 && <Learned list={learned} />}
       <section className="card vs-result">
-        {rows.map(e => <div key={e.k} className="vs-line"><div className="grow"><b>{e.x.w}</b><span>{meaning(e)}</span></div>{marks[e.k]?.bad ? <span className="pill bad">{tr('Mistakes: {0}', marks[e.k].bad)}</span> : null}<Dots n={vset[e.k]} /></div>)}
+        {rows.map(e => <div key={e.k} className="vs-line"><div className="grow"><b>{e.x.w}</b><span>{meaning(e)}</span></div>{marks[e.k]?.bad ? <span className="pill bad">{tr('Mistakes: {0}', marks[e.k].bad)}</span> : null}{lesson ? !marks[e.k]?.bad && <span className="vs-okmark"><Icon name="check" /></span> : <Dots n={vset[e.k]} />}</div>)}
       </section>
     </div>
   );
@@ -165,7 +165,7 @@ function plan(set: Entry[], pool: Record<string, Entry[]>, strength: Record<stri
   }
   return out;
 }
-export function Training({ set, pool, onExit }: GameProps) {
+export function Training({ set, pool, onExit, onFinish }: GameProps) {
   const make = () => plan(set, pool, getState().vset);
   const [steps, setSteps] = useState(make);
   const [i, setI] = useState(0);
@@ -174,9 +174,9 @@ export function Training({ set, pool, onExit }: GameProps) {
   const again = () => { reset(); setSteps(make()); setI(0); setOver(null); window.scrollTo(0, 0); };
   if (over) {
     const asked = steps.filter(s => 'q' in s && !s.again).length, bad = Object.values(over).reduce((n, m) => n + m.bad, 0), pct = Math.max(0, Math.round((1 - bad / asked) * 100));
-    return <Over title={pct === 100 ? tr('Not a single mistake') : tr('Training finished')} big={`${pct}%`} sub={bad ? tr('The words with mistakes are at the top of the list.') : undefined} set={set} marks={over} onAgain={again} onExit={onExit} />;
+    return <Over title={pct === 100 ? tr('Not a single mistake') : tr('Training finished')} big={`${pct}%`} lesson={!!onFinish} sub={bad ? onFinish ? tr('The words with mistakes are now in “My words”.') : tr('The words with mistakes are at the top of the list.') : undefined} set={set} marks={over} onAgain={again} onExit={onExit} />;
   }
-  const next = (list = steps) => { setSteps(list); window.scrollTo(0, 0); if (i + 1 >= list.length) { save(true); setOver({ ...marks.current }); } else setI(i + 1); };
+  const next = (list = steps) => { setSteps(list); window.scrollTo(0, 0); if (i + 1 >= list.length) { save(true); setOver({ ...marks.current }); onFinish?.({ ...marks.current }); } else setI(i + 1); };
   const s = steps[i];
   return (
     <>

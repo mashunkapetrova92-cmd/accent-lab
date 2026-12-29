@@ -1,25 +1,17 @@
 import { useMemo } from 'react';
 import Icon from '../components/Icon';
+import { SECTIONS, Sign, type SectionId } from '../components/Section';
+import { soundDone, useCourse } from '../lib/course';
 import { Loading } from '../components/ui';
 import { loadLibrary, loadSounds } from '../data/load';
 import { PH_NODE } from '../assess/feedback';
-import { GRAMMAR_PASS, dayKey, useAsync, useStore } from '../lib/store';
+import { GRAMMAR_PASS, dayStreak, useAsync, useStore } from '../lib/store';
 import { loadGrammarIndex } from '../lib/grammar';
-import { go } from '../router';
+import { back, go } from '../router';
 import { LEVELS, type SoundNode } from '../data/types';
-import { LOCALE, topicName, tr, trx } from '../i18n';
+import { LOCALE, tr } from '../i18n';
 
 const fmtDur = (s: number) => s < 60 ? tr('{0}s', s) : s < 3600 ? tr('{0} min', Math.round(s / 60)) : tr('{0} h {1} min', Math.floor(s / 3600), Math.round((s % 3600) / 60));
-function streak(act: Record<string, number>): number {
-  let n = 0; const d = new Date();
-  if (!act[dayKey()]) d.setDate(d.getDate() - 1);
-  for (;;) {
-    const k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-    if ((act[k] || 0) >= 60) { n++; d.setDate(d.getDate() - 1); } else break;
-  }
-  return n;
-}
-
 export default function Progress() {
   const { data: sounds } = useAsync(loadSounds, []);
   const { data: lib } = useAsync(loadLibrary, []);
@@ -78,27 +70,47 @@ export default function Progress() {
     return out.slice(0, 6);
   }, [st.phonemes, st.patterns]);
 
-  const nextNode = nodes.find((n, i) => !st.sounds[n.id]?.mastered && (i === 0 || st.sounds[nodes[i - 1].id]?.mastered));
-  const unread = lib?.find(s => !st.reading.some(r => r.story === s.id));
   const attention = nodes.filter(n => { const p = st.sounds[n.id]; return p && !p.mastered && (p.testLast !== undefined || (p.listenBest ?? 100) < 80); });
 
-  if (!sounds) return <div className="screen"><div className="topbar"><h1>{tr('My progress')}</h1></div><Loading /></div>;
-  const empty = !st.points.length && !Object.keys(st.activity).length;
+  const c = useCourse();
+  const head = <div className="lesson-head"><button className="icon-btn" onClick={() => back('/home')} aria-label={tr('Back')}><Icon name="back" /></button><div className="grow"><h1>{tr('My progress')}</h1></div></div>;
+  if (!sounds) return <div className="screen">{head}<Loading /></div>;
+  const known = Object.keys(st.known).length, rules = Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length;
+  const empty = !st.points.length && !known && !rules && !c.finished?.();
   const maxY = 100, W = 320, H = 130;
+  if (empty) return <div className="screen">{head}<div className="card stack center" style={{ padding: 28 }}><h2 style={{ fontSize: 24 }}>{tr('Your results will appear here')}</h2><p className="lead">{tr('Finish the first lesson, and you’ll see how you grow.')}</p><button className="btn primary block" onClick={() => go('/home')}>{tr('Go to the lesson')}</button></div></div>;
+  const rows: Record<SectionId, [number, number]> = { sounds: [nodes.filter(n => soundDone(st.sounds[n.id])).length, nodes.length], words: [known, 9658], grammar: [rules, gidx ? Object.values(gidx).flat().length : 161], reading: [stats.texts, lib?.length ?? 500] };
+  const work = insights.length > 0 || weak.length > 0 || attention.length > 0;
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>{tr('My progress')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      {empty && <div className="notice info" style={{ marginBottom: 12 }}>{tr('Your statistics will appear here after your first lesson or reading. Everything shown is calculated from your own recordings and answers.')}</div>}
+      {head}
+      <div className="pr-top">
+        <div><b>{dayStreak(st.activity)}</b><span>{tr('days in a row')}</span></div>
+        <div><b>{c.finished?.() ?? 0}</b><span>{tr('lessons')}</span></div>
+        <div><b>{fmtDur(stats.time)}</b><span>{tr('of practice')}</span></div>
+      </div>
+      <h2 className="section-title">{tr('By section')}</h2>
+      <div className="g-list">
+        {SECTIONS.map(x => <button key={x.id} className={`g-row sec c-${x.id}`} onClick={() => go(`/${x.id}`)}><Sign id={x.id} /><span className="grow"><b>{x.name}</b><span className="pr-bar"><i style={{ width: `${rows[x.id][0] / rows[x.id][1] * 100}%` }} /></span></span><span className="pr-n">{rows[x.id][0].toLocaleString(LOCALE)} <small>/ {rows[x.id][1].toLocaleString(LOCALE)}</small></span></button>)}
+      </div>
+
+      {work && <><h2 className="section-title">{tr('What to work on')}</h2>
+      <div className="card">
+        {insights.map((x, i) => <div key={i} className="list-row"><span className="grow">{x.text}</span>{x.to && byId[x.to] && <button className="btn small" onClick={() => go(`/sounds/${x.to}`)}>{tr('Practice')}</button>}</div>)}
+        {weak.length ? weak.map(w => byId[w.id] && <SoundRow key={w.id} n={byId[w.id]} right={<span className={`pill ${w.score >= 80 ? 'warn' : 'bad'}`}>{w.score}</span>} sub={w.src === 'measured' ? tr('Measured in {0} sounds', w.n) : tr('Average of your practice scores')} />)
+          : attention.map(n => <SoundRow key={n.id} n={n} sub={tr('Test not passed yet')} right={<Icon name="next" size={18} />} />)}
+      </div></>}
+
+      {improved.length > 0 && <>
+        <h2 className="section-title">{tr('Most improved')}</h2>
+        <div className="card">{improved.map(x => <SoundRow key={x.id} n={byId[x.id]} sub={tr('Listening and test scores')} right={<span className="pill good">+{x.gain}</span>} />)}</div>
+      </>}
+
+      <details className="fold" style={{ marginTop: 18 }}><summary>{tr('Detailed statistics')}</summary>
       <div className="stat-grid">
-        <div className="stat"><div className="k">{tr('Learning time')}</div><div className="v">{fmtDur(stats.time)}</div></div>
-        <div className="stat"><div className="k">{tr('Current streak')}</div><div className="v">{streak(st.activity)} <small>{tr('days', streak(st.activity))}</small></div></div>
-        <div className="stat"><div className="k">{tr('Sounds mastered')}</div><div className="v">{stats.mastered} <small>/ {nodes.length}</small></div></div>
-        <div className="stat"><div className="k">{tr('Remaining')}</div><div className="v">{nodes.length - stats.mastered}</div></div>
         <div className="stat"><div className="k">{tr('Average score')}</div><div className="v">{stats.avg ?? '–'}{stats.avg !== null && <small> /100</small>}</div></div>
-        <div className="stat"><div className="k">{tr('Texts read aloud')}</div><div className="v">{stats.texts} <small>/ {lib?.length ?? 500}</small></div></div>
-        <div className="stat"><div className="k">{tr('Grammar rules mastered')}</div><div className="v">{Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length} <small>/ {gidx ? Object.values(gidx).flat().length : 161}</small></div></div>
-        <div className="stat"><div className="k">{tr('Words known')}</div><div className="v">{Object.keys(st.known).length.toLocaleString(LOCALE)}</div></div>
+        <div className="stat"><div className="k">{tr('Sounds mastered')}</div><div className="v">{stats.mastered} <small>/ {nodes.length}</small></div></div>
       </div>
       {lib && stats.texts > 0 && (
         <div className="level-progress" aria-label={tr('Texts read by level')}>
@@ -109,7 +121,6 @@ export default function Progress() {
           })}
         </div>
       )}
-
       <h2 className="section-title">{tr('Score history')}</h2>
       <div className="card chart">
         {stats.series.length < 2 ? <p className="muted small">{tr('Practice on at least two days to see your trend.')}</p> : (
@@ -130,31 +141,7 @@ export default function Progress() {
         <div className="stat"><div className="k">{tr('Average reading score')}</div><div className="v">{stats.readAvg ?? '–'}</div></div>
       </div>
 
-      <h2 className="section-title">{tr('Recurring problems')}</h2>
-      <div className="card">
-        {insights.length ? insights.map((x, i) => (
-          <div key={i} className="list-row"><span className="grow">{x.text}</span>{x.to && byId[x.to] && <button className="btn small" onClick={() => go(`/sounds/${x.to}`)}>{tr('Practice')}</button>}</div>
-        )) : <p className="muted small">{trx('No recurring pattern yet. Patterns appear after enough recordings{0}.', st.settings.engine !== 'azure' ? tr('; sound-level patterns need Azure assessment (Settings)') : '')}</p>}
-      </div>
-
-      <h2 className="section-title">{tr('Sounds that need attention')}</h2>
-      <div className="card">
-        {weak.length ? weak.map(w => byId[w.id] && <SoundRow key={w.id} n={byId[w.id]} right={<span className={`pill ${w.score >= 80 ? 'warn' : 'bad'}`}>{w.score}</span>} sub={w.src === 'measured' ? tr('Measured in {0} sounds', w.n) : tr('Average of your practice scores')} />)
-          : attention.length ? attention.map(n => <SoundRow key={n.id} n={n} sub={tr('Test not passed yet')} right={<Icon name="next" size={18} />} />)
-          : <p className="muted small">{tr('Nothing flagged yet.')}</p>}
-      </div>
-
-      {improved.length > 0 && <>
-        <h2 className="section-title">{tr('Most improved')}</h2>
-        <div className="card">{improved.map(x => <SoundRow key={x.id} n={byId[x.id]} sub={tr('Listening and test scores')} right={<span className="pill good">+{x.gain}</span>} />)}</div>
-      </>}
-
-      <h2 className="section-title">{tr('Recommended next')}</h2>
-      <div className="stack">
-        {nextNode && <button className="lib-card" onClick={() => go(`/sounds/${nextNode.id}`)}><div className="lib-meta">{tr('Next sound')}</div><h3>{trx('{0} as in {1}', <span className="ipa">/{nextNode.symbol}/</span>, nextNode.key)}</h3></button>}
-        {weak[0] && byId[weak[0].id] && <button className="lib-card" onClick={() => go(`/sounds/${weak[0].id}`)}><div className="lib-meta">{tr('Review')}</div><h3>{trx('Revisit {0} — your weakest sound', <span className="ipa">{weak[0].label}</span>)}</h3></button>}
-        {unread && <button className="lib-card" onClick={() => go(`/reading/${unread.id}`)}><div className="lib-meta">{topicName(unread.topic)}</div><h3>{trx('Read “{0}”', unread.title)}</h3></button>}
-      </div>
+      </details>
     </div>
   );
 }

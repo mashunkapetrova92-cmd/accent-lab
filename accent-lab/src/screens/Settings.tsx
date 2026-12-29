@@ -9,6 +9,7 @@ import { engineLabel } from '../assess';
 import { loadLibrary, url } from '../data/load';
 import { LEVELS, type Level } from '../data/types';
 import { back } from '../router';
+import { LevelButton } from './course';
 import { ACCOUNTS_ON, deleteAccount, errorText, fmtDate, removeDevice, signOut, useAccount } from '../lib/account';
 import { LANG, setLang, tr, trx } from '../i18n';
 
@@ -67,7 +68,7 @@ export default function Settings() {
 
   return (
     <div className="screen">
-      <div className="topbar"><button className="icon-btn" onClick={() => back('/sounds')} aria-label={tr('Back')}><Icon name="back" /></button><div className="title-sm">{tr('Settings')}</div></div>
+      <div className="topbar"><button className="icon-btn" onClick={() => back('/home')} aria-label={tr('Back')}><Icon name="back" /></button><div className="title-sm">{tr('Settings')}</div></div>
 
       <h2 className="section-title" style={{ marginTop: 6 }}>{LANG === 'ru' ? 'Язык' : 'Language'}</h2>
       <div className="card stack">
@@ -78,9 +79,57 @@ export default function Settings() {
         <p className="small muted">{tr('Menus and explanations change language. Texts, examples and exercises stay in English.')}</p>
       </div>
 
+      <h2 className="section-title">{tr('My level')}</h2>
+      <div className="card row"><span className="grow small muted">{tr('Lessons and sections open on this level.')}</span><LevelButton /></div>
+
       {ACCOUNTS_ON && <Account />}
 
-      <h2 className="section-title" style={{ marginTop: 6 }}>{tr('Speech checking')}</h2>
+      <h2 className="section-title">{tr('Listening')}</h2>
+      <div className="card stack">
+        <label className="row" style={{ cursor: 'pointer' }}>
+          <span className="grow"><b>{tr('Several voices in listening drills')}</b><br /><span className="small muted">{tr('High-variability training: drills use several American voices, including a real speaker, so you learn the sound, not one speaker.')}</span></span>
+          <input type="checkbox" checked={s.hvpt} onChange={e => setSettings({ hvpt: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
+        </label>
+        <label className="row" style={{ cursor: 'pointer' }}>
+          <span className="grow"><b>{tr('Read texts slowly')}</b><br /><span className="small muted">{tr('Texts play from a slower recording by the same voice (natural, not sped down).')}</span></span>
+          <input type="checkbox" checked={s.slowReading} onChange={e => setSettings({ slowReading: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
+        </label>
+      </div>
+
+      <h2 className="section-title">{tr('Install on your phone')}</h2>
+      <div className="card small stack">
+        {standalone ? <p>{tr('The app is installed and running from your Home Screen. Recording works here with automatic or on-device checking.')}</p> : (
+          <>
+            <p>{trx('{0} tap {1} → {2} → {3}.', <b>{tr('iPhone (Safari):')}</b>, <b>{tr('Share')}</b>, <b>{tr('Add to Home Screen')}</b>, <b>{tr('Add')}</b>)}</p>
+            <p>{trx('{0} tap {1} → {2} or {3}.', <b>{tr('Android (Chrome):')}</b>, <b>⋮</b>, <b>{tr('Add to Home screen')}</b>, <b>{tr('Install app')}</b>)}</p>
+            <p>{tr('Open the app from its icon and allow the microphone when asked.')}</p>
+          </>
+        )}
+      </div>
+
+      <h2 className="section-title">{tr('Offline use')}</h2>
+      <div className="card stack">
+        <p className="small">{tr('Lessons you open are saved automatically. You can also save recordings in advance.')}</p>
+        <div className="row" style={{ flexWrap: 'wrap' }}>
+          <button className="btn" onClick={() => download('sounds')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{trx('Sounds course{0}', files ? ` · ${mb('sounds')} MB` : '')}</button>
+        </div>
+        <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
+          <div className="seg small" role="group" aria-label={tr('Level to save')}>{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>
+          <button className="btn" onClick={() => download('texts')} disabled={!Object.keys(levelOf).length || (!!dl && !dl.err && dl.done < dl.total)}><Icon name="download" /> {trx('{0} texts{1}', dlLevel, files && Object.keys(levelOf).length ? ` · ${mb('texts')} MB` : '')}</button>
+        </div>
+        {dl && (dl.err ? <div className="notice bad">{dl.err}</div> : <div><div className="bar"><i style={{ width: `${dl.total ? dl.done / dl.total * 100 : 0}%` }} /></div><div className="small muted" style={{ marginTop: 6 }}>{trx('{0} of {1} files{2}', dl.done, dl.total, dl.done >= dl.total ? ' ' + tr('— saved') : '')}</div></div>)}
+      </div>
+
+      <h2 className="section-title">{tr('Data')}</h2>
+      <div className="card stack">
+        <p className="small muted">{tr('Progress, scores and settings are stored only on this device.')}</p>
+        <button className="btn" style={confirm ? { background: 'var(--bad)', color: '#fff', boxShadow: 'none' } : undefined}
+          onClick={async () => { if (!confirm) { setConfirm(true); setTimeout(() => setConfirm(false), 4000); return; } await resetAll(); setConfirm(false); }}>
+          {confirm ? tr('Tap again to erase all progress') : tr('Reset all progress')}
+        </button>
+      </div>
+
+      <details className="fold" style={{ marginTop: 24 }}><summary>{tr('Speech checking')}<small>{tr('For experienced users')}</small></summary>
       <div className="stack" role="radiogroup" aria-label={tr('Speech checking')}>
         {ENGINES.map(e => (
           <button key={e.id} className="radio" role="radio" aria-checked={s.engine === e.id} onClick={() => setSettings({ engine: e.id })}>
@@ -132,60 +181,14 @@ export default function Settings() {
             {s.engine === 'azure' && !s.azureEndpoint && <div className="notice">{tr('Until a working address is saved, recordings are checked on this device.')}</div>}
           </div>
         )}
-      </div>
-
-      <h2 className="section-title">{tr('Listening')}</h2>
-      <div className="card stack">
-        <label className="row" style={{ cursor: 'pointer' }}>
-          <span className="grow"><b>{tr('Several voices in listening drills')}</b><br /><span className="small muted">{tr('High-variability training: drills use several American voices, including a real speaker, so you learn the sound, not one speaker.')}</span></span>
-          <input type="checkbox" checked={s.hvpt} onChange={e => setSettings({ hvpt: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
-        </label>
-        <label className="row" style={{ cursor: 'pointer' }}>
-          <span className="grow"><b>{tr('Read texts slowly')}</b><br /><span className="small muted">{tr('Texts play from a slower recording by the same voice (natural, not sped down).')}</span></span>
-          <input type="checkbox" checked={s.slowReading} onChange={e => setSettings({ slowReading: e.target.checked })} style={{ width: 24, height: 24, accentColor: 'var(--accent)' }} />
-        </label>
-      </div>
-
-      <h2 className="section-title">{tr('Offline use')}</h2>
-      <div className="card stack">
-        <p className="small">{tr('Lessons you open are saved automatically. You can also save recordings in advance.')}</p>
-        <div className="row" style={{ flexWrap: 'wrap' }}>
-          <button className="btn" onClick={() => download('sounds')} disabled={!!dl && !dl.err && dl.done < dl.total}><Icon name="download" />{' '}{trx('Sounds course{0}', files ? ` · ${mb('sounds')} MB` : '')}</button>
-        </div>
-        <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
-          <div className="seg small" role="group" aria-label={tr('Level to save')}>{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>
-          <button className="btn" onClick={() => download('texts')} disabled={!Object.keys(levelOf).length || (!!dl && !dl.err && dl.done < dl.total)}><Icon name="download" /> {trx('{0} texts{1}', dlLevel, files && Object.keys(levelOf).length ? ` · ${mb('texts')} MB` : '')}</button>
-        </div>
-        {dl && (dl.err ? <div className="notice bad">{dl.err}</div> : <div><div className="bar"><i style={{ width: `${dl.total ? dl.done / dl.total * 100 : 0}%` }} /></div><div className="small muted" style={{ marginTop: 6 }}>{trx('{0} of {1} files{2}', dl.done, dl.total, dl.done >= dl.total ? ' ' + tr('— saved') : '')}</div></div>)}
-      </div>
-
-      <h2 className="section-title">{tr('Install on your phone')}</h2>
-      <div className="card small stack">
-        {standalone ? <p>{tr('The app is installed and running from your Home Screen. Recording works here with automatic or on-device checking.')}</p> : (
-          <>
-            <p>{trx('{0} tap {1} → {2} → {3}.', <b>{tr('iPhone (Safari):')}</b>, <b>{tr('Share')}</b>, <b>{tr('Add to Home Screen')}</b>, <b>{tr('Add')}</b>)}</p>
-            <p>{trx('{0} tap {1} → {2} or {3}.', <b>{tr('Android (Chrome):')}</b>, <b>⋮</b>, <b>{tr('Add to Home screen')}</b>, <b>{tr('Install app')}</b>)}</p>
-            <p>{tr('Open the app from its icon and allow the microphone when asked.')}</p>
-          </>
-        )}
-      </div>
-
-      <h2 className="section-title">{tr('Data')}</h2>
-      <div className="card stack">
-        <p className="small muted">{tr('Progress, scores and settings are stored only on this device.')}</p>
-        <button className="btn" style={confirm ? { background: 'var(--bad)', color: '#fff', boxShadow: 'none' } : undefined}
-          onClick={async () => { if (!confirm) { setConfirm(true); setTimeout(() => setConfirm(false), 4000); return; } await resetAll(); setConfirm(false); }}>
-          {confirm ? tr('Tap again to erase all progress') : tr('Reset all progress')}
-        </button>
-      </div>
-
-      <h2 className="section-title">{tr('About')}</h2>
+      </div></details>
+      <details className="fold"><summary>{tr('About')}</summary>
       <div className="card small muted stack">
         <p>{trx('Target accent: General American. Model audio is synthesized with Microsoft neural voices: Ava for texts and sentences, the English-only Ava voice for single words, with Andrew and Aria in listening drills. Recordings of a real American speaker (Wikimedia Commons, CC BY-SA; trimmed and volume-matched) are added for many single words: {0}. Every model word was checked automatically for clarity. Transcriptions come from the CMU Pronouncing Dictionary with flapping and weak forms applied, and were checked by hand where the dictionary is missing or ambiguous.', <a href="credits.html" target="_blank" rel="noopener">{tr('credits')}</a>)}</p>
         <p>{tr('The on-device checker is Whisper base.en (OpenAI, MIT license), run with Transformers.js and ONNX Runtime. The sound-by-sound check uses wav2vec2-ljspeech-gruut (Bookbot, Apache 2.0).')}</p>
         <p>{tr('Scores labeled “Measured” come directly from the checker. “Estimated” values are derived from other measurements. “Not measured” means the current checker cannot assess that feature reliably.')}</p>
         <p>{trx('Version {0}', __BUILD__)}</p>
-      </div>
+      </div></details>
     </div>
   );
 }

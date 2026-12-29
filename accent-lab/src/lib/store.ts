@@ -2,6 +2,7 @@
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import * as db from './db';
 import type { Assessment, EngineId } from '../assess/types';
+import type { Level } from '../data/types';
 import { tr } from '../i18n';
 
 export type StageId = 'learn' | 'words' | 'listen' | 'say' | 'sentences' | 'test';
@@ -30,6 +31,10 @@ export interface PhonemeStat { n: number; sum: number; conf: Record<string, numb
 export type EnginePref = 'auto' | EngineId;
 export interface Settings { engine: EnginePref; azureEndpoint: string; slowReading: boolean; hvpt: boolean; soundCheck?: boolean; v?: number }
 
+/** the course: chosen level, the sound given to each started lesson, steps finished or skipped by hand */
+export type StepId = 's' | 'w' | 'g' | 'r';
+export interface Plan { level?: Level; sounds: Record<string, string>; done: Record<string, Partial<Record<StepId, 'done' | 'skip'>>> }
+
 interface State {
   ready: boolean;
   sounds: Record<string, SoundProgress>;
@@ -43,14 +48,16 @@ interface State {
   grammar: Record<string, GrammarProgress>;
   gmiss: string[]; // grammar questions answered wrong, newest last
   gbest: Record<string, number>; // best results of the grammar games
+  plan: Plan;
   settings: Settings;
 }
 
 const DEFAULT_SETTINGS: Settings = { engine: 'auto', azureEndpoint: '', slowReading: false, hvpt: true };
-let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, settings: DEFAULT_SETTINGS };
+const EMPTY_PLAN: Plan = { sounds: {}, done: {} };
+let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
 const subs = new Set<() => void>();
 const emit = () => subs.forEach(f => f());
-const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'grammar', 'gmiss', 'gbest', 'settings'] as const;
+const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'grammar', 'gmiss', 'gbest', 'plan', 'settings'] as const;
 
 export async function init() {
   const vals = await Promise.all(KEYS.map(k => db.get<unknown>(k)));
@@ -240,12 +247,27 @@ export function graduateWords(ks: string[]) {
   update('vset', set); update('known', known);
 }
 
+// ---------- course ----------
+/** the level of the course; every section opens on it too */
+export function setCourseLevel(l: Level) {
+  update('plan', { ...state.plan, level: l });
+  try { for (const k of ['level', 'vlevel', 'glevel']) localStorage.setItem('accentlab.' + k, l); } catch { /* ignore */ }
+}
+export function giveSound(lesson: string, sound: string) {
+  if (!state.plan.sounds[lesson]) update('plan', { ...state.plan, sounds: { ...state.plan.sounds, [lesson]: sound } });
+}
+export function markStep(lesson: string, step: StepId, v: 'done' | 'skip' | null) {
+  const cur = { ...state.plan.done[lesson] };
+  if (v) cur[step] = v; else delete cur[step];
+  update('plan', { ...state.plan, done: { ...state.plan.done, [lesson]: cur } });
+}
+
 // ---------- settings ----------
 export function setSettings(p: Partial<Settings>) { update('settings', { ...state.settings, ...p }); }
 
 export async function resetAll() {
   await db.clearAll();
-  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, settings: state.settings };
+  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, plan: EMPTY_PLAN, settings: state.settings };
   emit();
   db.set('settings', state.settings);
 }
@@ -263,3 +285,14 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): { data?: T; 
 }
 
 export const dayKey = today;
+
+/** days in a row with at least a minute of study */
+export function dayStreak(act: Record<string, number>): number {
+  let n = 0; const d = new Date();
+  if (!act[today()]) d.setDate(d.getDate() - 1);
+  for (;;) {
+    const k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    if ((act[k] || 0) >= 60) { n++; d.setDate(d.getDate() - 1); } else break;
+  }
+  return n;
+}

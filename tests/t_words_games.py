@@ -19,7 +19,7 @@ with sync_playwright() as pw:
         t=p.inner_text('#root'); x=re.findall(r'\{\d.*?\}|undefined|NaN',t); 
         if x: print('BROKEN',name,x)
         if LANG=='en' and re.search('[а-яё]',t,re.I): print('CYR',name)
-    p.goto(U+'#/words'); p.wait_for_selector('.vw-card'); p.wait_for_timeout(300); shot('1list'); over('list')
+    p.goto(U+'#/words'); p.wait_for_selector('.hero'); p.locator('.seg.two button').nth(1).click(); p.wait_for_selector('.vw-card'); p.wait_for_timeout(300); shot('1list'); over('list')
     # list: 2 don't know, 1 know
     p.locator('.vw-card .dont').nth(1).click(); p.locator('.vw-card .know').nth(2).click(); p.wait_for_timeout(200)
     p.locator('.vw-card').nth(1).scroll_into_view_if_needed(); p.mouse.wheel(0,300); p.wait_for_timeout(200); shot('2marked'); over('marked')
@@ -30,8 +30,8 @@ with sync_playwright() as pw:
     k=0
     while p.locator('.g-judge .dont').count(): p.click('.g-judge .dont' if k%4 else '.g-judge .yes'); k+=1; p.wait_for_timeout(40)
     p.wait_for_timeout(200); shot('5ready'); print('count',p.inner_text('.vs-count'))
-    p.goto(U+'#/words'); p.wait_for_selector('.vw-card'); p.locator('.vw-card .dont[aria-pressed=false]').nth(5).click(); p.wait_for_timeout(300); shot('6full'); p.locator('.sheet .btn').nth(1).click()
-    p.reload(); p.goto(U+'#/words/practice'); p.wait_for_selector('.vs-train'); p.wait_for_timeout(200); shot('7menu'); over('menu')
+    p.goto(U+'#/words'); p.wait_for_selector('.hero'); p.locator('.seg.two button').nth(1).click(); p.wait_for_selector('.vw-card'); p.locator('.vw-card .dont[aria-pressed=false]').nth(5).click(); p.wait_for_timeout(300); shot('6full'); p.locator('.sheet .btn').nth(1).click()
+    p.goto(U+'#/words'); p.reload(); p.wait_for_selector('.vs-train'); p.wait_for_timeout(200); shot('7menu'); over('menu')
     p.evaluate("scrollTo(0,9999)"); p.wait_for_timeout(100); shot('8menu2')
     mine=p.locator('.vs-line b').all_inner_texts(); set_=[x for x in words if x['w'] in mine and (full(x)) in p.locator('.vs-line .grow span').all_inner_texts()]
     byw={x['w']:x for x in set_}; print(len(mine),'set',len(set_),mine)
@@ -103,7 +103,7 @@ with sync_playwright() as pw:
         else: p.wait_for_timeout(300)
         if p.locator('.vs-drop.no').count() and 'rainno' not in seen: seen.add('rainno'); shot('rainno'); over('rainno')
     p.wait_for_timeout(400); print('rain',p.inner_text('.g-title.words').replace('\n',' | '))
-    p.goto(U+'#/words/practice'); p.wait_for_selector('.vs-line'); p.wait_for_timeout(200); shot('menuend'); print('learned banner',p.locator('.vs-learned').count(), p.locator('.vs-learned').inner_text().replace('\n',' | ') if p.locator('.vs-learned').count() else '')
+    p.goto(U+'#/words'); p.wait_for_selector('.vs-line'); p.wait_for_timeout(200); shot('menuend'); print('learned banner',p.locator('.vs-learned').count(), p.locator('.vs-learned').inner_text().replace('\n',' | ') if p.locator('.vs-learned').count() else '')
     if p.locator('.vs-learned').count():
-        p.click('.vs-learned .btn'); p.wait_for_timeout(200); print('after move',p.inner_text('.vs-count')); p.reload(); p.wait_for_timeout(700); print('after reload',p.inner_text('.vs-count'))
+        p.click('.vs-learned .btn'); p.wait_for_timeout(200); print('after move',p.locator('.vs-count').count(),p.locator('.how').count()); p.reload(); p.wait_for_timeout(700); print('after reload',p.locator('.vs-count').count(),p.inner_text('.hero-meter'))
     print('errors',errs); b.close()

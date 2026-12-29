@@ -1,76 +1,39 @@
-import { useMemo } from 'react';
 import Icon from '../components/Icon';
-import { loadLibrary, loadSounds } from '../data/load';
-import { useAsync, useStore } from '../lib/store';
+import { SECTIONS, Sign } from '../components/Section';
+import { ErrorBox, Loading } from '../components/ui';
+import { LEVELS } from '../data/types';
+import { useCourse } from '../lib/course';
+import { dayStreak, setCourseLevel, useStore } from '../lib/store';
 import { go } from '../router';
-import { nodeState } from './SoundMap';
+import { FirstLevel, LessonCard, LevelButton } from './course';
 import { tr, trx } from '../i18n';
 
-// The hub after the welcome screen: six sections on one screen, no scrolling.
-// Each tile's picture is set in type: a real piece of what the section teaches.
-
-interface Section { id: string; title: string; glyph: string; text: string; href?: string }
-
-const SECTIONS: Section[] = [
-  { id: 'phonetics', title: tr('Phonetics'), glyph: 'æ', text: tr('Every American sound, step by step'), href: '/sounds' },
-  { id: 'reading', title: tr('Reading'), glyph: 'Aa', text: tr('Read aloud, get feedback'), href: '/reading' },
-  { id: 'words', title: tr('New words'), glyph: 'abc', text: tr('Learn ten at a time'), href: '/words' },
-  { id: 'grammar', title: tr('Grammar'), glyph: 'a/an', text: tr('Rules, practice and games'), href: '/grammar' },
-  { id: 'phrasal', title: tr('Phrasal verbs'), glyph: 'up', text: tr('Give up, find out, look after') },
-  { id: 'irregular', title: tr('Irregular verbs'), glyph: 'went', text: tr('go, went, gone and the rest') },
-];
-
+/** Home answers one question: what do I do now? The lesson comes first, the sections after it. */
 export default function Home() {
-  const sounds = useStore(s => s.sounds);
-  const points = useStore(s => s.points);
-  const sd = useAsync(loadSounds, []).data;
-  const lib = useAsync(loadLibrary, []).data;
-  const nodes = useMemo(() => sd?.nodes || [], [sd]);
-
-  // "pick up where you left off": the most recent thing practiced
-  const resume = useMemo(() => {
-    const last = points[points.length - 1];
-    if (last?.kind === 'reading' && lib) {
-      const s = lib.find(x => x.id === last.ref);
-      if (s) return { label: tr('Continue reading'), name: s.title, href: `/reading/${s.id}` };
-    }
-    const i = nodes.findIndex((_, k) => nodeState(nodes, sounds, k) === 'open');
-    if (last && i >= 0) return { label: tr('Next sound'), name: tr('/{0}/ as in {1}', nodes[i].symbol, nodes[i].key), href: `/sounds/${nodes[i].id}` };
-    return null;
-  }, [points, lib, nodes, sounds]);
-
+  const level = useStore(s => s.plan.level), activity = useStore(s => s.activity);
+  const c = useCourse();
+  if (!level) return <FirstLevel />;
+  const list = c.list?.(level) || [], lesson = list.find(x => !x.finished), days = dayStreak(activity), n = c.finished?.() || 0;
+  const up = LEVELS[LEVELS.indexOf(level) + 1];
   return (
     <div className="screen home">
       <div className="topbar">
         <div className="home-brand">{trx('{0}Foxaloud', <span className="home-dot" aria-hidden="true">æ</span>)}</div>
+        <LevelButton />
         <button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button>
       </div>
-      <h1 className="home-title">{tr('What shall we practice today?')}</h1>
+      {c.error && <ErrorBox text={c.error} onRetry={() => location.reload()} />}
+      {!c.data && !c.error && <Loading lines={2} />}
+      {lesson && <LessonCard lesson={lesson} total={list.length} />}
+      {c.data && !lesson && <section className="ls"><h2>{tr('You’ve finished level {0}', level)}</h2>{up && <button className="ls-go" onClick={() => setCourseLevel(up)}>{tr('Go to level {0}', up)}<Icon name="play" /></button>}</section>}
+      <button className="home-link" onClick={() => go('/course')}><span className="grow">{tr('All lessons')}</span>{n > 0 && <span className="muted">{tr('finished: {0}', n)}</span>}<Icon name="next" /></button>
+      <button className="home-link" onClick={() => go('/progress')}><span className="grow">{tr('My progress')}</span>{days > 0 && <span className="muted">{tr('days in a row: {0}', days)}</span>}<Icon name="next" /></button>
 
-      {resume && (
-        <button className="home-resume" onClick={() => go(resume.href)}>
-          <span className="home-resume-go" aria-hidden="true"><Icon name="play" /></span>
-          <span className="home-resume-label">{resume.label}</span>
-          <span className="home-resume-name">{resume.name}</span>
-        </button>
-      )}
-
-      <div className="home-grid">
-        {SECTIONS.map(s => {
-          const soon = !s.href;
-          return (
-            <button key={s.id} className={`home-tile t-${s.id}${soon ? ' soon' : ''}`}
-              aria-disabled={soon || undefined} aria-label={soon ? tr('{0}, coming soon', s.title) : s.title}
-              onClick={() => { if (s.href) go(s.href); }}>
-              <span className="home-tile-glyph" aria-hidden="true">{s.glyph}</span>
-              <span className="home-tile-body">
-                <span className="home-tile-title">{s.title}</span>
-                <span className="home-tile-text">{soon ? tr('Coming soon') : s.text}</span>
-              </span>
-            </button>
-          );
-        })}
+      <h2 className="section-title">{tr('Practice one thing')}</h2>
+      <div className="g-list">
+        {SECTIONS.map(s => <button key={s.id} className="g-row sec" onClick={() => go(`/${s.id}`)}><Sign id={s.id} /><span className="grow"><b>{s.name}</b><span className="g-row-k">{s.text}</span></span><Icon name="next" /></button>)}
       </div>
+      <p className="home-soon">{tr('Coming soon: phrasal verbs and irregular verbs')}</p>
     </div>
   );
 }

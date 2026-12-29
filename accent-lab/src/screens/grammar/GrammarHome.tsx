@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import Icon from '../../components/Icon';
+import { SectionHero } from '../../components/Section';
+import { LevelTabs } from '../course';
 import { ErrorBox, Loading } from '../../components/ui';
-import { LEVEL_NAME } from '../../data/types';
 import { GLEVELS, choicesOf, claims, findItem, levelOf, loadGrammar, loadGrammarIndex, type GLevel, type Item, type Topic } from '../../lib/grammar';
 import { GRAMMAR_PASS, getState, useAsync, useStore } from '../../lib/store';
 import { shuffle } from '../../lib/text';
@@ -25,21 +26,21 @@ export default function GrammarHome() {
     topics.forEach(t => m.set(t.g, [...(m.get(t.g) || []), t]));
     return [...m];
   }, [topics]);
-  const nextId = topics.find(t => !done(t.id))?.id;
+  const next = topics.find(t => !done(t.id)), nextId = next?.id;
+  const [games, setGames] = useState(false);
   const n = topics.filter(t => done(t.id)).length;
   const money = best[`ladder:${level}`];
 
   return (
     <div className="screen">
-      <div className="topbar"><h1>{tr('Grammar')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      <div className="level-tabs g-levels" role="tablist" aria-label={tr('Level')}>
-        {GLEVELS.map(L => <button key={L} role="tab" aria-selected={L === level} onClick={() => setLevel(L)}><b>{L}</b><span>{idx ? `${idx[L].filter(t => done(t.id)).length}/${idx[L].length}` : ''}</span></button>)}
-      </div>
+      <SectionHero id="grammar" meter={{ n, of: topics.length || 1, label: tr('{0} of {1} rules, level {2}', n, topics.length, level) }}
+        next={next && { label: g[next.id] ? tr('Continue') : n ? tr('Next rule') : tr('Start with this rule'), name: next.t, onClick: () => go(`/grammar/${next.id}`) }} />
+      <LevelTabs value={level} onPick={setLevel} />
+      <div className="seg two" role="group" aria-label={tr('Grammar')}><button aria-pressed={!games} onClick={() => setGames(false)}>{tr('Rules')}</button><button aria-pressed={games} onClick={() => setGames(true)}>{tr('[tab]Games')}{miss.length > 0 && <small>{miss.length}</small>}</button></div>
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}
       {!idx && !error && <Loading lines={4} />}
       {idx && <>
-        <div className="vw-level"><div className="level-name" style={{ margin: 0 }}>{LEVEL_NAME[level]}</div><div className="vw-meter g-meter" aria-label={tr('{0} of {1} rules mastered', n, topics.length)}><i style={{ width: `${n / topics.length * 100}%` }} /></div></div>
-
+        {games && <>
         <button className="g-ladder-tile" onClick={() => go(`/grammar/game/ladder/${level}`)}>
           <span className="g-rungs" aria-hidden="true">{Array.from({ length: 12 }, (_, k) => <i key={k} className={k === 3 || k === 7 ? 'safe' : ''} />)}</span>
           <b>{tr('The Ladder')}</b>
@@ -51,7 +52,8 @@ export default function GrammarHome() {
         </div>
         {miss.length > 0 && <button className="g-review" onClick={() => go('/grammar/game/mistakes/all')}><Icon name="replay" /><span className="grow"><b>{tr('Review my mistakes')}</b></span><span className="pill bad">{miss.length}</span></button>}
 
-        {groups.map(([name, ts]) => (
+        </>}
+        {!games && groups.map(([name, ts]) => (
           <section key={name} className="g-group">
             <h2 className="section-title">{name}</h2>
             <div className="g-list">

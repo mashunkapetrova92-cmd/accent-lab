@@ -9,12 +9,12 @@ import { Learned, Pairs, Quiz, Rain, Speed, Training } from './games';
 import { Dots } from './parts';
 import { tr, trx } from '../../i18n';
 
-const NEED = 4; // a game needs at least this many words
+export const NEED = 4; // a game needs at least this many words
 export const lastLevel = (): Level => { try { const v = localStorage.getItem('accentlab.vlevel') as Level; return LEVELS.includes(v) ? v : 'A1'; } catch { return 'A1'; } };
 const levelsOf = (ks: string[]) => LEVELS.filter(l => ks.some(k => k.startsWith(l + '|')));
 
 /** the words being learned, with everything the games need */
-function useSet(ks: string[]) {
+export function useSet(ks: string[]) {
   const ls = levelsOf(ks).join(',');
   const { data, error } = useAsync(() => Promise.all(ls.split(',').filter(Boolean).map(l => loadEntries(l as Level, true).then(r => [l, r] as const))), [ls]);
   const pool = useMemo(() => data && Object.fromEntries(data) as Record<string, Entry[]>, [data]);
@@ -24,16 +24,13 @@ function useSet(ks: string[]) {
 
 const TITLES: Record<string, string> = { training: tr('Training'), pairs: tr('Pairs'), speed: tr('True or false?'), rain: tr('Falling words'), spell: tr('Letter by letter'), gap: tr('Missing word'), listen: tr('By ear') };
 
-export default function Practice({ game }: { game?: string }) {
-  return game && TITLES[game] ? <Game key={game} game={game} /> : <Menu />;
-}
 
-function Game({ game }: { game: string }) {
+export default function Game({ game }: { game: string }) {
   // the set stays the same during a game, even when its words are moved to "Known" at the end
   const ks = useMemo(() => Object.keys(getState().vset), []);
   const { pool, byKey, error } = useSet(ks);
   const set = useMemo(() => ks.map(k => byKey.get(k)).filter((e): e is Entry => !!e), [ks, byKey]);
-  const exit = () => back('/words/practice');
+  const exit = () => back('/words');
   const p = { set, pool: pool || {}, onExit: exit };
   const enough = set.length >= (game === 'training' ? 1 : NEED);
   return (
@@ -53,7 +50,8 @@ function Game({ game }: { game: string }) {
   );
 }
 
-function Menu() {
+/** the words being learned and the games with them */
+export function MyWords({ level }: { level: Level }) {
   const vset = useStore(s => s.vset);
   const ks = Object.keys(vset);
   const { pool, byKey, error } = useSet(ks);
@@ -69,12 +67,15 @@ function Menu() {
     { id: 'gap', d: tr('Finish the sentence') },
     { id: 'listen', d: sound < NEED ? tr('Few of these words are recorded') : tr('Hear it, get it'), off: sound < NEED },
   ];
-  const add = <button className="btn block" onClick={() => go(`/words/sort/${lastLevel()}`)}>{tr('Add words')}</button>;
   return (
-    <div className="screen g-lesson">
-      <div className="lesson-head"><button className="icon-btn" onClick={() => back('/words')} aria-label={tr('Back')}><Icon name="back" /></button><div className="grow"><h1>{tr('My words')}</h1></div><span className="vs-count">{ks.length}/{SET_MAX}</span></div>
+    <>
+      {ks.length > 0 && <section className="vs-panel">
+        <div className="row"><h2 className="grow">{tr('My words')}</h2><span className="vs-count">{ks.length}/{SET_MAX}</span></div>
+        <div className="vs-fill" aria-hidden="true">{Array.from({ length: SET_MAX }, (_, k) => <i key={k} className={k < ks.length ? 'on' : ''} />)}</div>
+        {ks.length < SET_MAX && <button className="btn block" style={{ marginTop: 14 }} onClick={() => go(`/words/sort/${level}`)}>{tr('Add words')}</button>}
+      </section>}
+      {!ks.length && <ol className="how"><li>{tr('Mark the words you don’t know')}</li><li>{tr('Train them in games')}</li><li>{tr('Move the learned ones to “Known”')}</li></ol>}
       {error && <ErrorBox text={error} onRetry={() => location.reload()} />}
-      {!ks.length && <div className="card stack center"><h2 style={{ fontSize: 24 }}>{tr('Nothing to practice yet')}</h2><p className="lead">{tr('Go through the words of your level and mark up to {0} that you don’t know.', SET_MAX)}</p><button className="btn primary block" onClick={() => go(`/words/sort/${lastLevel()}`)}>{tr('Choose words')}</button></div>}
       {ks.length > 0 && !pool && !error && <Loading lines={4} />}
       {ks.length > 0 && pool && <>
         {learned.length > 0 && <div style={{ marginBottom: 12 }}><Learned list={learned} /></div>}
@@ -94,8 +95,7 @@ function Menu() {
           ))}
         </section>
         <p className="small muted" style={{ margin: '10px 4px 14px' }}>{trx('A word is learned when all {0} dots are filled.', SET_GOAL)}</p>
-        {ks.length < SET_MAX && add}
       </>}
-    </div>
+    </>
   );
 }
