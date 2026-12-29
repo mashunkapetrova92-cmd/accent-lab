@@ -1,45 +1,37 @@
 import { useEffect, useMemo, useState } from 'react';
 import Icon from '../components/Icon';
-import { ErrorBox, Loading, PlayButton } from '../components/ui';
-import { loadVocab, loadVocabIndex } from '../data/load';
-import { LEVELS, LEVEL_NAME, type Level, type VocabItem } from '../data/types';
-import { setKnown, useAsync, useStore } from '../lib/store';
+import { ErrorBox, Loading, PlayButton, Sheet } from '../components/ui';
+import { loadVocabIndex } from '../data/load';
+import { LEVELS, LEVEL_NAME, type Level } from '../data/types';
+import { SET_MAX, setKnown, setLearning, touch, useAsync, useStore } from '../lib/store';
+import { loadEntries, type Entry } from '../lib/vocab';
 import { go } from '../router';
+import { Example, Meaning, Sub } from './words/parts';
+import { lastLevel } from './words/Practice';
 import { LOCALE, tr, trx } from '../i18n';
 
 const PAGE = 30;
-const POS_NAME: Record<string, string> = { n: 'noun', v: 'verb', adj: 'adjective', adv: 'adverb', prep: 'preposition', det: 'determiner', pron: 'pronoun', conj: 'conjunction', num: 'number', modal: 'modal verb', interj: 'interjection', particle: 'particle' };
 type Filter = 'all' | 'learn' | 'known';
-const kOf = (l: Level, x: VocabItem) => `${l}|${x.w}|${x.p}`;
-const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-
-/** the example sentence with the word (or its form: run, runs, running, ran...) in bold */
-function Example({ text, word }: { text: string; word: string }) {
-  const w = word.toLowerCase();
-  const stem = w.includes(' ') || w.length < 4 ? w : w.replace(/(e|y)$/, '');
-  const re = new RegExp(`(^|[^A-Za-z])(${esc(stem)}[A-Za-z']*)`, 'i');
-  const m = text.match(re);
-  if (!m || m.index === undefined) return <p className="vw-ex">{text}</p>;
-  const a = m.index + m[1].length, b = a + m[2].length;
-  return <p className="vw-ex">{text.slice(0, a)}<b>{text.slice(a, b)}</b>{text.slice(b)}</p>;
-}
 
 export default function Words() {
   const idx = useAsync(loadVocabIndex, []);
-  const known = useStore(s => s.known);
-  const [level, setLevelRaw] = useState<Level>(() => { try { const v = localStorage.getItem('accentlab.vlevel') as Level; return LEVELS.includes(v) ? v : 'A1'; } catch { return 'A1'; } });
+  const known = useStore(s => s.known), vset = useStore(s => s.vset);
+  const n10 = Object.keys(vset).length;
+  const [full, setFull] = useState(false);
+  const dont = (k: string) => { touch(); if (!setLearning(k, !(k in vset))) setFull(true); };
+  const [level, setLevelRaw] = useState<Level>(lastLevel);
   const setLevel = (l: Level) => { setLevelRaw(l); setN(PAGE); try { localStorage.setItem('accentlab.vlevel', l); } catch { /* ignore */ } };
   const [filter, setFilter] = useState<Filter>('all');
   const [q, setQ] = useState('');
   const [n, setN] = useState(PAGE);
   const ready = !!idx.data && !!idx.data[level];
-  const cur = useAsync(() => idx.data && !idx.data[level] ? Promise.resolve([] as VocabItem[]) : loadVocab(level), [level, idx.data]);
+  const cur = useAsync(() => idx.data && !idx.data[level] ? Promise.resolve([] as Entry[]) : loadEntries(level), [level, idx.data]);
   // a search looks through every level
-  const [all, setAll] = useState<Record<Level, VocabItem[]> | null>(null);
+  const [all, setAll] = useState<Record<Level, Entry[]> | null>(null);
   useEffect(() => {
     if (!q || all || !idx.data) return;
     const ls = LEVELS.filter(l => idx.data![l]);
-    Promise.all(ls.map(l => loadVocab(l))).then(r => setAll(Object.fromEntries(ls.map((l, i) => [l, r[i]])) as Record<Level, VocabItem[]>)).catch(() => {});
+    Promise.all(ls.map(l => loadEntries(l))).then(r => setAll(Object.fromEntries(ls.map((l, i) => [l, r[i]])) as Record<Level, Entry[]>)).catch(() => {});
   }, [q, all, idx.data]);
   useEffect(() => { setN(PAGE); }, [q, filter]);
 
@@ -51,13 +43,14 @@ export default function Words() {
   }, [known]);
 
   const list = useMemo(() => {
-    let rows: { l: Level; x: VocabItem }[];
+    let rows: Entry[];
     if (q) {
       const t = q.trim().toLowerCase();
-      rows = all ? LEVELS.flatMap(l => (all[l] || []).filter(x => x.w.toLowerCase().startsWith(t) || (t.length > 3 && x.d.toLowerCase().includes(t))).map(x => ({ l, x }))) : [];
-      rows.sort((a, b) => Number(!a.x.w.toLowerCase().startsWith(t)) - Number(!b.x.w.toLowerCase().startsWith(t)));
-    } else rows = (cur.data || []).map(x => ({ l: level, x }));
-    if (filter !== 'all') rows = rows.filter(r => (filter === 'known') === !!known[kOf(r.l, r.x)]);
+      const starts = (e: Entry) => e.x.w.toLowerCase().startsWith(t) || e.ru.toLowerCase().startsWith(t);
+      rows = all ? LEVELS.flatMap(l => (all[l] || []).filter(e => starts(e) || (t.length > 2 && e.ru.toLowerCase().includes(t)) || (t.length > 3 && e.x.d.toLowerCase().includes(t)))) : [];
+      rows.sort((a, b) => Number(!starts(a)) - Number(!starts(b)));
+    } else rows = cur.data || [];
+    if (filter !== 'all') rows = rows.filter(e => (filter === 'known') === !!known[e.k]);
     return rows;
   }, [q, all, cur.data, level, filter, known]);
 
@@ -67,7 +60,15 @@ export default function Words() {
   return (
     <div className="screen">
       <div className="topbar"><h1>{tr('New words')}</h1><button className="icon-btn" aria-label={tr('Settings')} onClick={() => go('/settings')}><Icon name="gear" /></button></div>
-      <p className="lead" style={{ marginBottom: 12 }}>{tr('Words for every level. Listen, read the meaning and the example, then mark the words you know.')}</p>
+      <section className="vs-panel">
+        <div className="row"><h2 className="grow">{tr('My words')}</h2><span className="vs-count">{n10}/{SET_MAX}</span></div>
+        <div className="vs-fill" aria-hidden="true">{Array.from({ length: SET_MAX }, (_, k) => <i key={k} className={k < n10 ? 'on' : ''} />)}</div>
+        <p>{n10 >= SET_MAX ? tr('Ten words are ready. Time to play with them.') : tr('Mark up to {0} words you don’t know and learn them in games.', SET_MAX)}</p>
+        <div className="row">
+          {n10 < SET_MAX && <button className="btn small grow dark" onClick={() => go(`/words/sort/${level}`)}>{tr('Choose words')}</button>}
+          {n10 > 0 && <button className={`btn small grow${n10 >= SET_MAX ? ' dark' : ''}`} onClick={() => go('/words/practice')}>{tr('Practice')}</button>}
+        </div>
+      </section>
       <div className="level-tabs" role="tablist" aria-label={tr('Level')}>
         {LEVELS.map(L => (
           <button key={L} role="tab" aria-selected={L === level && !q} onClick={() => { setLevel(L); setQ(''); }}>
@@ -88,28 +89,32 @@ export default function Words() {
       {!q && idx.data && !ready && <p className="muted" style={{ padding: '18px 4px' }}>{tr('The words for this level are coming soon.')}</p>}
       {list.length === 0 && (q ? all : cur.data) && (q || ready) && <p className="muted" style={{ padding: '18px 4px' }}>{q ? tr('No words found.') : filter === 'known' ? tr('No words marked as known yet.') : tr('You know every word on this level!')}</p>}
       <div className="stack" style={{ marginTop: 6 }}>
-        {list.slice(0, n).map(({ l, x }) => {
-          const k = kOf(l, x); const on = !!known[k];
+        {list.slice(0, n).map(e => {
+          const { k, x } = e, on = !!known[k], learn = k in vset;
           return (
-            <article key={k} className={`vw-card${on ? ' known' : ''}`}>
+            <article key={k} className={`vw-card${on ? ' known' : learn ? ' learn' : ''}`}>
               <div className="vw-head">
-                <div className="vw-word">
-                  <h3>{x.w}</h3>
-                  <div className="vw-sub"><span className="ipa">{x.i}</span><span className="vw-pos">{tr(POS_NAME[x.p] || x.p)}</span>{q && <span className="pill">{l}</span>}</div>
-                </div>
+                <div className="vw-word"><h3>{x.w}</h3><Sub e={e} level={!!q} /></div>
                 {x.c && <PlayButton clip={x.c} label={tr('Play {0}', x.w)} />}
                 {x.c && x.c.length >= 6 && <PlayButton clip={x.c} slow label={tr('Play {0} slowly', x.w)} />}
               </div>
-              <p className="vw-def">{x.d}</p>
-              <Example text={x.e} word={x.w} />
-              <button className="vw-know" aria-pressed={on} onClick={() => setKnown(k, !on)}>
-                <Icon name="check" />{on ? tr('Known') : tr('I know this word')}
-              </button>
+              <Meaning e={e} />
+              <Example e={e} />
+              <div className="vw-two" role="group" aria-label={tr('Do you know this word?')}>
+                <button className="dont" aria-pressed={learn} onClick={() => dont(k)}>{learn ? tr('Learning') : tr('Don’t know')}</button>
+                <button className="know" aria-pressed={on} onClick={() => { touch(); setKnown(k, !on); }}>{on && <Icon name="check" />}{tr('Know')}</button>
+              </div>
             </article>
           );
         })}
       </div>
       {list.length > n && <button className="btn block" style={{ marginTop: 14 }} onClick={() => setN(n + PAGE * 2)}>{trx('Show more ({0} left)', list.length - n)}</button>}
+      {n10 > 0 && <button className="vs-float" onClick={() => go('/words/practice')}><b>{n10}/{SET_MAX}</b>{tr('Practice')}<Icon name="next" /></button>}
+      <Sheet open={full} onClose={() => setFull(false)} label={tr('You already have ten words')}>
+        <h2 style={{ fontSize: 24 }}>{tr('You already have ten words')}</h2>
+        <p className="lead" style={{ margin: '8px 0 16px' }}>{tr('Practice them first. When some are learned or taken out, there will be room for new ones.')}</p>
+        <div className="stack"><button className="btn primary block" onClick={() => go('/words/practice')}>{tr('Practice')}</button><button className="btn block" onClick={() => setFull(false)}>{tr('Close')}</button></div>
+      </Sheet>
       <p className="small muted" style={{ marginTop: 18, textAlign: 'center' }}>{trx('Word lists: CEFR-J Wordlist v1.5 (Tono Laboratory, TUFS) and Octanove Vocabulary Profile C1/C2 (CC BY-SA 4.0). {0}', <a href={`${import.meta.env.BASE_URL}credits.html#words`}>{tr('Credits')}</a>)}</p>
     </div>
   );

@@ -14,7 +14,7 @@ interface Section { id: string; title: string; glyph: string; text: string; href
 const SECTIONS: Section[] = [
   { id: 'phonetics', title: tr('Phonetics'), glyph: 'æ', text: tr('Every American sound, step by step'), href: '/sounds' },
   { id: 'reading', title: tr('Reading'), glyph: 'Aa', text: tr('Read aloud, get feedback'), href: '/reading' },
-  { id: 'words', title: tr('New words'), glyph: 'abc', text: tr('Meanings and examples'), href: '/words' },
+  { id: 'words', title: tr('New words'), glyph: 'abc', text: tr('Learn ten at a time'), href: '/words' },
   { id: 'grammar', title: tr('Grammar'), glyph: 'a/an', text: tr('Rules, practice and games'), href: '/grammar' },
   { id: 'phrasal', title: tr('Phrasal verbs'), glyph: 'up', text: tr('Give up, find out, look after') },
   { id: 'irregular', title: tr('Irregular verbs'), glyph: 'went', text: tr('go, went, gone and the rest') },

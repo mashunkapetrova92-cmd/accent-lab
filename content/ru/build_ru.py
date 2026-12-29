@@ -47,4 +47,10 @@ m = {}
 for L, ts in J(D, 'grammar', 'index.json').items():
     for t in ts: [put(m, ru, t[k], t['id'], k != 'k') for k in 'tkg']
 save('grammar-index', m)
+# words: 'word|part of speech = translation', one file for each level
+for L in 'A1 A2 B1 B2 C1 C2'.split():
+    tr = dict(l.rstrip('\n').split(' = ', 1) for l in open(os.path.join(H, f'vocab-{L}.txt'), encoding='utf-8') if l.strip())
+    ks = [x['w'] + '|' + x['p'] for x in J(D, 'vocab', L + '.json')]
+    bad += [f'word {L} {k}' for k in ks if not tr.get(k)] + [f'no such word {L} {k}' for k in tr if k not in ks]
+    save('vocab-' + L, {k: tr[k] for k in ks if tr.get(k)})
 print(len(bad), 'missing'); print('\n'.join(bad)); sys.exit(1 if bad else 0)

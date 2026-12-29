@@ -39,6 +39,7 @@ interface State {
   patterns: Record<string, number>;
   activity: Record<string, number>; // yyyy-mm-dd -> seconds
   known: Record<string, number>; // vocabulary 'LEVEL|word|pos' -> time marked as known
+  vset: Record<string, number>; // the words being learned now (up to SET_MAX) -> strength 0..SET_GOAL
   grammar: Record<string, GrammarProgress>;
   gmiss: string[]; // grammar questions answered wrong, newest last
   gbest: Record<string, number>; // best results of the grammar games
@@ -46,10 +47,10 @@ interface State {
 }
 
 const DEFAULT_SETTINGS: Settings = { engine: 'auto', azureEndpoint: '', slowReading: false, hvpt: true };
-let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, grammar: {}, gmiss: [], gbest: {}, settings: DEFAULT_SETTINGS };
+let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, settings: DEFAULT_SETTINGS };
 const subs = new Set<() => void>();
 const emit = () => subs.forEach(f => f());
-const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'grammar', 'gmiss', 'gbest', 'settings'] as const;
+const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'grammar', 'gmiss', 'gbest', 'settings'] as const;
 
 export async function init() {
   const vals = await Promise.all(KEYS.map(k => db.get<unknown>(k)));
@@ -203,17 +204,48 @@ export function grammarRecord(game: string, v: number): boolean {
   return old !== undefined;
 }
 
-// ---------- settings ----------
+// ---------- vocabulary ----------
+/** how many unknown words are learned at a time */
+export const SET_MAX = 10;
+/** a word this strong is learned */
+export const SET_GOAL = 5;
 export function setKnown(k: string, on: boolean) {
   const next = { ...state.known };
-  if (on) next[k] = Date.now(); else delete next[k];
+  if (on) { next[k] = Date.now(); setLearning(k, false); } else delete next[k];
   update('known', next);
 }
+/** put a word into the set or take it out; false when there is no room left */
+export function setLearning(k: string, on: boolean): boolean {
+  if (on === (k in state.vset)) return true;
+  const next = { ...state.vset };
+  if (!on) delete next[k];
+  else {
+    if (Object.keys(next).length >= SET_MAX) return false;
+    next[k] = 0;
+    if (state.known[k]) { const rest = { ...state.known }; delete rest[k]; update('known', rest); }
+  }
+  update('vset', next);
+  return true;
+}
+/** after a game: words answered well grow stronger, the others weaker */
+export function trainWords(delta: Record<string, number>) {
+  const next = { ...state.vset };
+  for (const [k, d] of Object.entries(delta)) if (k in next) next[k] = Math.max(0, Math.min(SET_GOAL, next[k] + d));
+  update('vset', next);
+}
+/** the learned words leave the set and become known */
+export function graduateWords(ks: string[]) {
+  const set = { ...state.vset }, known = { ...state.known };
+  for (const k of ks) { delete set[k]; known[k] = Date.now(); }
+  update('vset', set); update('known', known);
+}
+
+// ---------- settings ----------
 export function setSettings(p: Partial<Settings>) { update('settings', { ...state.settings, ...p }); }
 
 export async function resetAll() {
   await db.clearAll();
-  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, grammar: {}, gmiss: [], gbest: {}, settings: state.settings };
+  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, settings: state.settings };
   emit();
   db.set('settings', state.settings);
 }

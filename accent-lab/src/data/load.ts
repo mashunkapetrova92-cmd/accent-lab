@@ -42,3 +42,5 @@ export const loadCheckMap = () => getJSON<Record<string, (string | number)[]>>('
 export const loadDurations = () => getJSON<Record<string, number>>('data/audio.json');
 export const loadVocabIndex = () => getJSON<Record<Level, number>>('data/vocab/index.json');
 export const loadVocab = (l: Level) => getJSON<VocabItem[]>(`data/vocab/${l}.json`);
+/** translations of a level's words: { 'word|part of speech': Russian } */
+export const loadVocabRu = (l: Level) => getJSON<Record<string, string>>(`data/ru/vocab-${l}.json`).catch(() => ({} as Record<string, string>));
