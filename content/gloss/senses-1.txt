@@ -1,0 +1,43 @@
+skip: home|adv, off|prep, down|prep, so|adv, lot|n, sometimes|adv, living|n, most|adv, next|adv, max|n, talk|n, long|adv, ms.|n, green|n, hundred|num, all|adv, another|pron, sleep|n, before|conj, himself|pron, brown|n, grace|n, better|adv
+space|n @has \[space|is \[space > space|n|место|room for people or things|Is there space for one more chair?
+off|adv @day \[off > day off|n|выходной день|a day when you do not work or go to school|Friday is my day off.
+alarm|n @my \[alarm > alarm|n|будильник|a clock or phone sound that wakes you up|My alarm rings at six o'clock.
+call|v @\[called\] > called|adj|по имени|with the name|She has a brother called Tom.
+tonight|n > tonight|adv|сегодня вечером|this evening or this night|What are you doing tonight?
+dear|n @\[Dear > dear|adj|дорогой (в начале письма)|a polite or loving word at the start of a letter|Dear Anna, thank you for your card.
+mark|n @are \[Mark > -
+fifth|n > fifth|num|пятый|number five in order|Friday is the fifth day of the work week.
+chip|n @brings \[chips > chips|n|чипсы|thin dry slices of fried potato|He ate a whole bag of chips.
+chip|n @chocolate \[chips > chocolate chips|n|кусочки шоколада|very small pieces of chocolate in ice cream or cookies|I like cookies with chocolate chips.
+chip|n @no \[chip > chip|n|чип (под кожей животного)|a tiny electronic part under a pet's skin that shows who its owner is|The vet found a chip with our phone number.
+lie|v @we \[lie|I \[lie > lie|v|лежать|to be in a flat position, for example on a bed|I like to lie on the grass in summer.
+laugh|n @loud \[laugh > laugh|n|смех|the sound you make when something is funny|She has a very happy laugh.
+laugh|n > -
+angel|n @snow \[angel > snow angels|n|«снежные ангелы»|shapes that children make when they lie in the snow and move their arms and legs|The children made snow angels in the yard.
+foot|n @\[feet > feet|n|ступни, ноги|the parts of your body that you stand on|My new shoes hurt my feet.
+leave|n @\[leaves > leaves|n|листья|the flat green parts of a tree or plant|In the fall, the leaves turn yellow and red.
+patient|adj @a \[patient\] > patient|n|пациент|a person who gets help from a doctor|The doctor sees twenty patients a day.
+move|v @is \[moving\] day > moving day|n|день переезда|the day when you go to live in a new home|Moving day is always long and tiring.
+front|n @in \[front > -
+upstairs|n > upstairs|adv|наверху, на верхнем этаже|on or to a higher floor of a house|The bedrooms are upstairs.
+shop|v @\[shops?\] > shop|n|магазин|a small store|There is a nice flower shop on our street.
+outside|prep > outside|adv|на улице, снаружи|not in a building|It is warm, so let's eat outside.
+race|n > race|n|гонка, забег|a competition to see who is the fastest|She won the race by two seconds.
+jump|n @long \[jump > long jump|n|прыжки в длину|a sport in which people run and jump as far as they can|He is the best in our school at the long jump.
+tug|n @\[tug\] of war > tug of war|n|перетягивание каната|a game in which two teams pull a rope in opposite directions|We played tug of war on the beach.
+need|v > need|v|нуждаться (I need = мне нужно)|to have to have something|I need a new coat for the winter.
+security|n @through \[security > security|n|досмотр (в аэропорту)|the place at an airport where they check you and your bags|We waited an hour at security.
+gate|n @my \[gate > gate|n|выход на посадку|the door at an airport where you get on your plane|Our plane leaves from gate twelve.
+half|det @\[half\] past > half past|prep|половина (half past ten = 10:30)|thirty minutes after an hour|The movie starts at half past seven.
+wait|n @the \[waiting\] room > waiting room|n|приёмная|a room where people sit before they see a doctor|There were six people in the waiting room.
+few|det @\[fewer > fewer|det|меньше (по количеству)|a smaller number of|There are fewer cars on Sundays.
+tank|n @fish \[tank > fish tank|n|аквариум|a glass box with water where fish live|We have five fish in our fish tank.
+taste|v > taste|v|быть на вкус; пробовать|to have a flavor; also to try food|This soup tastes great.
+break|n @string \[breaks > break|v|рваться, ломаться|to go into two or more pieces|Be careful, the rope can break.
+wave|n @\[waves\] at > wave|v|махать рукой|to move your hand to say hello or goodbye|The children wave at every train.
+hug|n @everybody \[hugs > hug|v|обнимать|to put your arms around someone to show love|She hugs her mom every morning.
+carrier|n @mail \[carrier > mail carrier|n|почтальон|a person who brings letters and packages to your home|The mail carrier comes at ten o'clock.
+carrier|n @\[carrier\] pigeon > carrier pigeon|n|почтовый голубь|a bird that can carry a small letter back to its home|A carrier pigeon brought the news.
+call|v @town and \[call\] > call|v|звать|to say someone's name loudly so that they come|Mom is calling us for dinner.
+try|v @\[tr(y|ies)\] on > try on|v|примерять|to put on clothes to see if they fit|Can I try on this jacket?
+names: fomo, jomo, observatory, epic, vault, coptic, passover, sabbath, smog, emission, oxytocin, pyramid, countess, earl, renaissance, sushi, ceviche, burnout, tempo, fado

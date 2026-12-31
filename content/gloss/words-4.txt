@@ -1,0 +1,284 @@
+diplomacy|n|дипломатия|the work of managing relations between countries|The war ended thanks to diplomacy.
+diplomatic|adj|дипломатический|connected with relations between countries|He had a long diplomatic career.
+commence|v|начинать(ся) (офиц.)|a formal word for "begin"|The meeting will commence at noon.
+inquire|v|спрашивать, осведомляться (офиц.)|a formal word for "ask"|She inquired about the price.
+biologist|n|биолог|a scientist who studies living things|The biologist studies frogs.
+anatomy|n|анатомия|the study of how bodies are built|Doctors learn anatomy first.
+passersby|n|прохожие|people who are walking past|A few passersby stopped to listen.
+polished|adj|отполированный, изящный|smooth and shiny; or done with great skill|The floor was polished.
+specialized|adj|специализированный|for one special purpose|This job needs specialized tools.
+afterlife|n|«жизнь после» (вторая жизнь вещи, загробная жизнь)|life after death; also what happens to a thing after its first use|Many cultures believe in an afterlife.
+charger|n|зарядное устройство|a thing that puts power back into a phone|Can I borrow your charger?
+cobalt|n|кобальт|a hard, silver-blue metal|Batteries contain cobalt.
+lithium|n|литий|a very light metal used in batteries|The battery is made with lithium.
+exploitative|adj|эксплуататорский|using people unfairly to make money|The factory had exploitative working conditions.
+unwrap|v|разворачивать (подарок)|to take the paper off something|The children unwrapped their presents.
+landfill|n|свалка, полигон|a place where trash is buried|Most of this plastic goes to a landfill.
+glue|v|склеивать|to join things with something sticky|He glued the pieces together.
+disassembly|n|разборка|taking something apart|The disassembly of the engine took an hour.
+efficiently|adv|эффективно|without wasting time or energy|She works fast and efficiently.
+inefficient|adj|неэффективный|wasting time or energy|The old system was slow and inefficient.
+thinness|n|тонкость|the quality of being thin|The thinness of the ice worried us.
+recycler|n|переработчик отходов|a company that turns waste into new things|Take the old computer to a recycler.
+playlist|n|плейлист|a list of songs that you choose to play|I made a playlist for the trip.
+tempo|n|темп|the speed of a piece of music|The song has a fast tempo.
+instrumentation|n|инструментовка, набор инструментов|the instruments used in a piece of music|The instrumentation is simple: a piano and a drum.
+algorithm|n|алгоритм|a list of steps that a computer follows|The algorithm decides which videos you see.
+algorithmic|adj|алгоритмический|made or chosen by a computer program|The app gives you an algorithmic list of songs.
+loop|n|петля, замкнутый круг|something that goes around and comes back to the start|The path makes a loop around the lake.
+fairness|n|справедливость|the quality of being fair|Children care about fairness.
+subtler|adj|более тонкий, менее заметный|harder to notice|The second joke was subtler.
+unappealing,unappeale|adj|непривлекательный|not nice or interesting|The soup looked unappealing.
+forgiveness|n|прощение|the act of not being angry anymore with someone who hurt you|He asked for forgiveness.
+lubricant|n|смазка|something like oil that helps parts move smoothly|The machine needs a lubricant.
+inconvenience|n|неудобство|a small problem that makes things harder|Sorry for the inconvenience.
+weighty|adj|весомый, серьёзный|important and serious|They discussed a weighty question.
+amends,amend|n|make amends — загладить вину|"make amends" means to do something good after you hurt someone|He bought flowers to make amends.
+staircase|n|лестница|a set of steps inside a building|A wide staircase leads to the hall.
+flaneur|n|фланёр, праздный гуляющий|a French word for a person who walks around and watches city life|He walks like a flaneur, never in a hurry.
+landmark|n|ориентир, достопримечательность|a building or place that is easy to see and know|The tower is a famous landmark.
+satire|n|сатира|humor that shows how bad or silly something is|The show is a satire about politics.
+equivalent|adj|равнозначный|the same in value or meaning|One mile is equivalent to 1.6 kilometers.
+counterpart|n|аналог, соответствие|a person or thing that is like another in a different place|The word has no counterpart in English.
+recreate|v|воссоздать|to make something again as it was|They recreated a street from 1900.
+pun|n|каламбур|a joke that uses a word with two meanings|His puns are awful.
+dialect|n|диалект|a form of a language used in one area|My grandmother speaks a local dialect.
+reviewer|n|рецензент|a person who writes opinions about books or films|The reviewer loved the book.
+distinctive|adj|своеобразный, узнаваемый|different and easy to recognize|She has a distinctive voice.
+distinctiveness|n|своеобразие|the quality that makes something different|The cafe is loved for its distinctiveness.
+dominance|n|господство|the state of being stronger than others|The team lost its dominance.
+imperfect|adj|несовершенный|with some faults|It was an imperfect but happy day.
+rotation|n|вращение|the act of turning around|The rotation of the Earth gives us day and night.
+friction|n|трение|the force when two things rub together|Friction makes your hands warm.
+ticking|n|тиканье|the sound of a clock|I could hear the ticking of the clock.
+tick|v|тикать|to make the sound of a clock|The old clock ticked loudly.
+cesium|n|цезий|a soft metal used in very exact clocks|The clock works with cesium.
+oscillation|n|колебание|a regular movement from side to side|The oscillation of the wave is very fast.
+timekeeper|n|хронометрист, хранитель времени|a person or thing that measures time|The sun was the first timekeeper.
+receiver|n|приёмник|a machine that gets signals|The receiver finds signals from space.
+grid|n|сеть (электросеть); сетка|a system of lines that carries power|The storm damaged the power grid.
+strontium|n|стронций|a soft metal used in some very exact clocks|Strontium makes a red flame.
+gravity|n|гравитация, сила тяжести|the force that pulls things to the ground|Gravity is weaker on the Moon.
+measurably|adv|заметно, измеримо|enough to be measured|The air is measurably cleaner now.
+measurable|adj|измеримый|big enough to be measured|The change is small but measurable.
+overgrown|adj|заросший|covered with plants that nobody cut|The garden was overgrown.
+beehive|n|улей|a box where bees live|He has three beehives behind the house.
+veil|n|вуаль, сетка на лицо|thin cloth that covers the face|She wore a long white veil.
+honeycomb|n|соты|the wax shapes in which bees keep honey|We bought honey in the honeycomb.
+orient|v|ориентироваться|to find out where you are|He used the sun to orient himself.
+orientation|n|ориентация (в пространстве)|the ability to know which way you are facing|Fog makes orientation difficult.
+migratory|adj|перелётный, миграционный|moving from one place to another with the seasons|Swallows are migratory birds.
+cryptochrome|n|криптохром (белок в глазах птиц)|a chemical in the eyes of birds that may help them find north|Cryptochrome reacts to blue light.
+superimpose|v|накладывать поверх|to put one picture on top of another|Her face was superimposed on the map.
+quantum|adj|квантовый|connected with the smallest parts of energy and matter|He studies quantum physics.
+compass|n|компас|a thing that shows which way is north|Take a compass into the forest.
+electromagnetic|adj|электромагнитный|connected with electricity and magnets together|Light is an electromagnetic wave.
+larvae|n|личинки|young insects or sea animals that look very different from adults|The larvae live in water.
+railing|n|перила|a bar that stops you from falling|Hold on to the railing.
+skeptical|adj|скептический, недоверчивый|not sure that something is true|I was skeptical about the plan.
+skeptic|n|скептик|a person who doubts things|He is a skeptic about ghosts.
+disruption|n|нарушение, перебой|a problem that stops something from going on as usual|The snow caused disruption on the roads.
+swiftly|adv|быстро, стремительно|quickly|The bird flew swiftly away.
+corrode|v|ржаветь, разъедать(ся)|to be slowly destroyed by water or air|The old pipes have corroded.
+cosmetic|adj|косметический, внешний|changing only how something looks|They made only cosmetic changes.
+reopen|v|снова открыться|to open again|The museum will reopen in May.
+halfway|adv|на полпути|in the middle of the way|We stopped halfway for coffee.
+digit|n|цифра|any number from 0 to 9|My code has four digits.
+left-digit|adj|left-digit effect — эффект первой цифры|the "left-digit effect" makes $2.99 feel much cheaper than $3.00|Shops use the left-digit effect every day.
+disproportionate|adj|несоразмерный|too big or too small compared with something else|She spent a disproportionate amount of time on it.
+leftover|n|остатки (еды)|food that is left after a meal|We had leftovers for lunch.
+methane|n|метан|a gas that burns easily and warms the planet|Cows produce methane.
+crumbly|adj|рассыпчатый|breaking easily into small pieces|The cake was dry and crumbly.
+compostable|adj|пригодный для компоста|that can turn into soil|These bags are compostable.
+vineyard|n|виноградник|a place where grapes for wine are grown|We walked through the vineyard.
+contamination|n|загрязнение|making something dirty or unsafe|The test found contamination in the water.
+compact|adj|компактный|small and taking little space|I need a compact car.
+expel|v|изгонять, выталкивать|to force out|He was expelled from school.
+expulsion|n|изгнание|the act of forcing someone to leave|His expulsion from the club was unfair.
+bleaching|n|обесцвечивание|losing color and becoming white|Warm water causes the bleaching of corals.
+bleach|v|обесцвечивать(ся)|to lose color or make white|The sun bleached the curtains.
+overfishing,overfishe|n|чрезмерный вылов рыбы|catching too many fish|Overfishing has emptied this bay.
+denial|n|отрицание|saying that something is not true|His denial surprised nobody.
+transplant|v|пересаживать|to move a plant or a part of a body to a new place|She transplanted the roses.
+variable|adj|переменный, изменчивый|changing often|The weather here is variable.
+relocate|v|переместить(ся)|to move to a new place|The office relocated to Boston.
+intervention|n|вмешательство|doing something to change a situation|The fight ended after a teacher's intervention.
+intervene|v|вмешиваться|to step in to change what is happening|A neighbor intervened and stopped the fight.
+cautiously|adv|осторожно|with care, because of possible danger|He cautiously opened the door.
+wishful|adj|wishful thinking — принятие желаемого за действительное|"wishful thinking" is believing something only because you want it|A sunny January is wishful thinking.
+collective|adj|коллективный, общий|done or shared by a group|It was a collective decision.
+railway|n|железная дорога|the system of trains and their tracks|He works for the railway.
+counterintuitive|adj|противоречащий интуиции|not what you would expect|The answer is counterintuitive but correct.
+pillar|n|колонна, столб|a tall post that holds up a roof|The roof rests on six pillars.
+density|n|плотность|how close together things or people are|The city has a high density of people.
+mob|n|толпа (неуправляемая)|a large, angry crowd|A mob broke the windows.
+effortlessly|adv|без усилий, легко|very easily|She swims effortlessly.
+busyness|n|занятость|the state of being busy|His busyness is just a habit.
+historically|adv|исторически|in the past|Historically, this was a fishing town.
+conspicuous|adj|бросающийся в глаза|easy to notice|Her red hat was conspicuous.
+intensity|n|интенсивность, сила|how strong something is|The intensity of the light hurt my eyes.
+intensify|v|усиливать(ся)|to become or make stronger|The rain intensified.
+intensely|adv|сильно, интенсивно|very strongly|He looked at her intensely.
+intensively|adv|интенсивно|with a lot of work in a short time|We studied intensively for a week.
+unfocused|adj|рассеянный, без цели|without a clear aim or attention|The meeting was long and unfocused.
+slowness|n|медлительность|the quality of being slow|The slowness of the bus made me angry.
+cluster|n|скопление, группа|a group of things close together|There is a cluster of houses near the lake.
+galaxy|n|галактика|a huge group of stars|Our galaxy has billions of stars.
+halo|n|ореол, гало|a ring of light around something|The moon had a pale halo.
+unseen|adj|невидимый|not seen|An unseen bird was singing.
+lensing,lense|n|линзирование (искривление света массой)|the bending of light by something very heavy in space|Lensing helps us find dark matter.
+detector|n|детектор, датчик|a machine that finds or notices something|The smoke detector made a loud noise.
+accelerator|n|ускоритель|a machine that makes very small parts of matter move very fast|Scientists built a huge accelerator under the ground.
+frustratingly|adv|досадно, до обидного|in a way that makes you annoyed|The train was frustratingly slow.
+frustrating|adj|раздражающий, досадный|making you annoyed because you can't do what you want|It is frustrating to lose your keys.
+revision|n|пересмотр, исправление|a change to make something better|The plan needs revision.
+revise|v|пересматривать, исправлять|to change something to make it better|She revised her essay.
+relentlessly|adv|неустанно, безжалостно|without stopping|The sun beat down relentlessly.
+parole|n|условно-досрочное освобождение|leaving prison early if you promise to behave well|He got parole after five years.
+analyses,analyse|n|анализы, исследования|careful studies of something|Later analyses gave a different result.
+depletion|n|истощение|using up almost all of something|The depletion of the lake worries farmers.
+deplete|v|истощать|to use up almost all of something|The long walk depleted our water.
+deliberation|n|обдумывание|careful thinking before you decide|After long deliberation, she said yes.
+comparable|adj|сопоставимый|similar in size or quality|The two hotels are comparable in price.
+willpower|n|сила воли|the strength to do what you decided|It takes willpower to get up at five.
+humpback|adj|горбатый (кит)|a "humpback whale" is a large whale with a curved back|A humpback whale jumped out of the water.
+claw|n|клешня; коготь|the hard, curved part on an animal's foot, or the "hand" of a crab|The cat has sharp claws.
+crackling|n|потрескивание|small, sharp sounds like those of a fire|We listened to the crackling of the fire.
+grunt|v|хрюкать, ворчать|to make a short, low sound|The pig grunted.
+croak|v|квакать, каркать|to make a deep, rough sound like a frog|Frogs croaked all night.
+sonar|n|сонар, гидролокатор|a system that uses sound to find things under water|The ship found the rock with sonar.
+stranding|n|выбрасывание на берег (китов)|when sea animals come onto the beach and can't get back|The stranding of ten whales shocked the town.
+stranded|adj|застрявший, брошенный|left in a place with no way out|We were stranded at the airport.
+noticeably|adv|заметно|enough to be noticed|It is noticeably colder today.
+detox|n|детокс, период отказа|a time without something that is bad for you|She is on a sugar detox.
+inconsistent|adj|непоследовательный, противоречивый|not always the same|His grades are inconsistent.
+underlying,underlie|adj|лежащий в основе|being the real but hidden reason|We must find the underlying problem.
+folklorist|n|фольклорист|a person who studies old stories and songs|The folklorist wrote down their songs.
+folklore|n|фольклор|the old stories and songs of a people|Foxes are clever in Russian folklore.
+godmother|n|fairy godmother — фея-крёстная|a "fairy godmother" is a kind woman with magic powers in stories|Her fairy godmother gave her a dress.
+trickster|n|плут, обманщик|a person who tricks others|The fox is a trickster in many tales.
+outwit|v|перехитрить|to win by being smarter|The mouse outwitted the cat.
+outrun|v|обогнать, опередить|to run faster than someone|Nobody can outrun a horse.
+migrant|n|мигрант|a person who moves to another place to find work|The migrants worked on farms.
+evolutionary|adj|эволюционный|connected with the slow change of living things|It is an evolutionary advantage.
+soften|v|смягчать(ся)|to become or make soft|Butter softens in a warm room.
+reshape|v|изменить форму, преобразовать|to give something a new form|The internet has reshaped our lives.
+creak|v|скрипеть|to make a long, high sound, like an old door|The stairs creaked under his feet.
+pastry|n|выпечка, пирожное|a small sweet cake|We had coffee and pastries.
+guava|n|гуава|a sweet tropical fruit, pink inside|She drank guava juice.
+fermentation|n|брожение, ферментация|the change that makes bread rise and turns juice into wine|Fermentation gives the bread its taste.
+flavorful|adj|насыщенный вкусом|having a lot of taste|The soup is rich and flavorful.
+visionary|adj|дальновидный, с большим видением|having great ideas about the future|She was a visionary leader.
+founder|n|основатель|a person who starts a company or school|The founder of the school was a doctor.
+protocol|n|протокол (набор правил)|a set of rules for how to do something|The computers use the same protocol.
+coordinate|v|координировать|to organize people or things so that they work well together|He coordinates the work of three teams.
+spotlight|n|прожектор, центр внимания|a strong light on a stage; also public attention|She doesn't like being in the spotlight.
+openness|n|открытость|the quality of being open and honest|I like his openness.
+spam|n|спам|messages that you don't want, sent to many people|My mail is full of spam.
+recruitment|n|набор сотрудников|finding new people for a job|She works in recruitment.
+advocacy|n|защита интересов, продвижение идей|public support for an idea or a group|She is known for her advocacy of children's rights.
+shorten|v|сокращать|to make shorter|I had the pants shortened.
+behavioral|adj|поведенческий|connected with how people act|The study looks at behavioral changes.
+logistics,logistic|n|логистика|the work of moving and storing goods|He works in logistics.
+resold|v|перепродан|sold again|The tickets were resold for a high price.
+thoughtfully|adv|вдумчиво|with careful thinking|She nodded thoughtfully.
+commentator|n|комментатор, обозреватель|a person who gives opinions about news or sports|The commentator predicted a win.
+readiness|n|готовность|the state of being ready|Everything was in readiness for the party.
+compatibilist|n|компатибилист (верит, что свобода воли и причинность совместимы)|a person who thinks that free will and causes can both be real|As a compatibilist, she believes we are free.
+causation|n|причинно-следственная связь|the way one thing makes another happen|A link between two things is not causation.
+coercion|n|принуждение|forcing someone to do something|He signed the paper without coercion.
+rehabilitation|n|реабилитация|helping someone return to normal life|After the accident, he needed rehabilitation.
+retribution|n|возмездие|punishment that someone deserves|The villagers feared retribution.
+joyful|adj|радостный|very happy|It was a joyful day.
+joyless|adj|безрадостный|with no happiness|It was a cold, joyless house.
+intergenerational|adj|межпоколенческий|between people of different ages|The club runs intergenerational lessons.
+multigenerational|adj|с несколькими поколениями|with grandparents, parents, and children together|They live in a multigenerational home.
+unchanging|adj|неизменный|always staying the same|I love the unchanging rhythm of the sea.
+cylinder|n|цилиндр|a long, round shape like a can|The gas is kept in a metal cylinder.
+reconstruct|v|восстановить, реконструировать|to build or describe again how something was|The police reconstructed the accident.
+glacial|adj|ледниковый|connected with ice or ice ages|The lake has cold glacial water.
+reinvent|v|заново придумать, переосмыслить|to change something so much that it seems new|She reinvented herself as a singer.
+ragtime|n|рэгтайм|an early kind of American piano music|He played some ragtime.
+improvisation|n|импровизация|making music or words without planning|Jazz is full of improvisation.
+segregation|n|сегрегация|keeping people of different races apart|Segregation ended by law in the 1960s.
+authoritarian|adj|авторитарный|making people obey without any freedom|He grew up under an authoritarian government.
+apartheid|n|апартеид|the old South African system that kept races apart|Apartheid ended in 1994.
+implicit|adj|подразумеваемый|meant but not said openly|There was implicit criticism in her answer.
+moderation|n|умеренность|not doing too much of something|Eat sweets in moderation.
+eudaimonia|n|эвдемония (др.-греч. «благая жизнь»)|an old Greek word for a good and full life|For him, eudaimonia meant living well with others.
+subjective|adj|субъективный|based on personal feelings, not facts|Beauty is subjective.
+incompatible|adj|несовместимый|not able to work or live together|The two programs are incompatible.
+primate|n|примат|an animal like a monkey, ape, or human|Monkeys are primates.
+selfishness|n|эгоизм|thinking only about yourself|His selfishness hurt the family.
+overheard|v|подслушал, случайно услышал|heard something that others said to each other|I overheard them in the kitchen.
+sewage|n|сточные воды|dirty water from toilets and kitchens|Sewage ran into the river.
+sewer|n|канализационная труба|a pipe under the ground for dirty water|A rat came out of the sewer.
+stench|n|вонь|a very bad smell|The stench came from the old fridge.
+overpowering|adj|невыносимо сильный|too strong|The smell was overpowering.
+overpower|v|подавлять, быть слишком сильным|to be too strong for someone or something|The spice overpowers the fish.
+miasma|n|миазмы («дурной воздух»)|bad air that people once thought made them ill|Doctors believed in miasma for centuries.
+intercept|v|перехватывать|to stop something on its way|The police intercepted the letter.
+embankment|n|набережная, насыпь|a wall of earth or stone beside a river|We walked along the embankment.
+autobiography|n|автобиография|the story of your life, written by you|I read the singer's autobiography.
+byproduct|n|побочный продукт|something extra that is made when you make something else|Whey is a byproduct of cheese.
+observatory|n|обсерватория|a building from which scientists watch the stars|The observatory is on a mountain.
+photographic|adj|фотографический|connected with photos|He bought some photographic paper.
+brightness|n|яркость|how strong a light is|Turn down the brightness of the screen.
+spectra|n|спектры (ед. ч. spectrum)|bands of colors that light can be divided into|The spectra of two stars were different.
+consequential|adj|значительный, важный|having important results|It was a consequential decision.
+uncredited|adj|неупомянутый, непризнанный|without the name of the person who did the work|She was the uncredited author of the song.
+imaginable|adj|какой только можно представить|that you can think of|They sell every color imaginable.
+tangible|adj|осязаемый, ощутимый|real, that you can touch or see|We need tangible results.
+intangible|adj|нематериальный|that you can't touch|Friendship is an intangible gift.
+recipient|n|получатель|a person who gets something|The recipient must sign here.
+considerate|adj|внимательный к другим|thinking about the feelings of others|It was considerate of you to call.
+norm|n|норма|what is usual and accepted|Large families were the norm then.
+intriguing|adj|интригующий|very interesting because it is strange|He gave an intriguing answer.
+intrigued,intrigue|adj|заинтригованный|very interested in something strange|Intrigued, I opened the box.
+ridicule|v|высмеивать|to laugh at someone in an unkind way|They ridiculed his idea.
+seemingly|adv|на первый взгляд, вроде бы|as it looks, but maybe not really|It was a seemingly easy question.
+shipment|n|партия товара, груз|goods that are sent together|The shipment arrived a week late.
+insulation|n|изоляция, утеплитель|material that keeps heat in or out|The house needs better insulation.
+insulated|adj|утеплённый, изолированный|covered so that heat can't get in or out|The insulated cup keeps coffee hot.
+sawdust|n|опилки|small bits of wood left after cutting|The floor was covered in sawdust.
+lumber|n|пиломатериалы|wood cut for building|A truck brought the lumber.
+icebox|n|ледник (ящик со льдом)|an old kind of fridge with a block of ice inside|Milk was kept in the icebox.
+refrigeration|n|охлаждение|keeping food cold|Meat goes bad without refrigeration.
+entrepreneurship|n|предпринимательство|starting and running your own business|He teaches entrepreneurship.
+informally|adv|неофициально, непринуждённо|in a relaxed way, without rules|We met informally over coffee.
+absenteeism|n|прогулы|often not coming to work or school|The company has a problem with absenteeism.
+oddly|adv|как ни странно|in a strange way|Oddly, nobody asked my name.
+ledger|n|бухгалтерская книга|a book in which money or goods are written down|He wrote every sale in the ledger.
+shyly|adv|застенчиво|in a shy way|She smiled shyly.
+dent|v|сделать вмятину|to make a small hollow in metal by hitting it|Someone dented my car.
+cramped|adj|тесный|too small for the people in it|Four of us lived in a cramped flat.
+quay|n|причал|a place where boats stop to load|The ship stood at the quay.
+rebalance|v|восстановить баланс|to make things equal or right again|He tried to rebalance work and family.
+cuisine|n|кухня (страны)|the cooking of a country or place|I love Thai cuisine.
+culinary|adj|кулинарный|connected with cooking|She went to a culinary school.
+hierarchy|n|иерархия|a system in which some people are above others|There is a strict hierarchy in the army.
+mise|n|mise en place — всё на своих местах (фр.)|French "mise en place": having everything ready before you cook|Good cooking starts with mise en place.
+apologetic|adj|извиняющийся|showing that you are sorry|He gave an apologetic smile.
+reliability|n|надёжность|the quality of always working well|This car is known for its reliability.
+reliably|adv|надёжно|in a way that you can trust|The old clock works reliably.
+lens|n|линза|a curved piece of glass|The lens of my camera is dirty.
+spotless|adj|безупречно чистый|perfectly clean|Her kitchen is spotless.
+gull|n|чайка|a white and gray sea bird|A gull stole my sandwich.
+foghorn|n|туманный горн|a loud horn that warns ships in fog|We heard a foghorn in the night.
+jetty|n|причал, пирс|a long, narrow place where small boats stop|The boys were fishing from the jetty.
+obsolete|adj|устаревший|no longer used because there is something newer|Tapes are obsolete now.
+homelessness|n|бездомность|the state of having no home|The city is fighting homelessness.
+irreplaceable|adj|незаменимый|so special that nothing can take its place|These photos are irreplaceable.
+erase|v|стирать|to remove completely|Please erase the board.
+instructive|adj|поучительный|teaching you something useful|It was an instructive mistake.
+reign|n|правление (монарха)|the time when a king or queen rules|It was built during the reign of Queen Victoria.
+instability|n|нестабильность|the state of changing in a dangerous way|Political instability scared the tourists.
+patronage|n|покровительство, поддержка|money and help from a rich person or the state|The artist lived on the patronage of a duke.
+cinematic|adj|кинематографичный|like in a movie|The view was almost cinematic.
+unreadable|adj|нечитаемый|impossible to read|His handwriting is unreadable.
+pastel|adj|пастельный|(about colors) soft and pale|The bedroom is painted in pastel colors.
+cloudless|adj|безоблачный|with no clouds|It was a hot, cloudless day.
+vendor|n|уличный торговец, продавец|a person who sells things, often in the street|A vendor sold us two ice creams.
+pavement|n|мостовая, тротуар|the hard surface of a street|The pavement was wet.
+fado|n|фаду (португальские грустные песни)|sad traditional songs from Portugal|We listened to fado in a small bar.
+melancholic|adj|меланхоличный|sad in a quiet way|He played a melancholic song.

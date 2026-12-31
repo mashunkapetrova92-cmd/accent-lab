@@ -1,0 +1,33 @@
+skip: more|adv, saw|v, go|n, stay|n, like|conj, singe|v, found|v
+rest|n @the \[rest\] of|\[rest\] are > the rest|n|остаток, остальное|the part that is left|I ate half the pizza and gave the rest to Tom.
+stick|v @\[stuck > stuck|adj|застрявший|not able to move or get out|We were stuck in traffic for an hour.
+shadow|v > shadow|n|тень|a dark shape that something makes when it blocks the light|In the evening, our shadows were very long.
+lay|v @it \[lay\] down > lay down|v|лёг, легла (от lie down)|past form of "lie down": put its body in a flat position|The dog lay down near the door.
+tire|v > tire|n|шина|the rubber part around a wheel|My car needs four new tires.
+patch|n @small \[patch\] on the > patch|n|заплатка|a small piece of material that covers a hole|She sewed a patch on his jeans.
+pump|n @\[pumped\] up > pump up|v|накачивать|to fill something with air|Can you pump up this ball?
+cast|n > cast|n|гипс|a hard cover that keeps a broken bone still|He had a cast on his arm for a month.
+total|n @In \[total > in total|phrase|всего, в общей сложности|when you count everything together|There were fifty guests in total.
+beat|v @heart was \[beating > beat|v|биться (о сердце)|(about the heart) to move again and again|My heart beats fast when I run.
+excuse|v @\[Excuse\] me > excuse me|phrase|извините|polite words to get someone's attention|Excuse me, where is the station?
+rare|adj > rare|adj|редкий|not common; not seen or found often|This is a very rare flower.
+resolution|n @Year's \[resolution > New Year's resolution|n|новогоднее обещание себе|a promise to yourself to do something better in the new year|Her New Year's resolution is to read more.
+signal|n @have a \[signal > signal|n|связь (в телефоне)|the connection that lets a phone work|There is no signal in the mountains.
+film|v @a \[film > film|n|фильм|a movie|We watched an old film last night.
+bow|n > bow|n|бант|a knot with two loops, used as decoration|The present had a red bow on it.
+forth|adv @back and \[forth > back and forth|adv|туда-сюда|in one direction and then back again, many times|He walked back and forth across the room.
+collar|n > collar|n|ошейник|a band around a dog's or cat's neck|Our dog has a red collar with his name on it.
+trunk|n @with her \[trunk > trunk|n|хобот|the long nose of an elephant|The elephant took the apple with its trunk.
+scramble|v @\[scrambled\] eggs > scrambled eggs|n|яичница-болтунья|eggs that you mix together while you cook them|I had scrambled eggs for breakfast.
+say|n @\[saying > saying|n|поговорка|a short, wise sentence that people often repeat|My grandmother has a saying for everything.
+stress|v @\[stressed > stressed|adj|в стрессе, напряжённый|too worried or tired to relax|I always feel stressed before exams.
+roll|v @\[roll\] pasta > roll|v|раскатывать|to make something flat with a round tool|Roll the dough until it is very thin.
+neglect|n @they \[neglect > neglect|v|не уделять внимания, забрасывать|to not give enough care or attention to someone or something|Don't neglect your health.
+alert|v @more \[alert > alert|adj|бодрый, внимательный|awake and able to think clearly|Coffee helps me stay alert.
+refresh|v @\[refreshed > refreshed|adj|отдохнувший, посвежевший|feeling fresh and full of energy again|I woke up refreshed after a long sleep.
+scroll|n @\[scroll(ing)?\] > scroll|v|листать (на экране)|to move text or pictures up or down on a screen|She scrolled through her photos.
+grounds|n @coffee \[grounds > coffee grounds|n|кофейная гуща|the small pieces of coffee that are left after you make a drink|Put the coffee grounds in the garden.
+roast|adj @\[roasted > roasted|adj|жареный (без масла, в печи)|cooked with dry heat, for example in an oven|I love roasted nuts.
+flexible|adj > flexible|adj|гибкий, легко приспосабливающийся|able to change easily when things are different|My work hours are flexible.
+media|n @social \[media > social media|n|социальные сети|websites and apps where people share messages and pictures|She spends an hour a day on social media.
+panel|n > panel|n|панель|a flat piece of material; a solar panel makes electricity from the sun|There are twenty panels on the roof.

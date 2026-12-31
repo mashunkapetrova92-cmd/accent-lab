@@ -1,0 +1,36 @@
+pepper|n @\[peppers\] > pepper|n|сладкий перец|a green, red, or yellow vegetable|I cut the red pepper for the salad.
+move|v @clouds \[move > move|v|двигаться|to change place or position|The clouds move fast today.
+clear|adj @clean and \[clear > clear|adj|прозрачный, чистый|that you can see through|The lake is so clear that you can see the fish.
+against|prep > against|prep|против|playing or fighting with the other side|Our team played against a school from Boston.
+around|adv @\[around\]|\[around > around|adv|вокруг, туда-сюда|in different directions or in a circle|The dog ran around in the yard.
+mint|n > mint|n|мята|a green plant with a fresh taste|Put some mint in the lemonade.
+neat|adj > neat|adj|аккуратный|tidy and in good order|Her desk is always neat.
+element|n @new \[elements > element|n|химический элемент|one of the basic substances that everything is made of|Gold and oxygen are elements.
+waste|n @lot of \[waste > waste|n|отходы, мусор|things that people throw away|We should make less waste at home.
+kindly|adv @laughed \[kindly > kindly|adv|доброжелательно|in a nice and friendly way|"Don't worry," she said kindly.
+rest|n > rest|v|отдыхать|to relax and not work|You are tired, go and rest.
+taste|n @a \[taste\] of > taste|n|кусочек на пробу|a small bit of food to try|Have a taste of this cheese.
+underground|adj > underground|adv|под землёй|below the ground|The train goes underground here.
+blade|n > blade|n|лопасть (ветряка)|one of the long, flat arms of a windmill or fan|The blades of the fan turned slowly.
+originally|adv > originally|adv|первоначально|at the beginning, before things changed|The hotel was originally a school.
+walker|n > walker|n|пешеход, любитель ходьбы|a person who walks|She is a fast walker.
+carve|v > carve|v|вырезать, высекать|to cut wood or stone to make a shape|He carved a small bird from wood.
+refreshing|adj > refreshing|adj|освежающий|making you feel cool and less tired|Cold lemonade is so refreshing.
+fiber|n > fiber|n|волокно|a very thin thread|This sweater is made of soft fibers.
+separate|v @just \[separated > separate|v|расставаться, разойтись|to stop living together as a couple|His parents separated last year.
+separate|v > separate|v|отделять|to keep two things apart|Separate the white clothes from the dark ones.
+soak|v @\[soaking\] wet > soaking wet|adj|промокший насквозь|completely wet|We came home soaking wet.
+review|v > review|v|писать отзывы|to write your opinion of a hotel, book, or movie|She reviews films for a newspaper.
+genuine|adj @\[genuine\] interest > genuine|adj|искренний|real and honest|He gave me a genuine smile.
+genuinely|adv > genuinely|adv|искренне, по-настоящему|really and honestly|She was genuinely surprised.
+carrier|n @\[Carrier\] pigeon > carrier pigeon|n|почтовый голубь|a bird that can carry a small letter back to its home|A carrier pigeon brought the news.
+unoccupied|adj @\[unoccupied\] time > unoccupied|adj|ничем не занятый|with nothing to do|Unoccupied children get bored quickly.
+acoustic|adj > acoustic|adj|звуковой, акустический|connected with sound|The hall has good acoustic qualities.
+imposition|n > imposition|n|навязывание|making people accept something they don't want|They saw the new rule as an imposition.
+isolated|adj @feel \[isolated > isolated|adj|оторванный от людей, одинокий|alone and without friends|She felt isolated in the new city.
+isolated|adj @\[isolated\] individuals > isolated|adj|отдельный, разрозненный|separate, not connected with others|These are not isolated cases.
+application|n > application|n|заявление, заявка|a written request for a job or a place at a school|I sent my application yesterday.
+legend|n > legend|n|легенда|an old story that may or may not be true|The legend tells of a sleeping giant.
+understanding|n > understanding|n|понимание|knowing what something means or how it works|The book gives you a better understanding of history.
+profound|adj > profound|adj|глубокий, серьёзный|very great or very serious|The book had a profound effect on me.
+cabin|n @small \[cabin\] with a bed > cabin|n|каюта, комнатка|a small room to sleep in, for example on a ship|Our cabin had a round window.

@@ -1,4 +1,4 @@
-import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useState, type KeyboardEvent } from 'react';
 import Icon from '../components/Icon';
 import { ErrorBox, Loading, ScoreRing, Sheet } from '../components/ui';
 import { RecordButton, useRecorder } from '../components/Recorder';
@@ -9,6 +9,7 @@ import { setSettings, touch, useAsync, useStore } from '../lib/store';
 import { align, heardTokens } from '../lib/text';
 import { back } from '../router';
 import WordSheet from './reading/WordSheet';
+import GlossCard from './reading/GlossCard';
 import SentenceSheet from './reading/SentenceSheet';
 import ReadingResults from './reading/ReadingResults';
 import type { Assessment } from '../assess/types';
@@ -29,6 +30,8 @@ export default function Reader({ id }: { id: string }) {
 
 type Res = { r: Assessment; scope: string; first: number; saved?: boolean };
 const PI_KEY = (id: string) => 'accentlab.para.' + id;
+const HINT = 'accentlab.glosshint';
+const hinted = () => { try { return !!localStorage.getItem(HINT); } catch { return true; } };
 const loadPi = (id: string, n: number) => { try { const v = Number(localStorage.getItem(PI_KEY(id))); return Number.isFinite(v) && v >= 0 && v <= n ? v : 0; } catch { return 0; } };
 
 function ReaderInner({ story }: { story: Story }) {
@@ -45,6 +48,8 @@ function ReaderInner({ story }: { story: Story }) {
   const [pos, setPos] = useState(0);
   const [study, setStudy] = useState(false);
   const [wordSheet, setWordSheet] = useState<number | null>(null);
+  const [card, setCard] = useState<{ i: number; el: HTMLElement } | null>(null);
+  const [hint, setHint] = useState(() => !hinted());
   const [sentSheet, setSentSheet] = useState<number | null>(null);
   const [feat, setFeat] = useState<Record<string, boolean>>({ stress: true, weak: true, link: true, flap: true, r: false, tune: true });
   const [results, setResults] = useState<Record<number, Res>>({});
@@ -53,6 +58,7 @@ function ReaderInner({ story }: { story: Story }) {
 
   const sents = useMemo(() => story.paragraphs.flatMap(p => p.sents), [story]);
   const toks = useMemo(() => story.paragraphs.flatMap(p => p.sents.flatMap(s => s.toks)), [story]);
+  const gloss = useMemo(() => new Map((story.gloss || []).flatMap(g => g.i.map(i => [i, g] as const))), [story]);
   const T = slow ? story.slowTimes! : story.times;
   const file = slow ? story.slowAudio! : story.audio;
   useEffect(() => { preload([file]); }, [file]);
@@ -108,7 +114,7 @@ function ReaderInner({ story }: { story: Story }) {
     if (was) setTimeout(() => playIn(NF, NT, p, NT[range[1] - 1][1] + 0.2), 30);
   };
   useEffect(() => () => stopAudio(), []);
-  useEffect(() => { stopAudio(); setCur(-1); setPos(pStart); setLive(new Set()); rec.reset(); }, [pi]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { stopAudio(); setCard(null); setCur(-1); setPos(pStart); setLive(new Set()); rec.reset(); }, [pi]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (!playing && cur < 0) setPos(pStart); }, [slow]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const keys = useMemo(() => story.keys.slice(range[0], range[1]), [story, range]);
@@ -131,9 +137,17 @@ function ReaderInner({ story }: { story: Story }) {
     return k >= 0 && k < result.r.words.length ? result.r.words[k] : null;
   };
 
+  const closeCard = useCallback(() => setCard(null), []);
+  const openWord = (t: Tok, el: HTMLElement) => {
+    touch();
+    if (study || !gloss.has(t.i)) { setCard(null); setWordSheet(t.i); return; }
+    setCard(c => c?.i === t.i ? null : { i: t.i, el });
+    if (hint) { setHint(false); try { localStorage.setItem(HINT, '1'); } catch { /* ignore */ } }
+  };
   const renderTok = (t: Tok, s: { a: number; b: number; tune: string }, last: boolean) => {
     const f = t.f || 0;
-    const cls = ['tok'];
+    const cls = ['tok'], gl = !study && gloss.has(t.i);
+    if (gl) cls.push('gl'); if (card?.i === t.i) cls.push('open');
     if (t.i === cur) cls.push('now'); else if (curSent >= 0 && t.i >= sents[curSent].a && t.i < sents[curSent].b) cls.push('sent');
     if (study) {
       if (feat.stress && f & F.CONTENT) cls.push('content');
@@ -147,7 +161,8 @@ function ReaderInner({ story }: { story: Story }) {
     }
     return (
       <Fragment key={t.i}>
-        {t.pre}<span className={cls.join(' ')} onClick={() => { touch(); setWordSheet(t.i); }}>{t.d}</span>{t.post}
+        {t.pre}<span className={cls.join(' ')} onClick={e => openWord(t, e.currentTarget)}
+          {...(gl ? { role: 'button', tabIndex: 0, 'aria-expanded': card?.i === t.i, onKeyDown: (e: KeyboardEvent<HTMLElement>) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openWord(t, e.currentTarget); } } } : {})}>{t.d}</span>{t.post}
         {study && feat.tune && last && s.tune !== 'none' && <span className="into" aria-label={s.tune === 'rise' ? tr('rising intonation') : tr('falling intonation')}>{s.tune === 'rise' ? '↗' : '↘'}</span>}
         {study && feat.link && f & F.LINK ? <span className="lk" aria-hidden="true">‿</span> : ' '}
       </Fragment>
@@ -179,7 +194,7 @@ function ReaderInner({ story }: { story: Story }) {
       {para ? (<>
         <div className="row para-head">
           <div className="grow"><b>{trx('Paragraph {0}', pi + 1)}</b> <span className="muted">{trx('of {0}', nP)}</span></div>
-          <button className="chip" aria-pressed={study} onClick={() => setStudy(v => !v)}>{tr('Study marks')}</button>
+          <button className="chip" aria-pressed={study} onClick={() => { setCard(null); setStudy(v => !v); }}>{tr('Study marks')}</button>
         </div>
         {study && (
           <div className="feature-toggles">
@@ -187,6 +202,7 @@ function ReaderInner({ story }: { story: Story }) {
           </div>
         )}
 
+        {hint && !study && para.sents.some(s => s.toks.some(t => gloss.has(t.i))) && <p className="gl-hint">{tr('Tap an underlined word to see what it means.')}</p>}
         <article className={`passage${study ? ' study' : ''}`} lang="en-US">
           <p>
             {para.sents.map(s => {
@@ -199,6 +215,7 @@ function ReaderInner({ story }: { story: Story }) {
               );
             })}
           </p>
+          {card && toks.some(t => t.i === card.i) && <GlossCard key={card.i} story={story} tok={toks.find(t => t.i === card.i)!} g={gloss.get(card.i)!} anchor={card.el} onClose={closeCard} onMore={() => { setWordSheet(card.i); setCard(null); }} />}
         </article>
 
         {result && (

@@ -1,0 +1,35 @@
+skip: sound|adj, buzz|n
+present|v @\[present\] their dishes > present|v|подавать, представлять|to show or offer something in a certain way|The chef presents every dish like a work of art.
+shift|n @clock \[shifts > shift|v|сдвигаться|to move or change a little|The wind shifted to the north.
+shift|n > shift|n|смена (рабочая)|a period of work, for example at night or in the morning|She works the night shift at the hospital.
+line|v @\[lined\] up > line up|v|выстраиваться в очередь|to stand one behind another and wait|People lined up to buy tickets.
+mold|n > mold|n|плесень|a soft green or gray growth on old food or in wet places|There was mold on the old bread.
+exhaust|v @\[exhausted > exhausted|adj|измученный, без сил|very, very tired|I was exhausted after the long flight.
+particular|adj @in \[particular > in particular|phrase|в особенности|especially; more than others|I love fruit, mangoes in particular.
+stake|n > stake|n|кол|a strong pointed stick|They tied the young tree to a stake.
+treat|v > treat|v|обращаться (с кем-то)|to behave toward someone in a certain way|She treats her dog like a child.
+will|n > will|n|завещание|a legal paper that says who gets your things after you die|He left the house to his niece in his will.
+question|v > question|v|ставить под сомнение|to have or show doubts about something|Nobody questioned her decision.
+estimate|n > estimate|n|приблизительная оценка|a guess about a size, number, or cost|By my estimate, the trip will take two hours.
+clutter|n @\[cluttered > cluttered|adj|захламлённый|full of too many things in no order|His desk is so cluttered that he can't find a pen.
+fraction|n > fraction|n|малая доля|a small part of something|I paid only a fraction of the full price.
+multiply|v > multiply|v|размножаться, множиться|to grow quickly in number|Rabbits multiply very fast.
+investigate|v > investigate|v|исследовать, разбираться|to try to find out the facts about something|I heard a noise and went downstairs to investigate.
+cause|n > cause|n|причина|the reason why something happens|The cause of the fire is still unknown.
+staple|n > staple|n|металлическая скоба|a small piece of bent metal that holds things together|He pulled the old staples out of the wood.
+lodge|v @\[lodged > lodged|adj|застрявший|stuck firmly in a place|A fish bone was lodged in his throat.
+gig|n @\[gigs?\] (economy|worker|work)|\[Gig\] > gig economy, gig work|n|экономика разовых заказов, подработки|work that is made of many short jobs, not one permanent job|Many drivers and couriers do gig work.
+gig|n > gig|n|разовая работа, подработка|a single short job|He takes gigs as a photographer on weekends.
+plaque|n > plaque|n|табличка, мемориальная доска|a flat metal or stone sign with words on it, fixed to a wall|A plaque on the wall says that a famous writer lived here.
+flicker|n @lights \[flickered > flicker|v|мерцать, мигать|to shine in a weak way, going on and off|The candle flickered in the wind.
+flicker|n > flicker|n|проблеск, отблеск|a small feeling or light that is there for only a moment|I saw a flicker of hope in her eyes.
+recharge|v > recharge|v|восстанавливать силы|to rest and get your energy back|I need a quiet weekend to recharge.
+vicious|adj @\[vicious\] c > vicious circle|n|порочный круг|a situation in which one problem causes another, and that makes the first one worse|Bad sleep and stress can become a vicious circle.
+rift|n > rift|n|разлом, глубокая трещина|a long, deep crack in the ground or in rock|A deep rift runs along the ocean floor.
+unsettle|v @\[unsettled > unsettled|adj|неспокойный, без постоянства|with many changes and no calm|He had an unsettled childhood and went to nine schools.
+coverage|n @internet \[coverage > coverage|n|покрытие, охват|how large an area a service reaches|The phone coverage is poor in the mountains.
+deprivation|n @sleep \[deprivation > sleep deprivation|n|недостаток сна|the state of not getting enough sleep|Sleep deprivation makes it hard to think clearly.
+echo|v > echo|v|перекликаться, вторить|to repeat or be very similar to an idea or words|Her words echoed what my father used to say.
+reconcile|v > reconcile|v|согласовать, примирить (идеи)|to make two different ideas work together|It is hard to reconcile a busy job with family life.
+perch|v @\[perched > perched|adj|примостившийся (на краю, на высоте)|in a high place or near the edge of something|A small white church is perched on the cliff.
+chill|n @\[chills > chills|n|озноб|a feeling of being cold when you are ill|He had a fever and chills all night.

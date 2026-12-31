@@ -32,7 +32,8 @@ export function loadSounds(): Promise<SoundsData> {
   })).catch(e => { sounds = null; throw e; });
 }
 export const loadLibrary = () => getJSON<StoryMeta[]>('data/stories/index.json');
-export const loadStory = (id: string) => getJSON<Story>(`data/stories/${id}.json`).then(s => {
+export const loadStory = (id: string) => Promise.all([getJSON<Story>(`data/stories/${id}.json`), loadRu('gloss')]).then(([s, ru]) => {
+  for (const g of s.gloss || []) g.r = ru[`${g.w}|${g.d}`];
   if (!s.keys) s.keys = s.paragraphs.flatMap(p => p.sents.flatMap(x => x.toks.flatMap(t => t.n.map(key))));
   return s;
 });

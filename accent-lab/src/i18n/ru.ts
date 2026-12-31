@@ -794,6 +794,8 @@ const RU: Record<string, string> = {
   "Safe: {0}": "Не сгорит: {0}",
   "Word recognition checks whether each word was understood. It cannot hear vowel quality, stress or intonation; Azure (Settings) scores sound by sound.": "Распознавание проверяет, понятно ли каждое слово. Качество гласных, ударение и интонацию оно не слышит; каждый звук оценивает Azure (Настройки).",
   "· paragraph {0}": "· абзац {0}",
+  "Tap an underlined word to see what it means.": "Нажмите на подчёркнутое слово, и появится перевод.",
+  "Pronunciation": "Произношение",
   "noun": "существительное",
   "verb": "глагол",
   "adjective": "прилагательное",

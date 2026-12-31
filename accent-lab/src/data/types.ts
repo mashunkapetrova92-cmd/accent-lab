@@ -39,7 +39,10 @@ export const F = { FLAP: 1, LINK: 2, WEAK: 4, CONTENT: 8, RHOTIC: 16, HOMOGRAPH:
 export interface Tok { d: string; pre?: string; post?: string; n: string[]; i: number; f?: number }
 export interface Sent { toks: Tok[]; tune: 'fall' | 'rise' | 'none'; a: number; b: number; ipa: string; ph?: string[] }
 export interface Para { sents: Sent[] }
+/** a hard or rare word of a text: its places (token indexes), dictionary form, part of speech, simple definition, example, Russian */
+export interface Gloss { i: number[]; w: string; p: string; d: string; e: string; r?: string }
 export interface Story {
+  gloss?: Gloss[];
   level?: Level;
   id: string; title: string; topic: string; words: number; minutes: number;
   paragraphs: Para[]; keys: string[]; ipa: Record<string, string>; audio: string; times: [number, number][];
