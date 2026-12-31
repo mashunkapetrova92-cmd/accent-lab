@@ -47,6 +47,7 @@ interface State {
   activity: Record<string, number>; // yyyy-mm-dd -> seconds
   known: Record<string, number>; // vocabulary 'LEVEL|word|pos' -> time marked as known
   vset: Record<string, number>; // the words being learned now (up to SET_MAX) -> strength 0..SET_GOAL
+  vwait: string[]; // words from the texts that wait for a place in the set, oldest first
   grammar: Record<string, GrammarProgress>;
   gmiss: string[]; // grammar questions answered wrong, newest last
   gbest: Record<string, number>; // best results of the grammar games
@@ -60,10 +61,10 @@ interface State {
 
 const DEFAULT_SETTINGS: Settings = { engine: 'auto', azureEndpoint: '', slowReading: false, hvpt: true };
 const EMPTY_PLAN: Plan = { sounds: {}, done: {} };
-let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
+let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, vwait: [], grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
 const subs = new Set<() => void>();
 const emit = () => subs.forEach(f => f());
-const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'grammar', 'gmiss', 'gbest', 'phrasal', 'pmiss', 'irr', 'imiss', 'plan', 'settings'] as const;
+const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'vwait', 'grammar', 'gmiss', 'gbest', 'phrasal', 'pmiss', 'irr', 'imiss', 'plan', 'settings'] as const;
 
 export async function init() {
   const vals = await Promise.all(KEYS.map(k => db.get<unknown>(k)));
@@ -240,7 +241,7 @@ export const SET_MAX = 10;
 export const SET_GOAL = 5;
 export function setKnown(k: string, on: boolean) {
   const next = { ...state.known };
-  if (on) { next[k] = Date.now(); setLearning(k, false); } else delete next[k];
+  if (on) { next[k] = Date.now(); setLearning(k, false); if (state.vwait.includes(k)) waitWord(k, false); } else delete next[k];
   update('known', next);
 }
 /** put a word into the set or take it out; false when there is no room left */
@@ -251,11 +252,21 @@ export function setLearning(k: string, on: boolean): boolean {
   else {
     if (Object.keys(next).length >= SET_MAX) return false;
     next[k] = 0;
+    if (state.vwait.includes(k)) waitWord(k, false);
     if (state.known[k]) { const rest = { ...state.known }; delete rest[k]; update('known', rest); }
   }
   update('vset', next);
   return true;
 }
+export function waitWord(k: string, on: boolean) { update('vwait', on ? [...state.vwait.filter(x => x !== k), k] : state.vwait.filter(x => x !== k)); }
+/** a word from a text: into the set, or into the queue when the set is full; tapped again: out */
+export function learnWord(k: string) {
+  if (k in state.vset) { setLearning(k, false); fillSet(); }
+  else if (state.vwait.includes(k)) waitWord(k, false);
+  else if (!setLearning(k, true)) waitWord(k, true);
+}
+/** free places are taken by the words that wait */
+export function fillSet() { while (state.vwait.length && Object.keys(state.vset).length < SET_MAX) { const k = state.vwait[0]; waitWord(k, false); setLearning(k, true); } }
 /** after a game: words answered well grow stronger, the others weaker */
 export function trainWords(delta: Record<string, number>) {
   const next = { ...state.vset };
@@ -266,7 +277,7 @@ export function trainWords(delta: Record<string, number>) {
 export function graduateWords(ks: string[]) {
   const set = { ...state.vset }, known = { ...state.known };
   for (const k of ks) { delete set[k]; known[k] = Date.now(); }
-  update('vset', set); update('known', known);
+  update('vset', set); update('known', known); fillSet();
 }
 
 // ---------- course ----------
@@ -289,7 +300,7 @@ export function setSettings(p: Partial<Settings>) { update('settings', { ...stat
 
 export async function resetAll() {
   await db.clearAll();
-  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: state.settings };
+  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, vwait: [], grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: state.settings };
   emit();
   db.set('settings', state.settings);
 }

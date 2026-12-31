@@ -24,7 +24,7 @@ haggis|n|хаггис (шотландское блюдо из бараньих �
 noodle|n|лапша|a long, thin strip of food made from flour and water|I love soup with noodles.
 jellyfish|n|медуза|a soft sea animal that can sting|Don't swim here, there are jellyfish.
 dairy|n|молочная ферма; молочные продукты|a place where milk and cheese are made; also food made from milk|Our cheese comes from a dairy near the village.
-upside|adv|upside down — вверх дном, вверх ногами|"upside down" means with the top part at the bottom|The picture is upside down.
+upside=upside down|adv|вверх дном, вверх ногами|with the top part at the bottom|The picture is upside down.
 glue|n|клей|something sticky that you use to join things together|Fix the cup with strong glue.
 sled|n|сани, санки|a thing you sit on to move over snow|The children went down the hill on a sled.
 lemongrass|n|лемонграсс, лимонная трава|a plant with a lemon smell used in Asian cooking|This tea is made with lemongrass.
@@ -52,9 +52,9 @@ great-grandfather|n|прадедушка|the father of your grandfather or grand
 clean-up|n|уборка|the act of making a place clean|After the party we did a quick clean-up.
 icing|n|глазурь|a sweet cover for cakes made from sugar|The cake had white icing on top.
 basics|n|основы|the first and most important things to learn|First, you need to learn the basics.
-sewing|n|шитьё; sewing machine — швейная машинка|joining cloth with a needle and thread; a sewing machine does this|My mother has an old sewing machine.
+sewing=sewing machine|n|швейная машинка|a machine that joins cloth with a needle and thread|My mother has an old sewing machine.
 rooftop|n|крыша (верхняя поверхность)|the top of a building|We had coffee on the rooftop.
-led|n|светодиодный (LED)|a kind of lamp that uses very little electricity|LED lamps last for many years.
+led=LED|n|светодиодный (о лампе)|a kind of lamp that uses very little electricity|LED lamps last for many years.
 pesticide|n|пестицид, средство от вредителей|a chemical that kills insects that eat plants|This farmer doesn't use pesticides.
 renewable|adj|возобновляемый (об энергии)|(about energy) that comes from the sun, wind, or water and never runs out|Wind is a renewable source of energy.
 activate|v|активировать, включать|to make something start working|Press here to activate the alarm.
@@ -62,7 +62,7 @@ responsibly|adv|ответственно|in a careful and sensible way|Please dr
 espresso|n|эспрессо|strong black coffee in a small cup|He drinks an espresso after lunch.
 cappuccino|n|капучино|coffee with hot milk and foam on top|One cappuccino, please.
 iced|adj|со льдом|cooled with ice|I'd like an iced tea.
-condense|v|condensed milk — сгущённое молоко|"condensed milk" is thick, sweet milk from a can|She adds condensed milk to her coffee.
+condense=condensed milk|n|сгущённое молоко|thick, sweet milk from a can|She adds condensed milk to her coffee.
 foam|n|пена|a mass of very small bubbles|There was white foam on top of the milk.
 exaggerated|adj|преувеличенный|made to seem bigger, better, or worse than it is|The stories about him are exaggerated.
 brisk|adj|быстрый, энергичный|quick and full of energy|We took a brisk walk before breakfast.
@@ -71,11 +71,11 @@ podcast|n|подкаст|a radio show that you can listen to online|I listen to 
 reportedly|adv|как сообщают, по слухам|people say it is true, but it is not certain|The actor reportedly lives in Spain now.
 mindset|n|образ мыслей, установка|the way a person usually thinks|A positive mindset helps in sport.
 pinch|n|щепотка|a very small amount that you hold between two fingers|Add a pinch of salt.
-scarce|adj|скудный, которого не хватает|if something is scarce, there is not enough of it|Water is scarce in the desert.
+scarce|adj|скудный, которого не хватает|hard to find because there is not enough of it|Water is scarce in the desert.
 forum|n|форум (в интернете)|a website where people discuss things|I found the answer on a forum.
 offline|adv|вне интернета, в реальной жизни|not connected to the internet; in real life|They met online and then offline.
 grasshopper|n|кузнечик|a green insect that can jump very far|A grasshopper jumped onto my hand.
-inertia|n|инерция; sleep inertia — вялость после сна|slowness to start; "sleep inertia" is feeling slow after you wake up|Coffee helps me fight sleep inertia.
+inertia=sleep inertia|n|вялость после сна|the slow, heavy feeling just after you wake up|Coffee helps me fight sleep inertia.
 caffeine|n|кофеин|the thing in coffee and tea that keeps you awake|Green tea has less caffeine than coffee.
 recyclable|adj|пригодный для переработки|that can be used again to make something new|Glass bottles are recyclable.
 technician|n|техник, технический специалист|a person who works with machines or special equipment|A technician came to repair the printer.
@@ -110,14 +110,14 @@ penny-farthing|n|«пенни-фартинг» (велосипед с огром
 rubber|n|резина|a soft material that can bend and keeps water out|These boots are made of rubber.
 predator|n|хищник|an animal that kills and eats other animals|The lion is a dangerous predator.
 respectful|adj|уважительный, почтительный|polite, showing respect|Be respectful to older people.
-mower|n|lawn mower — газонокосилка|a machine that cuts grass|The neighbor's lawn mower is very loud.
+mower=lawn mower|n|газонокосилка|a machine that cuts grass|The neighbor's lawn mower is very loud.
 bacteria|n|бактерии|very small living things; some of them make people ill|Wash your hands to kill bacteria.
 windowsill|n|подоконник|the narrow shelf at the bottom of a window|The cat sleeps on the windowsill.
-fomo|n|FOMO, страх что-то пропустить|short for "fear of missing out": worry that others are having fun without you|Social media gives me FOMO.
-jomo|n|JOMO, радость от того, что пропускаешь|short for "joy of missing out": being happy to stay out of things|JOMO is a quiet evening at home.
+fomo=FOMO|n|страх что-то пропустить|(fear of missing out) worry that others are having fun without you|Social media gives me FOMO.
+jomo=JOMO|n|радость от того, что пропускаешь|(joy of missing out) being happy to stay out of things|JOMO is a quiet evening at home.
 notification|n|уведомление|a short message on your phone that tells you about something new|I turned off all notifications.
 airspace|n|воздушное пространство|the air above a country, where planes fly|The plane left French airspace.
-vacuum|n|vacuum cleaner — пылесос|a "vacuum cleaner" is a machine that cleans floors|The vacuum cleaner is in the closet.
+vacuum=vacuum cleaner|n|пылесос|a machine that cleans floors|The vacuum cleaner is in the closet.
 projector|n|проектор|a machine that shows pictures on a wall or screen|We watched the film with a projector.
 borrower|n|тот, кто берёт взаймы|a person who takes something and must give it back|Borrowers can keep a book for two weeks.
 module|n|модуль, отсек корабля|one separate part of a spacecraft|Three people lived in the module.
@@ -164,7 +164,7 @@ commuter|n|человек, который ездит на работу изда�
 violinist|n|скрипач|a person who plays the violin|The violinist played beautifully.
 canvas|n|холст|strong cloth that artists paint on|There was a big canvas on the wall.
 parcel|n|посылка|something wrapped in paper and sent by mail|A parcel came for you today.
-immune|adj|иммунный; невосприимчивый|safe from an illness or problem; the "immune system" is how your body fights illness|After that winter, I felt immune to the cold.
+immune|adj|иммунный; невосприимчивый|safe from an illness or a problem|After that winter, I felt immune to the cold.
 pyramid|n|пирамида|a huge old building with a square base and a point at the top|We saw the pyramids in Egypt.
 skyline|n|линия горизонта, силуэт города|the shape of buildings against the sky|The city skyline is beautiful at night.
 mat|n|коврик, циновка|a small piece of thick material on the floor|We sat on mats and ate.

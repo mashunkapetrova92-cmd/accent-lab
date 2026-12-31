@@ -30,4 +30,4 @@ grounds|n @coffee \[grounds > coffee grounds|n|кофейная гуща|the sma
 roast|adj @\[roasted > roasted|adj|жареный (без масла, в печи)|cooked with dry heat, for example in an oven|I love roasted nuts.
 flexible|adj > flexible|adj|гибкий, легко приспосабливающийся|able to change easily when things are different|My work hours are flexible.
 media|n @social \[media > social media|n|социальные сети|websites and apps where people share messages and pictures|She spends an hour a day on social media.
-panel|n > panel|n|панель|a flat piece of material; a solar panel makes electricity from the sun|There are twenty panels on the roof.
+panel|n > panel|n|панель|a flat piece of material, for example one that makes electricity from the sun|There are twenty panels on the roof.

@@ -45,7 +45,7 @@ export default function Settings() {
     return () => navigator.serviceWorker?.removeEventListener('message', h);
   }, []);
   // the sound course: its recordings and data; the texts: their recordings, the word recordings and the text data
-  const isText = (f: string) => f.startsWith('audio/p/') || f.startsWith('audio/w/') || f.startsWith('data/stories/') || f === 'data/words.json' || f === 'data/checks.json';
+  const isText = (f: string) => f.startsWith('audio/p/') || f.startsWith('audio/w/') || f.startsWith('audio/t/') || f.startsWith('data/stories/') || f === 'data/words.json' || f === 'data/checks.json';
   // a text's own files: audio/p/<id>-hash.mp3, audio/p/<id>.slow-hash.mp3, data/stories/<id>.json; the word recordings are shared by all levels
   const storyOf = (f: string) => { const m = f.match(/^audio\/p\/(.+?)(?:\.slow)?-[0-9a-f]{8}\.mp3$/) || f.match(/^data\/stories\/(.+)\.json$/); return m && m[1] !== 'index' ? m[1] : null; };
   const group = (g: 'sounds' | 'texts' | 'phrasal') => {
@@ -55,7 +55,7 @@ export default function Settings() {
     if (g === 'sounds') return all.filter(f => !isText(f[0]) && !isPhrasal(f[0]));
     // the build lists each level's files, including only the word recordings its texts use
     const lv = files?.levels?.[dlLevel];
-    if (lv) { const want = new Set([...lv, 'data/stories/index.json', 'data/words.json', 'data/checks.json']); return all.filter(f => want.has(f[0])); }
+    if (lv) { const want = new Set([...lv, 'data/stories/index.json', 'data/words.json', 'data/checks.json']); return all.filter(f => want.has(f[0]) || f[0].startsWith('audio/t/')); }
     return all.filter(f => { if (!isText(f[0])) return false; const id = storyOf(f[0]); return !id || levelOf[id] === dlLevel; });
   };
   const mb = (g: 'sounds' | 'texts' | 'phrasal') => Math.max(1, Math.round(group(g).reduce((a, f) => a + f[1], 0) / 1e6));

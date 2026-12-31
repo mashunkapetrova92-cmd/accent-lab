@@ -31,6 +31,6 @@ with sync_playwright() as pw:
             want=sum(len(g['i']) for g in s['gloss'])
             if seen!=want: print('COUNT',s['id'],seen,want); bad+=1
     p.locator('.gl-more').first.click() if p.locator('.gl-more').count() else None; p.wait_for_timeout(500); print('sheet',p.locator('[role=dialog]').count(),p.locator('.gl-card').count()); p.screenshot(path=S+f'gl-{LANG}-sheet.png'); p.keyboard.press('Escape'); p.wait_for_timeout(400)
-    p.goto(U+'#/reading/a1-a-busy-mom'); p.wait_for_selector('.tok.gl'); p.locator('.tok.gl').first.click(); assert p.locator('.gl-card').count()==1; p.locator('.gl-card .play').click(); p.wait_for_timeout(400); print('playing',p.locator('.gl-card .playing').count()); p.locator('.title-sm').click(); print('closed',p.locator('.gl-card').count()==0,'hint gone',p.locator('.gl-hint').count()==0)
+    p.goto(U+'#/reading/a1-a-busy-mom'); p.wait_for_selector('.tok.gl'); p.locator('.tok.gl').first.click(); assert p.locator('.gl-card').count()==1; p.locator('.gl-card .play').click(); p.wait_for_timeout(400); print('playing',p.locator('.gl-card .playing').count()); p.mouse.click(4,736); print('closed',p.locator('.gl-card').count()==0,'hint gone',p.locator('.gl-hint').count()==0)
     p.locator('.tok:not(.gl)').nth(1).click(); p.wait_for_timeout(300); print('plain word -> sheet',p.locator('.gl-card').count(),p.locator('[role=dialog]').count())
     print(n,'cards, bad',bad,'height',min(hs),max(hs),'errors',errs); b.close()

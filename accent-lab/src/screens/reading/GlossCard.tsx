@@ -3,6 +3,7 @@ import Icon from '../../components/Icon';
 import { PlayButton } from '../../components/ui';
 import { loadWordMap } from '../../data/load';
 import type { Clip, Gloss, Story, Tok } from '../../data/types';
+import { learnWord, touch, useStore } from '../../lib/store';
 import { playRange, stop as stopAudio, usePlaying } from '../../lib/audio';
 import { split } from '../../lib/vocab';
 import { LANG, tr } from '../../i18n';
@@ -13,6 +14,7 @@ export default function GlossCard({ story, tok, g, anchor, onClose, onMore }: { 
   const [pos, setPos] = useState<{ left: number; top: number; up: boolean; tip: number } | null>(null);
   const [map, setMap] = useState<Record<string, Clip> | null>(null);
   const ctx = usePlaying('gloss');
+  const on = useStore(s => g.k in s.vset ? 'set' : s.vwait.includes(g.k) ? 'wait' : '');
   useEffect(() => { loadWordMap().then(setMap).catch(() => setMap({})); }, []);
   // under the word, or above it when the controls at the bottom of the screen would cover the card
   useLayoutEffect(() => {
@@ -26,7 +28,7 @@ export default function GlossCard({ story, tok, g, anchor, onClose, onMore }: { 
       setPos({ left, top: up ? a.top - h.top - el.offsetHeight - 8 : z.bottom - h.top + 8, up, tip: Math.max(16, Math.min(mid - h.left - left, el.offsetWidth - 16)) });
     };
     place(); addEventListener('resize', place); return () => removeEventListener('resize', place);
-  }, [anchor, g]);
+  }, [anchor, g, on]);
   useEffect(() => {
     const down = (e: Event) => { const t = e.target as HTMLElement; if (!box.current?.contains(t) && !t.closest('.tok.gl')) onClose(); };
     const key = (e: KeyboardEvent) => { if (e.key === 'Escape') { onClose(); anchor.focus(); } };
@@ -51,7 +53,10 @@ export default function GlossCard({ story, tok, g, anchor, onClose, onMore }: { 
       </div>
       <p className="gl-mean">{base && <span lang="en">{base}: </span>}{LANG === 'ru' && g.r ? g.r : g.d}</p>
       <p className="gl-ex" lang="en">{ex ? <>{ex[0]}<b>{ex[1]}</b>{ex[2]}</> : g.e}</p>
-      <button className="gl-more" onClick={onMore}>{tr('Pronunciation')}<Icon name="next" size={14} /></button>
+      <div className="gl-foot">
+        <button className="gl-more" onClick={onMore}>{tr('Pronunciation')}<Icon name="next" size={14} /></button>
+        {g.k && <button className={`gl-learn${on ? ' on' : ''}`} aria-pressed={!!on} onClick={() => { touch(); learnWord(g.k); }}>{on && <Icon name="check" size={14} />}{on === 'set' ? tr('Learning') : on ? tr('In the queue') : tr('Learn it')}</button>}
+      </div>
     </div>
   );
 }

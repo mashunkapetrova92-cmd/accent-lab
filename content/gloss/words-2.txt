@@ -88,7 +88,7 @@ workforce|n|рабочая сила, персонал|all the people who work in
 warehouse|n|склад|a very large building where goods are kept|The boxes are in the warehouse.
 invaluable|adj|бесценный|extremely useful|Your advice was invaluable.
 individually|adv|по отдельности|one by one; separately|The chocolates are individually wrapped.
-pickup|n|pickup point — пункт выдачи|a "pickup point" is a place where you collect something you ordered|The pickup point is open until nine.
+pickup=pickup point|n|пункт выдачи|a place where you collect something you ordered|The pickup point is open until nine.
 tapper|n|тот, кто отстукивает ритм|a person who hits something lightly to make a beat|The tapper hit the table with his finger.
 overtourism|n|чрезмерный туризм|too many tourists in one place|Venice suffers from overtourism.
 hiker|n|турист, идущий пешком|a person who takes long walks in nature|We met two hikers on the path.
@@ -170,10 +170,11 @@ arrowhead|n|наконечник стрелы|the sharp end of an arrow|The chil
 soy|n|соя|a plant with beans that have a lot of protein|This milk is made from soy.
 texture|n|текстура, консистенция|how something feels when you touch or eat it|I like the texture of this bread.
 algae|n|водоросли|very simple plants that live in water|The pond is green with algae.
-marrow|n|bone marrow — костный мозг|the soft part inside bones|Blood is made in the bone marrow.
-sickle|n|sickle cell disease — серповидноклеточная анемия|"sickle cell disease" is an illness of the blood that you are born with|His sister has sickle cell disease.
+marrow=bone marrow|n|костный мозг|the soft part inside bones|Blood is made in the bone marrow.
+sickle=sickle cell disease|n|серповидноклеточная анемия|an illness of the blood that you are born with|His sister has sickle cell disease.
 pest|n|вредитель|an insect or animal that destroys plants or food|Mice are pests on a farm.
-sperm|n|сперма; sperm whale — кашалот|male cells that start a new life; a "sperm whale" is a very large whale|A sperm whale can stay under water for an hour.
+sperm|n|сперма|male cells that start a new life|Scientists study sperm under a microscope.
+sperm whale|n|кашалот|a very large whale with a big square head|A sperm whale can stay under water for an hour.
 inequality|n|неравенство|a situation in which some people have much more than others|There is a lot of inequality in the city.
 unequal|adj|неравный|not the same in size or not fair|It was an unequal fight.
 enhancement|n|улучшение|a change that makes something better|The phone has a few enhancements.
@@ -204,7 +205,7 @@ flyer|n|пассажир самолёта|a person who travels by plane|He is a 
 experimental|adj|экспериментальный|new and still being tested|It is an experimental medicine.
 hydrogen|n|водород|the lightest gas|The bus runs on hydrogen.
 unaffordable|adj|недоступный по цене|too expensive for most people|Houses here are unaffordable.
-fungus,fungi|n|гриб, грибок (fungi — грибы)|a living thing like a mushroom; "fungi" is the plural|Mushrooms are a kind of fungus.
+fungus,fungi|n|гриб, грибок|a living thing such as a mushroom|Mushrooms are a kind of fungus.
 fungal|adj|грибной, грибковый|connected with mushrooms and similar living things|He has a fungal infection.
 photosynthesis|n|фотосинтез|the way green plants make food from sunlight|Photosynthesis happens in the leaves.
 bestselling|adj|бестселлер, самый продаваемый|bought by a very large number of people|She is a bestselling author.
@@ -221,7 +222,7 @@ shoemaker|n|сапожник|a person who makes or repairs shoes|The shoemaker h
 cowrie|n|каури (ракушка-монета)|a small, shiny sea shell once used as money|She wore a necklace of cowrie shells.
 cryptocurrency,cryptocurrencie,cryptocurrencies|n|криптовалюта|money that exists only on computers|He lost money on cryptocurrencies.
 floorboard|n|половица|one of the long pieces of wood in a floor|The old floorboards make noise.
-imposter,impost|n|imposter syndrome — синдром самозванца|a person who pretends to be someone else; "imposter syndrome" is feeling you don't deserve your success|I felt like an imposter in my new job.
+imposter,impost=imposter syndrome|n|синдром самозванца|the feeling that you don't deserve your success|Many good students have imposter syndrome.
 achiever|n|человек, который добивается успеха|a person who works hard and is successful|She was a high achiever at school.
 physicist|n|физик|a scientist who studies energy, light, and matter|Einstein was a physicist.
 objectively|adv|объективно|based on facts, not feelings|Try to look at it objectively.
@@ -248,7 +249,7 @@ redesign|v|переделать дизайн|to change how something looks or wo
 bookshop|n|книжный магазин|a store that sells books|I could spend all day in a bookshop.
 spruce|n|ель|a tall tree that stays green all winter|A row of spruces stands behind the house.
 manuscript|n|рукопись|a book before it is printed|He sent his manuscript to a publisher.
-fort|n|крепость, шалаш|a strong building for soldiers; children also build toy forts|The kids made a fort from chairs and blankets.
+fort|n|крепость; шалаш (у детей)|a strong building for soldiers, or a play house that children make|The kids made a fort from chairs and blankets.
 unstructured|adj|без строгого плана|without a fixed plan|Children need unstructured time.
 inevitably|adv|неизбежно|in a way that cannot be avoided|If you hurry, you will inevitably forget something.
 chore|n|домашнее дело, обязанность|a boring job that you have to do at home|My chore is to wash the dishes.
@@ -267,7 +268,7 @@ sinkhole|n|провал в земле, воронка|a big hole that suddenly o
 pipeline|n|трубопровод|a long line of pipes that carries water, oil, or gas|The pipeline brings gas to the city.
 shuffle,shuffled|v|тасовать, перемешивать|to mix cards or songs so that they are in no order|She shuffled the cards.
 random|adj|случайный|happening by chance, with no plan|He picked a random number.
-loci|n|method of loci — «дворец памяти»|places; the "method of loci" is a way to remember things by putting them in places in your mind|She learned the speech with the method of loci.
+loci=method of loci|n|«дворец памяти» (приём запоминания)|a way to remember things by putting them in places in your mind|She learned the speech with the method of loci.
 banquet|n|банкет|a large formal dinner for many people|There was a banquet after the wedding.
 naturalist|n|натуралист|a person who studies plants and animals|The naturalist wrote about birds.
 archive|n|архив|a place where old papers or recordings are kept|I found the letter in the city archive.
@@ -280,7 +281,7 @@ statistic|n|статистика, статистический факт|a fact s
 minimalism|n|минимализм|a way of living or design with very few things|Her white room is an example of minimalism.
 minimalist|n|минималист|a person who likes to live with very few things|A minimalist owns only what he needs.
 advocate|n|сторонник, защитник|a person who supports an idea in public|She is an advocate of slow travel.
-dispose|v|dispose of — избавляться от|"dispose of" means to get rid of something|Dispose of old batteries safely.
+dispose=dispose of|v|избавляться от|to get rid of something|Dispose of old batteries safely.
 intentional|adj|намеренный, осознанный|done on purpose, after thinking|The mistake was intentional.
 multitask|v|делать несколько дел одновременно|to do several things at the same time|I can't multitask when I'm tired.
 multitasker|n|человек, который делает несколько дел сразу|a person who does several things at the same time|My mother is a great multitasker.
@@ -317,7 +318,7 @@ upcoming|adj|предстоящий|happening soon|She is nervous about her upco
 rehearse|v|репетировать, прокручивать в уме|to practice something before you do it|The actors rehearse every evening.
 consolidate|v|закреплять, укреплять|to make something stronger or more certain|Sleep helps to consolidate memories.
 consolidation|n|закрепление, укрепление|the process of making something stronger|Memory consolidation happens at night.
-dwell|v|dwell on — постоянно думать о плохом|"dwell on" means to think about something bad for too long|Don't dwell on your mistakes.
+dwell=dwell on|v|постоянно думать о плохом|to think about something bad for too long|Don't dwell on your mistakes.
 constructive|adj|конструктивный, полезный|helpful; leading to something better|Thank you for the constructive advice.
 outgoing|adj|общительный|friendly and happy to meet people|My sister is more outgoing than I am.
 introvert|n|интроверт|a quiet person who needs time alone|Introverts often love reading.
@@ -341,11 +342,11 @@ unnoticed|adj|незамеченный|not seen by anyone|He left the party unno
 advertiser|n|рекламодатель|a company that pays to show its products|Advertisers love this program.
 misuse|v|использовать неправильно, злоупотреблять|to use in a wrong or bad way|He misused the company's money.
 asphalt|n|асфальт|the hard black material on roads|The asphalt was hot under our feet.
-conditioner|n|air conditioner — кондиционер|an "air conditioner" is a machine that makes a room cool|The air conditioner is broken.
+conditioner=air conditioner|n|кондиционер|a machine that makes a room cool|The air conditioner is broken.
 heatwave|n|период сильной жары|many very hot days together|Three people fainted during the heatwave.
 vapor|n|пар|very small drops of water in the air|Water vapor rose from the pot.
 arousal|n|возбуждение (нервной системы)|the state of being excited and awake|Loud music raises arousal.
-combat|n|бой; combat sports — единоборства|fighting; "combat sports" are sports like boxing|He trains in combat sports.
+combat=combat sports|n|единоборства|sports in which two people fight, like boxing|He trains in combat sports.
 aggression|n|агрессия|angry behavior that may hurt people|The dog showed no aggression.
 consistently|adv|постоянно, стабильно|always in the same way|She consistently gets good grades.
 symbolize|v|символизировать|to be a sign of something|A white bird symbolizes peace.

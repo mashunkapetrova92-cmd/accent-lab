@@ -32,7 +32,7 @@ gut|n|кишечник|the long tube in your body that food goes through|Yogurt 
 gut-brain|adj|связывающий кишечник и мозг|between the stomach area and the brain|Scientists study the gut-brain link.
 microbiome|n|микробиом|all the tiny living things in and on your body|Food changes your microbiome.
 microbial|adj|микробный|connected with very tiny living things|Soil is full of microbial life.
-vagus|n|vagus nerve — блуждающий нерв|the "vagus nerve" connects the brain to the heart and stomach|Slow breathing calms the vagus nerve.
+vagus=vagus nerve|n|блуждающий нерв|the long line that connects the brain to the heart and stomach|Slow breathing calms the vagus nerve.
 brainstem|n|ствол мозга|the bottom part of the brain|The brainstem controls breathing.
 neurotransmitter|n|нейромедиатор|a chemical that carries messages in the brain|Dopamine is a neurotransmitter.
 sterile|adj|стерильный|completely clean, with no germs|The nurse used a sterile needle.
@@ -42,13 +42,13 @@ recklessness|n|безрассудство|not caring about danger|The accident w
 resultant|adj|возникающий в результате|happening because of something else|The storm and the resultant floods closed the road.
 circumstantial|adj|зависящий от обстоятельств|depending on the situation you are in|Her success was partly circumstantial.
 constitutive|adj|образующий сущность, определяющий|being a basic part of what someone or something is|Trust is constitutive of friendship.
-accordance|n|in accordance with — в соответствии с|"in accordance with" means following a rule or wish|He acted in accordance with the law.
+accordance=in accordance with|phrase|в соответствии с|following a rule or a wish|He acted in accordance with the law.
 guardian|n|хранитель, опекун|a person who protects someone or something|Dogs are guardians of the house.
 colonized|adj|колонизированный|taken and ruled by another country|The islands were colonized in 1700.
 ownership|n|право собственности|the fact of having something as yours|The ownership of the land is not clear.
 descendant|n|потомок|a person's child, grandchild, and so on|She is a descendant of a famous poet.
 framework|n|система, основа|a set of ideas or rules that you build on|We need a legal framework.
-quo|n|status quo — существующее положение|the "status quo" is the way things are now|He wants to keep the status quo.
+quo=status quo|n|существующее положение|the way things are now|He wants to keep the status quo.
 removal|n|вывоз, удаление|taking something away|They paid for the removal of the old car.
 restitution|n|реституция, возвращение владельцам|giving back something that was stolen|The family asked for the restitution of the painting.
 transaction|n|сделка|an act of buying or selling|The transaction took two minutes.
@@ -171,7 +171,7 @@ cortex|n|кора головного мозга|the outer part of the brain|The 
 hippocampus|n|гиппокамп (отдел мозга)|the part of the brain that makes memories|The hippocampus works while you sleep.
 neural|adj|нейронный|connected with the brain and nerves|The doctor studies neural activity.
 undermine|v|подрывать|to slowly make weaker|His jokes undermined her confidence.
-slime|n|слизь; slime mold — слизевик|a thick, wet, sticky material|The rock was covered in green slime.
+slime=slime mold|n|слизевик (одноклеточный организм)|a very simple living thing that looks like wet jelly|A yellow slime mold grew on the log.
 oat|n|овёс|a grain used for breakfast|I eat oats with milk.
 flake|n|хлопья, чешуйка|a small, thin piece|Flakes of snow fell on my hair.
 resemblance|n|сходство|the fact of looking like someone or something|There is a strong resemblance between the sisters.
@@ -241,7 +241,7 @@ destined,destine|adj|обречённый, предназначенный|sure t
 turntable|n|проигрыватель пластинок|a machine that plays records|He put the record on the turntable.
 comeback|n|возвращение (к успеху)|becoming popular or successful again|The singer made a comeback.
 artwork|n|оформление, рисунки|pictures made for a book or record|I love the artwork on this album.
-expectancy|n|life expectancy — ожидаемая продолжительность жизни|"life expectancy" is how long people usually live|Life expectancy has grown.
+expectancy=life expectancy|n|ожидаемая продолжительность жизни|how long people usually live|Life expectancy has grown.
 passively|adv|пассивно|without doing anything|He passively watched the game.
 queue|n|очередь|a line of people who are waiting|There was a long queue at the bank.
 serpentine|adj|извилистый, змейкой|turning like a snake|We drove along a serpentine road.
@@ -261,7 +261,7 @@ self-organization|n|самоорганизация|when order appears without a 
 mail-order|adj|по почтовому заказу|buying from a list and getting the goods by mail|It is a mail-order company.
 day-old|adj|вчерашний|made yesterday|Day-old bread is cheaper.
 human-readable|adj|понятный человеку|that a person can read, not only a machine|The file is in a human-readable form.
-work-life|adj|work-life balance — баланс работы и жизни|"work-life balance" is having time for both a job and a life|She has a good work-life balance.
+work-life=work-life balance|n|баланс работы и личной жизни|having time for both a job and everything else|She has a good work-life balance.
 well-rested|adj|отдохнувший|having slept enough|I feel well-rested today.
 self-absorbed|adj|поглощённый собой|thinking only about yourself|Teenagers can be self-absorbed.
 time-consuming|adj|отнимающий много времени|taking a lot of time|Cooking for ten is time-consuming.
@@ -278,13 +278,13 @@ long-time|adj|давний|for many years|She is a long-time friend.
 self-driving|adj|беспилотный|that drives without a person|We saw a self-driving car.
 well-established|adj|устоявшийся|known and accepted for a long time|It is a well-established rule.
 car-dependent|adj|зависимый от автомобилей|where you can't live without a car|It is a car-dependent town.
-slow-wave|adj|slow-wave sleep — глубокий сон|"slow-wave sleep" is the deepest sleep|We need slow-wave sleep to feel rested.
+slow-wave=slow-wave sleep|n|глубокий сон|the deepest part of the night's rest|We need slow-wave sleep to feel rested.
 after-hours|adj|после рабочего дня|after work has ended|I don't answer after-hours calls.
 mined|v|добывают (в шахтах)|taken out of the ground|Gold is mined here.
 lesser|adj|меньший|smaller or less important|It was the lesser of two problems.
-smoothing|v|сглаживать|making problems smaller|He is good at smoothing over arguments.
-phased|v|phase out — постепенно отказаться|"phase out" means to stop using step by step|Old coins were phased out.
-phasing|v|phase out — постепенно отказаться|"phase out" means to stop using step by step|The city is phasing out old buses.
+smoothing=smooth over|v|сглаживать (проблемы)|to make a problem or argument smaller|He tried to smooth over the argument.
+phased=phase out|v|постепенно отказаться от|to stop using something step by step|They will phase out the old coins.
+phasing=phase out|v|постепенно отказаться от|to stop using something step by step|They will phase out the old coins.
 wept|v|плакал(и) (прош. от weep)|past form of "weep": cried|She wept at the end of the film.
 span|n|пролёт (моста)|the part of a bridge between two supports|The main span is a kilometer long.
 pocketing|v|присваивать, класть в карман|taking money that is not yours|He was caught pocketing the tips.
@@ -306,7 +306,7 @@ clouded|adj|запотевший, помутневший|no longer clear|His gla
 sheltering|v|укрываться|staying in a safe place|We were sheltering from the rain.
 glowed|v|светились|gave out soft light|The windows glowed in the dark.
 glowing|adj|светящийся|giving out soft light|We sat near the glowing fire.
-thinned|v|thin out — поредеть|"thin out" means to become fewer|The crowd thinned out after midnight.
+thinned=thin out|v|поредеть|to become fewer|The crowds thin out after midnight.
 drummed|v|барабанил|hit something again and again|Rain drummed on the roof.
 longing|n|тоска, сильное желание|a strong feeling of wanting something|She looked at the sea with longing.
 fulfilling|adj|приносящий удовлетворение|making you feel happy and useful|Teaching is a fulfilling job.
@@ -333,7 +333,7 @@ steaming|adj|дымящийся, горячий|so hot that you see white smoke|
 worrier|n|тот, кто вечно беспокоится|a person who worries a lot|My mother is a worrier.
 rhymes|n|рифмы|words with the same end sound|The poem has simple rhymes.
 rhyme|n|рифма|a word with the same end sound|"Cat" is a rhyme for "hat."
-singled|v|single out — выделить из других|"single out" means to choose one from a group|The teacher singled out her essay.
+singled=single out|v|выделить из других|to choose one from a group|Don't single out one child.
 ego|n|эго, «я»|your idea of yourself|He has a big ego.
 corresponds|v|соответствует|matches|The number corresponds to a page.
 industrialized|adj|промышленно развитый|having many factories|It is an industrialized country.

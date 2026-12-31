@@ -25,10 +25,10 @@ outside|prep > outside|adv|на улице, снаружи|not in a building|It 
 race|n > race|n|гонка, забег|a competition to see who is the fastest|She won the race by two seconds.
 jump|n @long \[jump > long jump|n|прыжки в длину|a sport in which people run and jump as far as they can|He is the best in our school at the long jump.
 tug|n @\[tug\] of war > tug of war|n|перетягивание каната|a game in which two teams pull a rope in opposite directions|We played tug of war on the beach.
-need|v > need|v|нуждаться (I need = мне нужно)|to have to have something|I need a new coat for the winter.
+need|v > need|v|нуждаться, быть нужным|to not be able to live or work without something|I need a new coat for the winter.
 security|n @through \[security > security|n|досмотр (в аэропорту)|the place at an airport where they check you and your bags|We waited an hour at security.
 gate|n @my \[gate > gate|n|выход на посадку|the door at an airport where you get on your plane|Our plane leaves from gate twelve.
-half|det @\[half\] past > half past|prep|половина (half past ten = 10:30)|thirty minutes after an hour|The movie starts at half past seven.
+half|det @\[half\] past > half past|prep|половина (следующего часа)|thirty minutes after|The movie starts at half past seven.
 wait|n @the \[waiting\] room > waiting room|n|приёмная|a room where people sit before they see a doctor|There were six people in the waiting room.
 few|det @\[fewer > fewer|det|меньше (по количеству)|a smaller number of|There are fewer cars on Sundays.
 tank|n @fish \[tank > fish tank|n|аквариум|a glass box with water where fish live|We have five fish in our fish tank.

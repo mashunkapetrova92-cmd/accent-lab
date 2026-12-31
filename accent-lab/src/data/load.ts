@@ -47,6 +47,10 @@ export const loadCheckMap = () => getJSON<Record<string, (string | number)[]>>('
 export const loadDurations = () => getJSON<Record<string, number>>('data/audio.json');
 export const loadVocabIndex = () => getJSON<Record<Level, number>>('data/vocab/index.json');
 export const loadVocab = (l: Level) => getJSON<VocabItem[]>(`data/vocab/${l}.json`);
+/** words and senses that only the texts have; k is their key, l the lowest level of a text with them */
+export const loadTextWords = () => getJSON<(VocabItem & { k: string; l: Level })[]>('data/vocab/texts.json');
+/** their translations: { 'word|definition': Russian } */
+export const loadTextRu = () => getJSON<Record<string, string>>('data/ru/gloss.json').catch(() => ({} as Record<string, string>));
 /** translations of a level's words: { 'word|part of speech': Russian } */
 export const loadVocabRu = (l: Level) => getJSON<Record<string, string>>(`data/ru/vocab-${l}.json`).catch(() => ({} as Record<string, string>));
 /** the lessons of every level: text id, its title, grammar topic, ten words 'LEVEL|word|part of speech' */

@@ -7,7 +7,7 @@ import { F, type Story, type Tok } from '../data/types';
 import { playRange, preload, pause as pauseAudio, stop as stopAudio, usePlayingAny } from '../lib/audio';
 import { setSettings, touch, useAsync, useStore } from '../lib/store';
 import { align, heardTokens } from '../lib/text';
-import { back } from '../router';
+import { back, go } from '../router';
 import WordSheet from './reading/WordSheet';
 import GlossCard from './reading/GlossCard';
 import SentenceSheet from './reading/SentenceSheet';
@@ -49,6 +49,7 @@ function ReaderInner({ story }: { story: Story }) {
   const [study, setStudy] = useState(false);
   const [wordSheet, setWordSheet] = useState<number | null>(null);
   const [card, setCard] = useState<{ i: number; el: HTMLElement } | null>(null);
+  const mine = useStore(s => Object.keys(s.vset).length);
   const [hint, setHint] = useState(() => !hinted());
   const [sentSheet, setSentSheet] = useState<number | null>(null);
   const [feat, setFeat] = useState<Record<string, boolean>>({ stress: true, weak: true, link: true, flap: true, r: false, tune: true });
@@ -251,6 +252,7 @@ function ReaderInner({ story }: { story: Story }) {
               <Icon name="next" size={18} />
             </button>
           ))}
+          {mine > 0 && <button className="btn dark block" onClick={() => go('/words')}>{tr('Train my words: {0}', mine)}</button>}
           <div className="row">
             <button className="btn grow" onClick={() => setPi(0)}>{tr('Start again')}</button>
             <button className="btn primary grow" onClick={() => back('/reading')}>{tr('Library')}</button>

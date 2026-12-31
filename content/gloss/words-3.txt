@@ -65,7 +65,7 @@ koalas|n|коалы|gray Australian animals that live in trees|Koalas sleep most
 adaptation|n|приспособление, адаптация|a change that helps a living thing live in its place|Thick fur is an adaptation to the cold.
 unihemispheric|adj|однополушарный (о сне)|using only one half of the brain|Dolphins have unihemispheric sleep.
 frigatebird|n|фрегат (морская птица)|a large sea bird that can fly for weeks|A frigatebird followed our ship.
-sleeper|n|light sleeper — тот, кто чутко спит|a person who sleeps; a "light sleeper" wakes easily|My dad is a light sleeper.
+sleeper=light sleeper|n|тот, кто чутко спит|a person who wakes up easily|My dad is a light sleeper.
 birdbrain|n|«птичьи мозги», глупец|a rude, old word for a silly person|Don't call your brother a birdbrain.
 astonishingly|adv|поразительно|very surprisingly|The test was astonishingly easy.
 raven|n|ворон|a large black bird|A raven sat on the old wall.
@@ -120,7 +120,7 @@ streetcar|n|трамвай|an electric vehicle that runs on rails in the street|
 sleet|n|мокрый снег|a mix of rain and snow|Sleet hit the windows all night.
 patent|n|патент|a legal paper that says only you can make or sell your invention|She has a patent for her invention.
 patent|v|запатентовать|to get a legal paper that protects your invention|He patented the machine in 1903.
-wiper|n|windshield wiper — «дворник»|a "windshield wiper" cleans the rain off a car window|Turn on the wipers, it's raining.
+wiper=windshield wiper|n|«дворник» (на машине)|a thing that cleans the rain off a car window|The left windshield wiper is broken.
 roller|n|валик, ролик|a tube that turns around|Paint the wall with a roller.
 memorably|adv|памятно, незабываемо|in a way that is easy to remember|She once, memorably, fell into the pool.
 droplet|n|капелька|a very small drop|There were droplets of water on the glass.
@@ -187,7 +187,7 @@ downward|adv|вниз|toward a lower place|The path goes downward.
 debated|v|обсуждался, вызывал споры|discussed by people with different opinions|The plan was debated for hours.
 blinded|v|ослеплён|unable to see (the truth)|He was blinded by love.
 treasure|v|дорожить, беречь|to keep something because it is very special to you|I treasure this old photo.
-pal|n|приятель; pen pal — друг по переписке|a friend; a "pen pal" is a friend you write letters to|I had a pen pal in Japan.
+pal=pen pal|n|друг по переписке|a friend you write letters to|I had a pen pal in Japan.
 devastated|adj|убитый горем, раздавленный|very shocked and sad|She was devastated by the news.
 caution|v|предостерегать|to warn|Doctors caution against too much sun.
 whaling|adj|китобойный|connected with hunting whales|It was once a whaling town.

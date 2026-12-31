@@ -1,9 +1,9 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo } from 'react';
 import Icon from '../../components/Icon';
 import { ErrorBox, Loading, PlayButton } from '../../components/ui';
 import { LEVELS, type Level } from '../../data/types';
-import { getState, SET_GOAL, SET_MAX, setLearning, touch, useAsync, useStore } from '../../lib/store';
-import { loadEntries, meaning, type Entry } from '../../lib/vocab';
+import { fillSet, getState, learnWord, SET_GOAL, SET_MAX, touch, useAsync, useStore, waitWord } from '../../lib/store';
+import { fromText, loadEntries, loadTextEntries, meaning, type Entry } from '../../lib/vocab';
 import { back, go } from '../../router';
 import { Learned, Pairs, Quiz, Rain, Speed, Training } from './games';
 import { Dots } from './parts';
@@ -15,8 +15,13 @@ const levelsOf = (ks: string[]) => LEVELS.filter(l => ks.some(k => k.startsWith(
 
 /** the words being learned, with everything the games need */
 export function useSet(ks: string[]) {
-  const ls = levelsOf(ks).join(',');
-  const { data, error } = useAsync(() => Promise.all(ls.split(',').filter(Boolean).map(l => loadEntries(l as Level, true).then(r => [l, r] as const))), [ls]);
+  const ls = levelsOf(ks).join(','), tx = ks.filter(fromText).join('\n');
+  const { data, error } = useAsync(async () => {
+    const own = tx ? (await loadTextEntries()).filter(e => tx.split('\n').includes(e.k)) : [];
+    const all = LEVELS.filter(l => ls.includes(l) || own.some(e => e.l === l));
+    const r = await Promise.all(all.map(l => loadEntries(l, true).then(r => [l, r] as const)));
+    return own.length ? [...r, ['+', own] as const] : r;
+  }, [ls, tx]);
   const pool = useMemo(() => data && Object.fromEntries(data) as Record<string, Entry[]>, [data]);
   const byKey = useMemo(() => { const m = new Map<string, Entry>(); data?.forEach(([, r]) => r.forEach(e => m.set(e.k, e))); return m; }, [data]);
   return { pool, byKey, error };
@@ -52,9 +57,10 @@ export default function Game({ game }: { game: string }) {
 
 /** the words being learned and the games with them */
 export function MyWords({ level }: { level: Level }) {
-  const vset = useStore(s => s.vset);
+  const vset = useStore(s => s.vset), wait = useStore(s => s.vwait);
+  useEffect(() => { fillSet(); }, []);
   const ks = Object.keys(vset);
-  const { pool, byKey, error } = useSet(ks);
+  const { pool, byKey, error } = useSet([...ks, ...wait]);
   const set = ks.map(k => byKey.get(k)).filter((e): e is Entry => !!e);
   const learned = set.filter(e => vset[e.k] >= SET_GOAL);
   const sound = set.filter(e => e.x.c).length;
@@ -90,10 +96,15 @@ export function MyWords({ level }: { level: Level }) {
               {e.x.c ? <PlayButton clip={e.x.c} label={tr('Play {0}', e.x.w)} /> : <span className="vs-noplay" aria-hidden="true" />}
               <div className="grow"><b>{e.x.w}</b><span>{meaning(e)}</span></div>
               <Dots n={vset[e.k]} />
-              <button className="vs-x" aria-label={tr('Take {0} out', e.x.w)} onClick={() => setLearning(e.k, false)}><Icon name="close" /></button>
+              <button className="vs-x" aria-label={tr('Take {0} out', e.x.w)} onClick={() => learnWord(e.k)}><Icon name="close" /></button>
             </div>
           ))}
         </section>
+        {wait.length > 0 && <details className="fold vs-wait" style={{ marginTop: 10 }}>
+          <summary>{trx('Waiting from the texts: {0}', wait.length)}</summary>
+          <p className="small muted">{tr('They come in by themselves when places are free.')}</p>
+          <div className="vs-result">{wait.map(k => byKey.get(k)).filter((e): e is Entry => !!e).map(e => <div key={e.k} className="vs-line"><div className="grow"><b>{e.x.w}</b><span>{meaning(e)}</span></div><button className="vs-x" aria-label={tr('Take {0} out', e.x.w)} onClick={() => waitWord(e.k, false)}><Icon name="close" /></button></div>)}</div>
+        </details>}
         <p className="small muted" style={{ margin: '10px 4px 14px' }}>{trx('A word is learned when all {0} dots are filled.', SET_GOAL)}</p>
       </>}
     </>

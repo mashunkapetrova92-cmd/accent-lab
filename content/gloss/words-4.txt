@@ -33,7 +33,7 @@ forgiveness|n|прощение|the act of not being angry anymore with someone w
 lubricant|n|смазка|something like oil that helps parts move smoothly|The machine needs a lubricant.
 inconvenience|n|неудобство|a small problem that makes things harder|Sorry for the inconvenience.
 weighty|adj|весомый, серьёзный|important and serious|They discussed a weighty question.
-amends,amend|n|make amends — загладить вину|"make amends" means to do something good after you hurt someone|He bought flowers to make amends.
+amends,amend=make amends|phrase|загладить вину|to do something good after you hurt someone|He brought flowers to make amends.
 staircase|n|лестница|a set of steps inside a building|A wide staircase leads to the hall.
 flaneur|n|фланёр, праздный гуляющий|a French word for a person who walks around and watches city life|He walks like a flaneur, never in a hurry.
 landmark|n|ориентир, достопримечательность|a building or place that is easy to see and know|The tower is a famous landmark.
@@ -84,7 +84,7 @@ cosmetic|adj|косметический, внешний|changing only how someth
 reopen|v|снова открыться|to open again|The museum will reopen in May.
 halfway|adv|на полпути|in the middle of the way|We stopped halfway for coffee.
 digit|n|цифра|any number from 0 to 9|My code has four digits.
-left-digit|adj|left-digit effect — эффект первой цифры|the "left-digit effect" makes $2.99 feel much cheaper than $3.00|Shops use the left-digit effect every day.
+left-digit=left-digit effect|n|эффект первой цифры|the way $2.99 feels much cheaper than $3.00|Shops use the left-digit effect every day.
 disproportionate|adj|несоразмерный|too big or too small compared with something else|She spent a disproportionate amount of time on it.
 leftover|n|остатки (еды)|food that is left after a meal|We had leftovers for lunch.
 methane|n|метан|a gas that burns easily and warms the planet|Cows produce methane.
@@ -105,7 +105,7 @@ relocate|v|переместить(ся)|to move to a new place|The office reloca
 intervention|n|вмешательство|doing something to change a situation|The fight ended after a teacher's intervention.
 intervene|v|вмешиваться|to step in to change what is happening|A neighbor intervened and stopped the fight.
 cautiously|adv|осторожно|with care, because of possible danger|He cautiously opened the door.
-wishful|adj|wishful thinking — принятие желаемого за действительное|"wishful thinking" is believing something only because you want it|A sunny January is wishful thinking.
+wishful=wishful thinking|n|принятие желаемого за действительное|believing something only because you want it|A sunny January is wishful thinking.
 collective|adj|коллективный, общий|done or shared by a group|It was a collective decision.
 railway|n|железная дорога|the system of trains and their tracks|He works for the railway.
 counterintuitive|adj|противоречащий интуиции|not what you would expect|The answer is counterintuitive but correct.
@@ -141,7 +141,7 @@ deplete|v|истощать|to use up almost all of something|The long walk deple
 deliberation|n|обдумывание|careful thinking before you decide|After long deliberation, she said yes.
 comparable|adj|сопоставимый|similar in size or quality|The two hotels are comparable in price.
 willpower|n|сила воли|the strength to do what you decided|It takes willpower to get up at five.
-humpback|adj|горбатый (кит)|a "humpback whale" is a large whale with a curved back|A humpback whale jumped out of the water.
+humpback=humpback whale|n|горбатый кит|a large sea animal with a curved back|A humpback whale jumped out of the water.
 claw|n|клешня; коготь|the hard, curved part on an animal's foot, or the "hand" of a crab|The cat has sharp claws.
 crackling|n|потрескивание|small, sharp sounds like those of a fire|We listened to the crackling of the fire.
 grunt|v|хрюкать, ворчать|to make a short, low sound|The pig grunted.
@@ -155,7 +155,7 @@ inconsistent|adj|непоследовательный, противоречив�
 underlying,underlie|adj|лежащий в основе|being the real but hidden reason|We must find the underlying problem.
 folklorist|n|фольклорист|a person who studies old stories and songs|The folklorist wrote down their songs.
 folklore|n|фольклор|the old stories and songs of a people|Foxes are clever in Russian folklore.
-godmother|n|fairy godmother — фея-крёстная|a "fairy godmother" is a kind woman with magic powers in stories|Her fairy godmother gave her a dress.
+godmother=fairy godmother|n|фея-крёстная|a kind woman with magic powers in stories|Her fairy godmother gave her a dress.
 trickster|n|плут, обманщик|a person who tricks others|The fox is a trickster in many tales.
 outwit|v|перехитрить|to win by being smarter|The mouse outwitted the cat.
 outrun|v|обогнать, опередить|to run faster than someone|Nobody can outrun a horse.
@@ -257,7 +257,7 @@ rebalance|v|восстановить баланс|to make things equal or right 
 cuisine|n|кухня (страны)|the cooking of a country or place|I love Thai cuisine.
 culinary|adj|кулинарный|connected with cooking|She went to a culinary school.
 hierarchy|n|иерархия|a system in which some people are above others|There is a strict hierarchy in the army.
-mise|n|mise en place — всё на своих местах (фр.)|French "mise en place": having everything ready before you cook|Good cooking starts with mise en place.
+mise=mise en place|phrase|всё на своих местах (фр., у поваров)|(French) having everything ready before you cook|Good cooking starts with mise en place.
 apologetic|adj|извиняющийся|showing that you are sorry|He gave an apologetic smile.
 reliability|n|надёжность|the quality of always working well|This car is known for its reliability.
 reliably|adv|надёжно|in a way that you can trust|The old clock works reliably.

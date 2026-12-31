@@ -1,5 +1,5 @@
 // Words with their meanings: the Russian translation in the Russian interface, a simple English definition in the English one.
-import { loadVocab, loadVocabRu } from '../data/load';
+import { loadTextRu, loadTextWords, loadVocab, loadVocabRu } from '../data/load';
 import type { Level, VocabItem } from '../data/types';
 import { LANG } from '../i18n';
 import { shuffle } from './text';
@@ -13,6 +13,10 @@ export function loadEntries(l: Level, full = false): Promise<Entry[]> {
   return Promise.all([loadVocab(l), full || LANG === 'ru' ? loadVocabRu(l) : Promise.resolve({} as Record<string, string>)])
     .then(([xs, ru]) => xs.map(x => ({ k: keyOf(l, x), l, x, ru: ru[`${x.w}|${x.p}`] || '' })));
 }
+
+/** words added from the texts that the dictionary does not have (their keys start with "+") */
+export const fromText = (k: string) => k.startsWith('+|');
+export const loadTextEntries = (): Promise<Entry[]> => Promise.all([loadTextWords(), loadTextRu()]).then(([xs, ru]) => xs.map(x => ({ k: x.k, l: x.l, x, ru: ru[`${x.w}|${x.d}`] || '' })));
 
 /** the meaning shown to the learner */
 export const meaning = (e: Entry): string => LANG === 'ru' && e.ru ? e.ru : e.x.d;

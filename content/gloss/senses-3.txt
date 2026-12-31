@@ -18,7 +18,7 @@ investigate|v > investigate|v|исследовать, разбираться|to 
 cause|n > cause|n|причина|the reason why something happens|The cause of the fire is still unknown.
 staple|n > staple|n|металлическая скоба|a small piece of bent metal that holds things together|He pulled the old staples out of the wood.
 lodge|v @\[lodged > lodged|adj|застрявший|stuck firmly in a place|A fish bone was lodged in his throat.
-gig|n @\[gigs?\] (economy|worker|work)|\[Gig\] > gig economy, gig work|n|экономика разовых заказов, подработки|work that is made of many short jobs, not one permanent job|Many drivers and couriers do gig work.
+gig|n @\[gigs?\] (economy|worker|work)|\[Gig\] > gig work|n|подработки, разовые заказы|work made of many short jobs, not one permanent job|Many drivers and couriers do gig work.
 gig|n > gig|n|разовая работа, подработка|a single short job|He takes gigs as a photographer on weekends.
 plaque|n > plaque|n|табличка, мемориальная доска|a flat metal or stone sign with words on it, fixed to a wall|A plaque on the wall says that a famous writer lived here.
 flicker|n @lights \[flickered > flicker|v|мерцать, мигать|to shine in a weak way, going on and off|The candle flickered in the wind.
