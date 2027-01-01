@@ -5,7 +5,7 @@ with sync_playwright() as pw:
     b=pw.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     c=b.new_context(viewport={'width':360,'height':640},locale='ru-RU'); c.add_init_script('try{sessionStorage.setItem("accentlab.started","1")}catch(e){}')
     p=c.new_page(); errs=[]; p.on('pageerror',lambda e:errs.append(str(e)))
-    p.goto(U+'#/home'); p.wait_for_selector('.lv-list'); p.locator('.lv-list button').nth(1).click(); p.wait_for_selector('.ls'); p.wait_for_timeout(500); p.screenshot(path=S+'w-z-home.png')
+    p.goto(U+'#/home'); p.wait_for_selector('.lt-other'); p.locator('.lt-other .btn').first.click(); p.locator('.lv-list button').nth(1).click(); p.wait_for_selector('.ls'); p.wait_for_timeout(500); p.screenshot(path=S+'w-z-home.png')
     p.goto(U+'#/words'); p.locator('.seg.two button').nth(1).click(); p.wait_for_selector('.vw-card'); p.fill('.search','собака'); p.wait_for_timeout(900); print('search',p.locator('.vw-word h3').all_inner_texts()[:5]); p.screenshot(path=S+'w-z-search.png')
     p.fill('.search','environmentally f'); p.wait_for_timeout(500); p.locator('.vw-card .dont').first.click(); p.fill('.search','anthropologically'); p.wait_for_timeout(400); p.locator('.vw-card .dont').first.click()
     p.fill('.search','counterproductively'); p.wait_for_timeout(400); p.locator('.vw-card .dont').first.click(); p.fill('.search','self-aggr'); p.wait_for_timeout(400); p.locator('.vw-card .dont').first.click()

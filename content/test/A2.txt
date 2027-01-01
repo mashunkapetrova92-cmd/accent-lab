@@ -1,0 +1,80 @@
+== 1
+G a2-do-doing | Be quick! The bus ___. | is coming | comes | come | is come
+G a2-bigger | Gold is ___ than silver. | more expensive | expensiver | most expensive | the more expensive
+V | I can't carry this bag. It's too ___. | heavy | wide | noisy | empty
+R Our trip to the mountains was great, but it didn't start well. We missed the first train because Dad forgot the tickets at home. The next one was two hours later. When we finally got to the hotel, it was dark, but the owner kept some hot soup for us.
+? Why did the family arrive late? | They didn't catch the first train | The train was two hours late | They couldn't find the hotel | They stopped to eat soup
+L W: Hi, Mike. Are you coming to the pool with us tomorrow? / M: I'd love to, but my cousin is arriving from Boston, and I have to meet her at the airport. / W: What about Sunday? / M: Sunday is perfect.
+? What is Mike doing tomorrow? | Going to the airport | Going to the pool | Flying to Boston | Staying at home
+== 2
+G a2-ever | Have you ever ___ sushi? | eaten | ate | eat | eating
+G a2-have-to | You ___ wear a uniform at my school. You can wear jeans. | don't have to | mustn't | have to | shouldn't
+V | Could you ___ me your pen for a minute? | lend | borrow | spend | keep
+R The City Library is moving! From March 1, you can find us at 15 Lake Road, next to the sports center. We will be closed in the last week of February, so please bring back your books before then. Our new building has a cafe and a bigger children's room.
+? What should people do before the last week of February? | Return their books | Visit the new building | Buy a library card | Go to the sports center
+L M: How was your vacation, Jane? / W: The hotel was lovely, and the beach was only five minutes away. But it rained almost every day! / M: Oh no. What did you do? / W: We played cards and read a lot.
+? What was the problem with Jane's vacation? | The weather | The hotel | The beach | The food
+== 3
+G a2-was-doing | When you called, I ___ dinner, so I couldn't answer. | was making | made | am making | make
+G a2-much-many | How ___ money do you need? | much | many | lot | few
+V | I ___ my keys yesterday. I looked for them everywhere. | lost | missed | dropped out | won
+R Hi Nina, thanks for your message. Yes, I like my new job! The people are friendly, and my boss is very helpful. The only bad thing is that I live far from the office. I spend three hours a day on the bus. I'm looking for an apartment in the center now. Write soon, Kim
+? What does Kim want to change? | Where she lives | Where she works | Her boss | Her bus
+L W: Excuse me, is this seat free? / M: Yes, it is. / W: Thank you. Does this train stop in Oakville? / M: No, it doesn't. You need the next one. It leaves in ten minutes from platform two. / W: Oh! Thanks!
+? What will the woman probably do? | Get off the train | Sit down and wait | Get off in Oakville | Buy a new ticket
+== 4
+G a2-for-since | We've lived in this house ___ 2015. | since | for | from | in
+G a2-to-ing | Do you enjoy ___ for your friends? | cooking | to cook | cook | cooked
+V | The meat is still pink. ___ it for ten more minutes. | Cook | Cut | Wash | Order
+R LOST CAT. Her name is Honey. She is light brown with white feet, and she wears a green collar. She went out on Friday evening and didn't come home. She is shy, so please don't try to catch her. Just call us at 555-0142, and we will come.
+? What should you do if you see Honey? | Phone her owners | Catch her | Give her some food | Take her home
+L M: What are you going to buy your dad for his birthday? / W: First I wanted to buy a book, but he has hundreds. Then I saw a nice tie. / M: He never wears ties. / W: I know. So I'm taking him to a basketball game.
+? What is her dad's present? | A trip to a game | A nice new tie | A book about sports | A basketball
+== 5
+G a2-quickly | She sings very ___. | well | good | nice | beautiful
+G a2-if-when | If it ___ tomorrow, we'll stay at home. | rains | will rain | rained | is rain
+V | The doctor gave me some ___ for my cough. | medicine | illness | recipe | drugstore
+R Last year, Tom stopped going to work by car. At first he wanted to save money, but now he has another reason. He rides his bike for thirty minutes every morning, and he feels much healthier. "I sleep better, too," he says. "I only take the bus when it snows."
+? Why does Tom ride his bike now? | It's good for his health | His car is broken | He doesn't like buses | It's faster than a car
+L W: Good evening, Blue Moon Restaurant. / M: Hello, I'd like a table for Saturday at seven, please. / W: I'm sorry, we're full at seven. We have a table at six or at nine. / M: Hmm, nine is too late for the children. Six, please.
+? What time will the man eat? | At six | At seven | At nine | At eight
+== 6
+G a2-just | I've ___ finished my homework. Can I go out now? | just | yet | ever | since
+G a2-who-saw | Who ___ this cake? It's delicious! | made | did make | did made | makes it
+V | There's a great ___ from our hotel window. You can see the whole city. | view | look | sight | watch
+R Many people think that bananas grow on trees, but that isn't true. The banana plant looks like a tree, but it has no wood in it. It's really a very big plant, like a giant flower. Each plant gives fruit only once. After that, a new one grows from the same place.
+? What does the text say about banana plants? | They are not trees | They give fruit every year | They have hard wood | They are small flowers
+L M: You look tired, Ella. / W: I am. My neighbors had a party last night, and the music stopped at three in the morning. / M: Did you talk to them? / W: No, but they came this morning and said sorry. They gave me some chocolates!
+? Why is Ella tired? | Her neighbors were noisy | She was at a party | She worked at night | She got up early to cook
+== 7
+G a2-should | You look sick. You ___ see a doctor. | should | would | can to | have
+G a2-relative | The woman ___ lives next door is a pilot. | who | which | she | what
+V | Turn left at the ___ lights. | traffic | street's | road | car
+R Dear Guests, breakfast is from 7 to 10 in the restaurant on the first floor. If you leave before 7, we can make a breakfast box for you. Please tell the front desk the evening before. The pool is closed for repairs until Friday. We are sorry about this.
+? You have to leave at 5 a.m. What should you do? | Ask for a breakfast box the day before | Go to the restaurant on the first floor at 5 | Have breakfast at the pool | Call the restaurant in the morning
+L W: Did you like the movie? / M: The actors were good, and the music was fantastic. But it was three hours long! I almost fell asleep. / W: Really? I didn't notice the time at all. I loved it.
+? What did the man think of the movie? | It was too long | The music was bad | The actors were boring | It was perfect
+== 8
+G a2-purpose | I went to the store ___ some bread. | to buy | for buy | buying | for to buy
+G a2-somebody | I'm bored. There's ___ to do here. | nothing | anything | nobody | something
+V | My plane ___ at 6 a.m., so I have to get up at three. | leaves | lets | gives | brings
+R Grace bakes cakes at home and sells them online. She began three years ago, when a friend asked her for a birthday cake. The friend's guests loved it, and soon they all wanted one. Now Grace makes about twenty cakes a week. Her kitchen is too small, so next month she is opening a shop.
+? How did Grace's business start? | With a cake for a friend | With a small shop | With a cooking course | With an ad on the internet
+L M: Hi, I bought these headphones here yesterday, but they don't work. / W: I'm sorry about that. Would you like a new pair, or your money back? / M: I still need headphones, so a new pair, please. / W: Of course. Do you have your receipt?
+? What does the man want? | Other headphones | His money back | A new receipt | A different phone
+== 9
+G a2-too-enough | This coffee is ___ hot to drink. | too | enough | very | so
+G a2-passive | This bridge ___ in 1932. | was built | built | is built | has built
+V | He ___ me a very funny story about his cat. | told | said | spoke | talked
+R When I was a child, my grandfather had a small boat. Every summer he took me fishing. We never caught many fish, but he knew the names of all the birds, and he taught them to me. The boat is gone now, but when I hear a bird, I still think of him.
+? What did the writer learn from the grandfather? | The names of birds | How to catch fish | How to build a boat | How to swim
+L W: Is your brother still studying in Chicago? / M: No, he finished in June. He's working in Denver now. / W: Oh, does he like it? / M: He loves the mountains, but he says everything is expensive there.
+? Where is the man's brother now? | In Denver | In Chicago | In the mountains on vacation | At home
+== 10
+G a2-will | The phone's ringing. I ___ it! | 'll answer | answer | 'm going answer | answered
+G a2-biggest | This is ___ restaurant in town. | the best | the better | best | the most good
+V | I can't call you. The ___ in my phone is dead. | battery | button | wallet | basket
+R Do you have old clothes that you don't wear? Don't throw them away! Bring them to the school on Saturday between 10 and 2. We will give warm clothes to families who need them, and we will sell the rest. The money will pay for new books for the school library.
+? What will happen to the money? | It will buy books | It will go to poor families | It will buy warm clothes | It will pay for lunch at school
+L M: Let's go camping this weekend. / W: I don't know. I don't like sleeping in a tent. / M: OK, how about a small house near the lake? My uncle has one. / W: Now that sounds good! Does it have hot water?
+? Where will they probably stay? | In a house near a lake | In a tent in the mountains | In a hotel | In their own home

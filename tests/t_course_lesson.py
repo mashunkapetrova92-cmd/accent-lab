@@ -18,7 +18,7 @@ with sync_playwright() as pw:
     c=b.new_context(viewport={'width':W,'height':740},locale='ru-RU' if LANG=='ru' else 'en-US',service_workers='block')
     c.add_init_script('sessionStorage.setItem("accentlab.started","1")')
     p=c.new_page(); p.on('pageerror',lambda e:errs.append(str(e)))
-    p.goto(U+'#/home'); p.wait_for_selector('.lv-list'); p.wait_for_timeout(300); p.locator('.lv-list button').filter(has_text=LV).first.click(); p.wait_for_selector('.ls-go')
+    p.goto(U+'#/home'); p.wait_for_selector('.lt-other'); p.wait_for_timeout(300); p.locator('.lt-other .btn').first.click(); p.locator('.lv-list button').filter(has_text=LV).first.click(); p.wait_for_selector('.ls-go')
     dbn=p.evaluate('indexedDB.databases().then(d=>d.map(x=>x.name))'); print(dbn); put=lambda k,f:p.evaluate(PUT.replace('DBN',json.dumps(dbn[0])),[k,f])
     p.locator('.ls-go').click(); p.wait_for_selector('.stage-next'); p.wait_for_timeout(500)
     # sound finished: write the test result as the test does

@@ -12,7 +12,7 @@ with sync_playwright() as pw:
         t=p.inner_text('#root'); x=re.findall(r'\{\d.*?\}|undefined|NaN',t)
         if o or x: print('PROBLEM',n,o,x)
         if LANG=='en' and re.search('[а-яё]',t,re.I) and n!='settings': print('CYR',n)
-    p.goto(U+'#/home'); p.wait_for_selector('.lv-list'); p.locator('.lv-list button').filter(has_text=LEVELS[0]).first.click(); p.wait_for_selector('.g-row.sec'); ok(p.locator('.g-row.sec').count()==6,'six sections'); over('home'); p.wait_for_timeout(500); p.screenshot(path=S+f'i-{LANG}-home.png',full_page=True)
+    p.goto(U+'#/home'); p.wait_for_selector('.lt-other'); p.locator('.lt-other .btn').first.click(); p.locator('.lv-list button').filter(has_text=LEVELS[0]).first.click(); p.wait_for_selector('.g-row.sec'); ok(p.locator('.g-row.sec').count()==7,'six sections'); over('home'); p.wait_for_timeout(500); p.screenshot(path=S+f'i-{LANG}-home.png',full_page=True)
     first=True; seen=set()
     for L in LEVELS:
         for u in json.load(open(D+L+'.json')):

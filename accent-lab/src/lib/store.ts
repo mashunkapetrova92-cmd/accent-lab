@@ -37,6 +37,10 @@ export interface Settings { engine: EnginePref; azureEndpoint: string; slowReadi
 export type StepId = 's' | 'w' | 'g' | 'r';
 export interface Plan { level?: Level; sounds: Record<string, string>; done: Record<string, Partial<Record<StepId, 'done' | 'skip'>>> }
 
+/** the level test: an unfinished run (answers in the order of the questions, 0 is right, -1 "I don't know") and the results */
+export interface LevelRun { v: number; seed: number; a: number[]; t: number; /** listening questions answered from the written text */ tx?: number }
+export interface LevelResult { t: number; v: number; seed: number; a: number[]; th: number; level: Level; tx?: number }
+
 interface State {
   ready: boolean;
   sounds: Record<string, SoundProgress>;
@@ -55,16 +59,18 @@ interface State {
   pmiss: string[]; // phrasal verbs answered wrong, 'topic|verb', newest last
   irr: Record<string, PhrasalProgress>; // the same for irregular verbs
   imiss: string[];
+  ltest: LevelResult[]; // results of the level test, newest last
+  lrun: LevelRun | null;
   plan: Plan;
   settings: Settings;
 }
 
 const DEFAULT_SETTINGS: Settings = { engine: 'auto', azureEndpoint: '', slowReading: false, hvpt: true };
 const EMPTY_PLAN: Plan = { sounds: {}, done: {} };
-let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, vwait: [], grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
+let state: State = { ready: false, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, vwait: [], grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], ltest: [], lrun: null, plan: EMPTY_PLAN, settings: DEFAULT_SETTINGS };
 const subs = new Set<() => void>();
 const emit = () => subs.forEach(f => f());
-const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'vwait', 'grammar', 'gmiss', 'gbest', 'phrasal', 'pmiss', 'irr', 'imiss', 'plan', 'settings'] as const;
+const KEYS = ['sounds', 'reading', 'points', 'phonemes', 'patterns', 'activity', 'known', 'vset', 'vwait', 'grammar', 'gmiss', 'gbest', 'phrasal', 'pmiss', 'irr', 'imiss', 'ltest', 'lrun', 'plan', 'settings'] as const;
 
 export async function init() {
   const vals = await Promise.all(KEYS.map(k => db.get<unknown>(k)));
@@ -280,6 +286,10 @@ export function graduateWords(ks: string[]) {
   update('vset', set); update('known', known); fillSet();
 }
 
+// ---------- level test ----------
+export function setLevelRun(r: LevelRun | null) { update('lrun', r); }
+export function addLevelResult(r: LevelResult) { update('ltest', [...state.ltest, r].slice(-60)); update('lrun', null); }
+
 // ---------- course ----------
 /** the level of the course; every section opens on it too */
 export function setCourseLevel(l: Level) {
@@ -300,7 +310,7 @@ export function setSettings(p: Partial<Settings>) { update('settings', { ...stat
 
 export async function resetAll() {
   await db.clearAll();
-  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, vwait: [], grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], plan: EMPTY_PLAN, settings: state.settings };
+  state = { ...state, sounds: {}, reading: [], points: [], phonemes: {}, patterns: {}, activity: {}, known: {}, vset: {}, vwait: [], grammar: {}, gmiss: [], gbest: {}, phrasal: {}, pmiss: [], irr: {}, imiss: [], ltest: [], lrun: null, plan: EMPTY_PLAN, settings: state.settings };
   emit();
   db.set('settings', state.settings);
 }

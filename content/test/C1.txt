@@ -1,0 +1,80 @@
+== 1
+G c1-inversion | Not until I got home ___ that my wallet was gone. | did I realize | I realized | I did realize | had I realize
+G c1-subjunctive | The doctor insisted that he ___ in bed for a week. | stay | staying | to stay | would be staying
+V | The minister gave such an ___ answer that nobody knew what she really thought. | evasive | abrupt | explicit | intensive
+R We tend to assume that memory works like a recording that fades with age. Research points to something stranger. Each time we recall an event, the memory becomes briefly unstable, and it is then stored again, slightly altered by our present mood and knowledge. In other words, the memories we visit most often may be the least faithful to what happened. An event we have never thought about since may, paradoxically, be preserved more accurately than the story we tell at every family dinner.
+? What does the writer imply about a favorite family story? | It has probably changed over the years | It is remembered better by older people | It was never true in the first place | It is more reliable than other memories
+L W: People assume that as a translator, I worry about difficult words. I don't. Difficult words are in the dictionary. What keeps me awake is the word "fine." A character says "I'm fine," and you have to decide: is she fine? Is she furious? Is it the end of the marriage? In some languages, you simply can't leave that door open. You have to pick.
+? What does the speaker find hard to translate? | Simple words with several possible meanings | Rare technical terms | Conversations about marriage | Words that are missing from dictionaries
+== 2
+G c1-inv-cond | ___ any problems, please contact the front desk. | Should you have | If you would have | Had you | Would you have
+G c1-cleft | ___ really annoys me is people who talk during films. | What | That | It | Which
+V | After months of talks, the two sides finally reached a ___ that left neither of them fully satisfied. | compromise | controversy | condemnation | commitment
+R There is a particular kind of praise that does more harm than criticism. Tell a child she is clever, and you hand her a title she must defend. Faced with a hard puzzle, she may quietly avoid it, since failure would cost her the title. Tell her that she worked hard, and the same puzzle becomes an opportunity to do so again. The difference lies not in how generous the praise is but in what it teaches the child to protect.
+? What is the danger of calling a child clever? | She may stop taking on difficult tasks | She may become rude to other children | She may think hard work is for adults | She may demand more and more praise
+L M: I get asked whether the company failed because we grew too fast. It's a flattering theory. It sounds as if we were simply too successful. The truth is duller. We stopped calling our customers. In the first year I knew every one of them by name. By the third year, I had a department for that, and the department had a survey, and nobody read the survey.
+? What does the speaker blame for the failure? | Losing touch with customers | Growing too quickly | Spending too much on surveys | Hiring the wrong people
+== 3
+G c1-participle | ___ the book twice already, I didn't need to see the film. | Having read | Reading | Have read | Being read
+G c1-noun-clauses | The fact ___ he apologized doesn't change anything. | that | which | what | of
+V | Her latest novel has received widespread ___ from critics, who call it a masterpiece. | acclaim | scrutiny | backlash | consent
+R The estate agents call the area "up-and-coming," which is to say that it has not arrived. There are two cafes where the baker used to be, and a shop that sells nothing but candles. Mrs. Doyle, who has lived at number nine since 1962, is asked about once a month whether she has thought of selling. "I have thought of it," she tells them pleasantly, and closes the door. She has thought of it, in fact, for as long as it took to decide against it.
+? How does Mrs. Doyle feel about selling her house? | She has no intention of doing it | She is waiting for a higher price | She is seriously considering it | She regrets not having done it earlier
+L W: You've been critical of the new exam system. / M: I've been critical of how it was introduced. That's not quite the same. I actually think it's fairer on paper than the one it replaced. What I can't accept is that teachers were given three weeks to prepare for it. You can have the best recipe in the world, and it won't help if you turn the oven off after five minutes.
+? What is the man's opinion of the exam system? | It is good but was brought in too quickly | It is worse than the one it has replaced | It is unfair to students | It should be abolished
+== 4
+G c1-future | The prime minister ___ to visit Japan next week. | is due | is planned for | dues | will due
+G c1-degree | It was ___ that we couldn't refuse. | so generous an offer | a so generous offer | so a generous offer | such generous an offer
+V | The instructions were so ___ that three people understood them in three different ways. | ambiguous | concise | tedious | superficial
+R Economists used to treat a restaurant tip as a puzzle. Why would a rational traveler leave extra money for a waiter he will never see again? He cannot be buying better service, since the meal is over. Some concluded that tipping is a mistake; others, that economics had a rather narrow idea of reason. The traveler, after all, will have to go on living with one person who knows exactly what he left on the table.
+? Who is the "one person" in the last sentence? | The traveler himself | The waiter | The owner of the restaurant | An economist
+L M: When I started out, editors told me to write about what I know. So for years I wrote stories about young men from small towns who wanted to be writers. They were terrible. What I knew was boring, even to me. Things changed when I began writing about what I didn't understand. My father, for instance. I've written four novels about him, and I still couldn't tell you who he was.
+? When did the speaker's writing improve? | When he explored what puzzled him | When he followed his editors' advice | When he moved away from his small town | When he finally understood his father
+== 5
+G c1-passive | He resented ___ what to do by someone half his age. | being told | to be told | telling | having told
+G c1-ellipsis | "Will they win?" "I certainly ___." | hope so | hope it | hope | do hope that so
+V | The scandal seriously ___ public trust in the bank, which took years to recover. | undermined | enhanced | overlooked | withheld
+R It is fashionable to mourn the death of handwriting, usually in an article typed on a laptop. The studies quoted in such articles do show that students who take notes by hand remember more. But look closely, and the pen deserves less of the credit than its slowness. Typists can record a lecture word for word without thinking about it. Those who write by hand can't keep up, so they are forced to choose, and choosing is where learning begins.
+? According to the writer, why do handwritten notes help students? | Writers have to select what matters | Pens are more pleasant to use than keyboards | Handwritten notes are easier to read later | Writers record everything they hear
+L W: The bridge is closed again? / M: Until June, apparently. They found a crack that, according to the engineers, poses no immediate danger. / W: Then why close it? / M: Because in our profession, "no immediate danger" is the sort of phrase you end up reading aloud to a judge. I'd have closed it, too.
+? Why does the man agree with closing the bridge? | It is wiser not to take the risk | The bridge is about to collapse | A judge has ordered it | The repairs will be cheaper now
+== 6
+G c1-modals | You ___ well be right, but I'd like to see some proof. | may | must | should | can
+G c1-it-there | ___ to be a mistake in this bill. | There seems | It seems | There is seeming | It appears there
+V | The report ___ over the fact that two of the tests had failed. It was mentioned only in a footnote. | glossed | handed | turned | looked
+R In the nineteenth century, ice was a luxury that traveled. Blocks were cut from the frozen lakes of New England, packed in sawdust, and shipped as far as Calcutta, where the arrival of an ice ship was a public event. Critics had laughed at the man who began the trade, and his first cargo did melt, along with his savings. What he grasped, and they did not, was that he was selling less a product than a habit. Once people had tasted cold drinks in hot weather, they could not forget it.
+? What did the founder of the ice trade understand? | People would want ice once they had tried it | Ice would always melt if it was not packed properly | Ice was cheaper in hot countries | Critics could help to advertise his product
+L M: My doctor recommended a walking group. I said I'd rather have pills. I went along once, mostly so I could tell her I'd tried. That was two years ago. My blood pressure's hardly changed, if I'm honest. But on Thursdays there are eleven people who notice if I'm not there. I don't know what you'd call that, medically.
+? What has the speaker gained from the walking group? | A sense of belonging | Much better blood pressure | A cheaper treatment | More time alone
+== 7
+G c1-future-past | Little did they know that the house ___ be worth millions one day. | would | will | should have | might have
+G c1-agreement | Neither of the candidates ___ suitable for the job. | is | are being | have been | were to
+V | He has a ___ for remembering names. He never gets one wrong. | knack | grudge | flaw | hint
+R Museums like to say that an object "speaks for itself." It rarely does. Put a cracked brown cup in a glass case, and visitors will walk past it. Add a label saying that it was buried with a child, and they will stop. Nothing about the cup has changed. This troubles some curators, who fear that we end up looking at labels rather than things. Others reply that a cup without its story is only clay, and that no one ever wept over clay.
+? What do the two groups of curators disagree about? | How much an object depends on its explanation | Whether the cup really belonged to a child | Whether children should visit museums | How objects should be protected
+L W: So you've never used a map on your phone? / M: Never. My friends find it hilarious. I ask people. And yes, I've been sent the wrong way by very confident strangers in about thirty countries. But I've also been invited to two weddings. I don't think a phone has ever invited anyone to a wedding.
+? Why does the man prefer asking for directions? | It leads to unexpected meetings | It is faster than using a phone | Strangers give better directions | He can't afford a modern phone
+== 8
+G c1-conjunctions | She spoke slowly ___ everyone could follow her. | so that | in order to | so as | lest
+G c1-relative | He wrote dozens of letters, ___ were ever answered. | none of which | none of them | which none | neither of which ones
+V | The company tried to ___ its losses by selling two of its factories. | offset | uphold | endorse | trigger
+R Advice about happiness has a curious feature: most of it is addressed to people who already have time. Keep a diary of grateful thoughts, we are told; take long baths; walk in a forest. The single mother with two jobs, who might profit most from such things, reads them on the night bus, if at all. One begins to suspect that what is sold as the cause of a calm life is more often its result.
+? What is the writer's criticism of advice about happiness? | It confuses causes with effects | It is too expensive | It is never based on personal experience | It should be given by doctors
+L M: We tested two versions of the letter asking people to pay their taxes on time. One explained the fines. The other just said, "Nine out of ten people in your town have already paid." / W: And the second one worked better. / M: Much better. Nobody likes to be threatened, but what people really can't stand is being the odd one out.
+? Why was the second letter more effective? | People want to behave like others | It described the fines more clearly | It was shorter and friendlier | It was sent only to people in small towns
+== 9
+G c1-tenses | It's the first time I ___ oysters, and it will be the last. | 've tried | try | 'm trying | had tried
+G c1-adverbs | ___, the plan looked perfect. In practice, it was a disaster. | On paper | In the paper | By paper | At paper
+V | His argument sounds convincing, but it doesn't stand up to ___. | scrutiny | supervision | intuition | curiosity
+R My first editor had a red pencil and one question, which she wrote in the margin so often that I began to hear it in my sleep: "Says who?" I thought her cold. Other trainees got compliments; I got two words. It was only when I found her own early articles in the archive that I saw the same question, in someone else's handwriting, all down the side of the page. She was not being unkind. She was passing something on.
+? What did the writer realize about the editor? | She was teaching as she had been taught | She had once been a bad journalist | She treated all trainees the same way | She had not written the comments herself
+L W: They've offered to move the whole orchestra to a brand-new hall. Perfect acoustics, heated floors, parking. / M: You don't sound thrilled. / W: The old place has pigeons, and the stage slopes. But we've learned to play to that room. Every one of us knows where the echo is. In a perfect hall, we'd have to start listening to ourselves all over again.
+? Why is the woman unsure about the new hall? | The orchestra is used to the old hall's faults | The acoustics are worse there than in the old one | The new hall is too far away | The musicians can't afford to move
+== 10
+G c1-inversion | Under no circumstances ___ this door be opened. | should | it should | has | that
+G c1-quantifiers | ___ of the damage was caused by water, not fire. | Much | Many | A large number | Several
+V | The film is ___ based on a true story, but most of the characters are invented. | loosely | tightly | lightly | sharply
+R When the lighthouse was automated, the keeper's job became unnecessary, though nobody quite told the keeper. He was allowed to stay on in the cottage, and he went on climbing the stairs each evening at dusk. The lamp, controlled by a computer on the mainland, lit itself. He polished the glass, which did not need polishing, and wrote the weather in a book that no one would collect. Asked once why he bothered, he seemed puzzled. "Somebody has to keep an eye on it," he said, meaning, perhaps, the computer.
+? What does the text show about the keeper? | His sense of duty outlived his job | He did not know how the lamp worked | He was angry with his employers | He was paid to check the computer
+L M: The best negotiator I ever met hardly spoke. He'd make an offer, and then he'd just wait. Ten seconds, twenty. You've no idea how long that is. And the other side would start filling the silence. They'd explain, they'd apologize, they'd lower the price, all by themselves. I tried it once with my daughter. She's nine. She just waited longer.
+? What was the negotiator's method? | Using silence to put pressure on people | Talking until the others gave up | Explaining his offer in great detail | Lowering his price step by step

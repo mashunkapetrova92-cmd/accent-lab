@@ -1,0 +1,80 @@
+== 1
+G b1-perfect-past | I ___ this movie three times so far, and I still love it. | have seen | saw | have saw | am seeing
+G b1-cond-2 | If I ___ more free time, I would learn to paint. | had | have | would have | will have
+V | We were late, but ___ the train was late, too. | luckily | hardly | exactly | especially
+R When Daniel lost his job at the bank, he felt ashamed and told no one for weeks. Every morning he put on his suit, left the house, and sat in the library. It was there that he started reading about furniture. Out of boredom, he signed up for a woodworking class. Today he makes chairs for a living, and he says that losing his job was the best thing that ever happened to him.
+? Why did Daniel go to the library at first? | To hide the fact that he had no job | To look for a new job in a different bank | To learn about making chairs | To work there
+L W: So, did you take the apartment? / M: No, in the end I didn't. It was bright, and the price was fine. / W: So what was wrong? / M: I went back in the evening to look at the neighborhood, and there was a nightclub right downstairs. I'd never get any sleep.
+? Why didn't the man take the apartment? | It would be noisy at night | It was too expensive | It was too dark | It was far from his work
+== 2
+G b1-used-to | I ___ coffee, but now I drink it every day. | didn't use to like | wasn't used to like | don't use to like | used to not liking
+G b1-rep-questions | She asked me where ___. | I worked | did I work | do I work | worked I
+V | The company decided to ___ the meeting until next week because the director was ill. | postpone | prevent | forget | delete
+R People often say that we need eight glasses of water a day. In fact, there is little evidence for this number. The amount you need depends on your size, the weather, and how active you are. Food also gives us water, especially fruit and vegetables. Doctors say that for most healthy people there is a simple rule: drink when you are thirsty.
+? What is the main idea of the text? | People need different amounts of water | Most people should drink more water than they do | Fruit is better for you than water | Eight glasses a day is too much for children
+L M: I heard you're learning the guitar. / W: Well, I was. I had lessons for a few months, but my teacher moved away. / M: So you stopped? / W: Not completely. I watch videos online. It's cheaper, but nobody tells me when I'm doing it wrong. That's what I miss.
+? What does the woman miss about her lessons? | Somebody correcting her | The low price | Playing with other students | Watching videos
+== 3
+G b1-passive | The new school ___ next September. | will be opened | will open by | is open | opens it
+G b1-ing-to | I'll never forget ___ my wife for the first time. It was in Paris. | meeting | to meet | meet | met
+V | Her ___ to the news surprised me. She just laughed. | reaction | action | relation | attention
+R Dear Editor, I read your article about closing the swimming pool on Park Street. You write that few people use it. That may be true at noon on a Tuesday, but have you been there at six in the evening? My daughter's team has to share one lane with twenty other swimmers. The problem isn't that nobody comes. The problem is that the city hasn't repaired the heating for two winters.
+? What does the writer think about the pool? | It should be repaired, not closed | It is empty most evenings | It should open earlier | It is too expensive for the city
+L W: How was your first day? / M: Exhausting! Everybody was nice, but I met about forty people, and I can't remember one name. / W: And the work itself? / M: I haven't done any yet. My computer won't be ready until Thursday, so I just sat there and read documents.
+? What did the man do on his first day? | He read and met people | He repaired his computer | He learned everyone's name | He finished a lot of work
+== 4
+G b1-past-perfect | When we got to the station, the train ___. | had already left | already left it | has already left | was already leaving us
+G b1-relative | That's the hotel ___ we stayed last summer. | where | which | that | what
+V | I don't ___ on my brother. He always forgets what he promises. | depend | trust | believe | promise
+R Ravi never planned to run a marathon. Two years ago he couldn't climb the stairs without stopping. A friend invited him to walk in the park on Sundays, and he agreed only because he didn't want to be rude. Walking turned into slow running, and slow running turned into a habit. He finished his first marathon last in his age group, "and prouder than the winner," he says.
+? How did Ravi feel about his marathon result? | Very pleased | Disappointed | Surprised that he wasn't last | Embarrassed
+L M: The repair will take three days, and it'll cost around two hundred dollars. / W: Two hundred? I can get a new phone for three. / M: That's true, but not one as good as this. / W: Hmm. But I need my photos. Can you save them? / M: If we repair it, yes. / W: All right, then. Go ahead.
+? Why does the woman decide to repair the phone? | She doesn't want to lose her pictures | A new phone costs too much | It will be ready today | The man gives her a lower price
+== 5
+G b1-cond-01 | You won't pass the exam ___ you study harder. | unless | if | when | because
+G b1-want-sb | My parents didn't let me ___ out late when I was young. | stay | to stay | staying | stayed
+V | There's no ___ going to the mall tonight. It closes at eight. | point in | use to | sense to | need of
+R On some Japanese trains, there is a person whose job is to push passengers into the cars. It sounds rude, but the pushers wear white gloves and are very polite. Without them, the doors couldn't close during rush hour and the trains would be late. Today there are fewer pushers than before, because many companies let people start work at different times.
+? Why are there fewer pushers now? | Rush hour is less crowded | Passengers complained about them | The trains have bigger doors | Nobody wants to do the job
+L W: I'm thinking of getting a dog. / M: In your apartment? You're at work all day! / W: I know. But my neighbor is retired, and she'd love to walk it. She told me so herself. / M: Well, in that case, maybe it's not such a crazy idea.
+? What does the man think in the end? | The plan might work | The neighbor is too old | The apartment is too small | The woman should change her job
+== 6
+G b1-must | You ___ smoke here. It's against the law. | mustn't | don't have to | needn't | wouldn't
+G b1-adj-adv | The lecture was so ___ that half the students fell asleep. | boring | bored | boringly | bore
+V | He apologized ___ being late. | for | about | of | to
+R I have been a vegetarian for ten years, and people still ask me the same question at every dinner: "But what do you eat?" I used to give long answers about beans and vitamins. Now I just invite them to my place. After three courses, nobody asks anything. They only want the recipes.
+? How does the writer answer the question now? | By cooking for people | By explaining about vitamins | By giving them a book of recipes | By refusing to talk about it
+L M: Did you hear that Lisa is leaving the company? / W: Really? I thought she was going to be the next manager. / M: She was. They offered her the job on Monday. But she says she wants to see more of her kids, not less.
+? Why is Lisa leaving? | To spend more time with her family | Because she didn't become manager | Because she found a better-paid job | Because she argued with her boss
+== 7
+G b1-for-since | "How long ___ for a bus?" "About twenty minutes." | have you been waiting | are you waiting | do you wait | did you waiting
+G b1-so-do-i | "I don't like horror movies." "___." | Neither do I | So do I | Neither I do | Me too
+V | I can't ___ the difference between these two colors. They look the same to me. | tell | say | speak | talk
+R Lost your phone in the snow? In the town of Hill Valley, a dog called Biscuit may help. Biscuit's owner, a mountain guide, noticed that the dog kept bringing home gloves and hats. She began training him to look for other things. Last winter Biscuit found eleven phones, four wallets, and a wedding ring. He works for cheese.
+? What gave the owner the idea of training Biscuit? | He found things without being asked | She lost her own wedding ring in the snow | Tourists asked her for help | He was good at finding food
+L W: Attention, please. The 10:15 train to Springfield is delayed by forty minutes because of snow on the line. Passengers with tickets for this train may take the 10:30 bus from outside the main entrance. You do not need to buy a bus ticket.
+? What can passengers to Springfield do? | Take a bus with their train ticket | Get all the money back for their ticket | Buy a cheaper bus ticket | Take another train at 10:30
+== 8
+G b1-too-enough | It was ___ a beautiful day that we had lunch outside. | such | so | very | too
+G b1-future | Look at those clouds! It ___ rain. | 's going to | will to | rains to | 's about
+V | After the accident, the driver was taken to the hospital, but he only had a few minor ___. | injuries | damages | accidents | illnesses
+R Our museum is small, but it has one rule that surprises visitors: please touch everything. You can play the old pianos, open the drawers, and try on the hats. Of course, things sometimes break. "We keep the most valuable objects in the basement," says the director. "But a museum where you can't touch anything is just an expensive storeroom."
+? What is special about this museum? | Visitors can use the objects | The entrance is free | It only has musical instruments | Nothing in it ever breaks
+L M: So what did the doctor say? / W: She says there's nothing wrong with my eyes. I just spend too much time looking at screens. / M: So no glasses? / W: No glasses. I have to take a break every half hour and look at something far away.
+? What should the woman do? | Rest her eyes regularly | Wear glasses | Stop using a computer | See the doctor again in a month
+== 9
+G b1-reported | He said that he ___ me the next day. | would call | will call | calls | has called
+G b1-comparison | The test wasn't ___ I had expected. | as hard as | so hard than | as hard than | harder as
+V | I'm trying to ___ sugar. I only eat it on weekends now. | cut down on | get away with | look up to | run out of
+R Sofia found the letter inside an old book that she had bought for a dollar. It was written in 1951 by a soldier to a girl named Rose. It took Sofia six months to find her. Rose was ninety and lived in a small town in Ohio. She read the letter twice and said nothing for a long time. Then she smiled and said, "So he did write."
+? What did Rose learn from the letter? | That the soldier hadn't forgotten her | That the soldier had died a long time ago | That Sofia was her relative | That the book was valuable
+L W: You're not eating your dessert? / M: No, you can have it. / W: Are you on a diet? / M: No, I just had a huge lunch. A customer took me to that new Italian place, and I couldn't say no to the pasta.
+? Why doesn't the man want dessert? | He is full from lunch | He is trying to lose weight | He doesn't like sweet food | He is going to an Italian restaurant
+== 10
+G b1-questions | You haven't met my wife, ___? | have you | haven't you | did you | do you
+G b1-linkers | ___ the rain, we enjoyed the concert. | In spite of | Although | Because of | However
+V | We have to ___ a decision by Friday. | make | do | take up | put
+R Working from home sounds like a dream, but it has its own rules. I learned this the hard way. In the first month I answered emails in bed and worked until midnight. Then I made one change: every morning I walk around the block before I sit down at my desk, and every evening I do the same walk again. My neighbors think I have an invisible dog, but now my day has a beginning and an end.
+? Why does the writer go for walks? | To separate work from free time | To get more exercise | To give his dog some fresh air | To meet the neighbors
+L M: I'm sorry, the museum closes in twenty minutes, so we're not selling any more tickets today. / W: Oh, what a pity! We're leaving tomorrow morning. / M: What time? We open at nine. And it's free on the first Sunday of the month. / W: Our train is at noon. We'll be back, then!
+? What will the woman do? | Visit the museum tomorrow morning | Look around for twenty minutes | Change her train ticket | Buy tickets for next month

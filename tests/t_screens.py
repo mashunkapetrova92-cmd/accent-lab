@@ -11,7 +11,7 @@ with sync_playwright() as pw:
     p=c.new_page(); p.on('pageerror',lambda e:errs.append(str(e))); p.on('console',lambda m:errs.append(m.text) if m.type=='error' else None)
     p.goto(U+'#/home'); p.wait_for_timeout(1500)
     p.screenshot(path=S+f'u-{lang}-first.png')
-    p.locator('.lv-list button').filter(has_text=LV).first.click(); p.wait_for_timeout(900)
+    p.locator('.lt-other .btn').first.click(); p.locator('.lv-list button').filter(has_text=LV).first.click(); p.wait_for_timeout(900)
     for n,r in R:
         p.goto(U+'#/'+r); p.wait_for_timeout(1100)
         o=p.evaluate("""()=>{const w=innerWidth;const o=[...document.querySelectorAll('#root *')].filter(e=>{const r=e.getBoundingClientRect();return r.width&&r.right>w+1&&!e.closest('.no-check')}).slice(0,3).map(e=>e.className+':'+e.textContent.slice(0,30));const cut=[...document.querySelectorAll('button,a,b')].filter(e=>e.scrollWidth>e.clientWidth+2&&e.clientWidth>0&&getComputedStyle(e).display!='inline').slice(0,4).map(e=>e.className+'~'+e.textContent.slice(0,30));return [o,cut]}""")

@@ -26,6 +26,7 @@ import { AudioToast } from './components/ui';
 import { leaveLesson } from './lib/course';
 import { NAV } from './components/Section';
 import ErrorBoundary from './components/ErrorBoundary';
+import LevelTest from './screens/LevelTest';
 import Auth, { Expired } from './screens/Auth';
 import Admin from './screens/Admin';
 import { ACCOUNTS_ON, hasAccess, refresh, useAccount } from './lib/account';
@@ -60,6 +61,7 @@ export default function App() {
   else if (top === 'reading' && id) screen = <Reader key={id} id={id} />;
   else if (top === 'reading') screen = <Library />;
   else if (top === 'progress') screen = <Progress />;
+  else if (top === 'test') screen = <LevelTest key={`${id}/${sub}`} page={id} at={sub} />;
   else if (top === 'settings') screen = <Settings />;
   else if (top === 'sounds') screen = <SoundMap />;
   else if (top === 'course') screen = <CoursePage key={`${id}/${sub}`} level={id} n={sub} />;
@@ -79,7 +81,7 @@ export default function App() {
   else screen = <Home />;
   const tab = NAV.some(x => x.id === top) ? top : 'home';
   return (
-    <div className={`app${inner ? ' lesson' : ''}`}>
+    <div className={`app${inner || top === 'test' ? ' lesson' : ''}`}>
       <main>{ready && inner && <StepBanner path={'/' + route.join('/')} />}<ErrorBoundary resetKey={route.join('/')}>{screen}</ErrorBoundary></main>
       <AudioToast />
       {!(tab === 'home' && (top || 'home') === 'home' && ready && newcomer) && <nav className="nav" aria-label={tr('Main')}>

@@ -1,0 +1,80 @@
+== 1
+G a1-be | My parents ___ from Canada. | are | is | am | be
+G a1-do | Anna ___ in a big hospital. | works | work | working | to work
+V | It's raining. Take your ___. | umbrella | kitchen | breakfast | garden
+R Hi! I'm Ben. I have one sister and two brothers. My sister is a teacher. My brothers are students. We have a small white dog.
+? Who works at a school? | Ben's sister | Ben | Ben's brothers | Ben's dog
+L W: Good morning. What would you like? / M: A coffee, please. / W: With milk? / M: Yes, please. And no sugar. / W: That's three dollars.
+? What does the man want? | Coffee with milk | Coffee with sugar | Black coffee | Milk with sugar
+== 2
+G a1-there-is | ___ two chairs in my room. | There are | There is | They are | It is
+G a1-past | We ___ to the beach last Sunday. | went | go | goes | going
+V | I'm very ___. Can I have a sandwich? | hungry | cheap | late | tall
+R My name is Lucy. I get up at six o'clock. I don't eat breakfast at home. I have coffee and an egg at work. I go to bed at ten.
+? Where does Lucy have breakfast? | At work | At home | In bed | At school
+L M: Hello, is this Kate? / W: No, this is her sister, Emma. Kate isn't here now. / M: When is she home? / W: She's home at seven.
+? Who is the man talking to? | Emma | Kate | Kate's mother | His sister
+== 3
+G a1-dont | My brother ___ like fish. | doesn't | don't | isn't | not
+G a1-place | The keys are ___ the table. | on | at | to | of
+V | My mother's brother is my ___. | uncle | son | aunt | cousin
+R Dear Tom, I'm in Spain with my family. It's hot and sunny here. We swim in the sea every day. Today we are in a museum. The food is very good! Love, Sara
+? What does Sara do every day? | She swims | She goes to a museum | She cooks | She writes to her family
+L W: Excuse me, where is the bank? / M: It's on this street, next to the hotel. / W: Is it far? / M: No, two minutes on foot.
+? Where is the bank? | Next to the hotel | In the hotel | Far from here | On another street
+== 4
+G a1-do-you | ___ your sister speak English? | Does | Do | Is | Are
+G a1-my | This is Mark and that's ___ wife, Julia. | his | her | he | him
+V | Monday, Tuesday, ___, Thursday | Wednesday | Sunday | Friday | Saturday
+R FOR SALE: a blue bike. It is two years old, and it is in good condition. Price: 80 dollars. Call Dan after 5 p.m. on weekdays.
+? When can you call Dan? | At six on Monday | At noon on Tuesday | In the morning on Friday | At three on Thursday
+L M: How old are your children, Mary? / W: My daughter is nine, and my son is five. / M: So your daughter goes to school. / W: Yes, and my son is at home with me.
+? How old is the boy? | Five | Nine | Four | Fifteen
+== 5
+G a1-doing | Shh! The baby ___. | is sleeping | sleeps | sleeping | sleep
+G a1-some-any | We don't have ___ milk. | any | some | a | no
+V | You can buy medicine at a ___. | drugstore | library | bank | gym
+R My office is on the third floor. There are four people in my office: Ana, Peter, Li, and me. We start work at nine. At one o'clock we have lunch together in a cafe near the office.
+? Where do they eat lunch? | In a cafe | In the office | At home | On the third floor
+L W: What time is the movie? / M: It starts at eight thirty. / W: OK, let's meet at eight at the movie theater. / M: Great. See you there.
+? When do they meet? | At 8:00 | At 8:30 | At 7:30 | At 9:00
+== 6
+G a1-can | I can ___ the piano, but not very well. | play | to play | playing | plays
+G a1-was | We ___ at home yesterday evening. | were | was | are | did
+V | The opposite of "expensive" is "___." | cheap | rich | small | easy
+R Maria is a nurse. She works at night and sleeps in the morning. She doesn't work on Saturdays and Sundays. On Saturdays she sees her friends, and on Sundays she cleans her apartment.
+? When does Maria see her friends? | On Saturdays | On Sundays | At night | In the morning
+L M: Can I help you? / W: Yes, I like this shirt. Do you have it in red? / M: Sorry, we have it in blue and white. / W: Blue is nice. I'll take it.
+? What color shirt does the woman buy? | Blue | Red | White | Black
+== 7
+G a1-wh | "___ is your birthday?" "In May." | When | Where | Who | What
+G a1-me | Where are the children? I can't see ___. | them | they | their | it
+V | Please be ___. Dad is sleeping. | quiet | open | dark | new
+R Hello! My name is Omar, and I'm from Egypt. I live in New York with my wife. I'm a taxi driver. I speak Arabic, English, and a little French. I love my job because I meet a lot of people.
+? Why does Omar like his work? | He meets many people | He speaks French | He lives in New York | He has a car
+L W: How do you go to work, Jim? / M: I usually take the bus, but today I'm walking. / W: Why? / M: The weather is beautiful.
+? How does Jim go to work today? | On foot | By bus | By car | By bike
+== 8
+G a1-plural | There are five ___ in the classroom. | children | child | childs | childrens
+G a1-time | The store opens ___ nine o'clock. | at | on | in | to
+V | It's cold today. Put on your ___. | coat | plate | door | chair
+R TO: All students. There is no English class on Monday because the teacher is ill. Please read page 20 at home. The next class is on Wednesday at 10 a.m. in Room 5.
+? What do the students do on Monday? | Read at home | Go to Room 5 | Write to the teacher | Have an English class
+L M: What do you do on the weekend, Lisa? / W: On Saturday I go shopping with my mother. / M: And on Sunday? / W: On Sunday I play tennis.
+? What does Lisa do on Sunday? | She plays tennis | She goes shopping | She visits her mother | She stays at home
+== 9
+G a1-this | Look at ___ birds over there! | those | that | this | them
+G a1-would-like | ___ you like a cup of tea? | Would | Do | Are | Will
+V | I want to send a letter. Where is the ___? | post office | bathroom | restaurant | pool
+R My house is small, but I like it. There is a kitchen, a living room, and one bedroom. There is no garden, but there is a big park near the house. My cat Molly sleeps on my bed.
+? What doesn't the house have? | A garden | A kitchen | A bedroom | A living room
+L W: Is this your phone, Alex? / M: No, my phone is black. I think it's Nina's. / W: But Nina's phone is in her bag. / M: Oh, then it's Paul's.
+? Whose phone is it? | Paul's | Alex's | Nina's | The woman's
+== 10
+G a1-always | She ___ for school. | is never late | never is late | is late never | late is never
+G a1-did | ___ you see Tom at the party last night? | Did | Do | Were | Have
+V | My ___ is 24 Green Street. | address | name | age | job
+R Sam has a small restaurant. It is open from Tuesday to Sunday. Sam cooks the food, and his wife, Rosa, works with the customers. People love Sam's soup. It's hot, good, and cheap.
+? Which day is the restaurant closed? | Monday | Tuesday | Saturday | Sunday
+L M: Are you from London? / W: No, I'm from Dublin, but I live in London now. / M: Do you like it? / W: Yes, but my family is in Dublin, and I miss them.
+? Where does the woman live now? | In London | In Dublin | With her family | With the man

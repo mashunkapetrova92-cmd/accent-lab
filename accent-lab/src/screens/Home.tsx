@@ -6,6 +6,7 @@ import { useCourse } from '../lib/course';
 import { dayStreak, setCourseLevel, useStore } from '../lib/store';
 import { go } from '../router';
 import { FirstLevel, LessonCard, LevelButton } from './course';
+import { TestRow } from './LevelTest';
 import { tr, trx } from '../i18n';
 
 /** Home answers one question: what do I do now? The lesson comes first, the sections after it. */
@@ -32,6 +33,7 @@ export default function Home() {
       <h2 className="section-title">{tr('Practice one thing')}</h2>
       <div className="g-list">
         {SECTIONS.map(s => <button key={s.id} className="g-row sec" onClick={() => go(`/${s.id}`)}><Sign id={s.id} /><span className="grow"><b>{s.name}</b><span className="g-row-k">{s.text}</span></span><Icon name="next" /></button>)}
+        <TestRow />
       </div>
     </div>
   );

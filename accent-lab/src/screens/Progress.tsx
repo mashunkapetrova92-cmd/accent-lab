@@ -11,6 +11,7 @@ import { loadPhrasalIndex } from '../lib/phrasal';
 import { loadGrammarIndex } from '../lib/grammar';
 import { back, go } from '../router';
 import { LEVELS, type SoundNode } from '../data/types';
+import { TestHistory, TestRow } from './LevelTest';
 import { LOCALE, tr } from '../i18n';
 
 const fmtDur = (s: number) => s < 60 ? tr('{0}s', s) : s < 3600 ? tr('{0} min', Math.round(s / 60)) : tr('{0} h {1} min', Math.floor(s / 3600), Math.round((s % 3600) / 60));
@@ -82,7 +83,7 @@ export default function Progress() {
   const known = Object.keys(st.known).length, rules = Object.values(st.grammar).filter(g => (g.best || 0) >= GRAMMAR_PASS).length;
   const topics = Object.values(st.phrasal).filter(p => (p.best || 0) >= PHRASAL_PASS).length;
   const groups = Object.values(st.irr).filter(p => (p.best || 0) >= PHRASAL_PASS).length;
-  const empty = !topics && !groups && !st.points.length && !known && !rules && !c.finished?.();
+  const empty = !st.ltest.length && !topics && !groups && !st.points.length && !known && !rules && !c.finished?.();
   const maxY = 100, W = 320, H = 130;
   if (empty) return <div className="screen">{head}<div className="card stack center" style={{ padding: 28 }}><h2 style={{ fontSize: 24 }}>{tr('Your results will appear here')}</h2><p className="lead">{tr('Finish the first lesson, and you’ll see how you grow.')}</p><button className="btn primary block" onClick={() => go('/home')}>{tr('Go to the lesson')}</button></div></div>;
   const rows: Record<SectionId, [number, number]> = { sounds: [nodes.filter(n => soundDone(st.sounds[n.id])).length, nodes.length], words: [known, 9658], phrasal: [topics, pidx ? Object.values(pidx).flat().length : 32], irregular: [groups, iidx ? Object.values(iidx).flat().length : 23], grammar: [rules, gidx ? Object.values(gidx).flat().length : 161], reading: [stats.texts, lib?.length ?? 500] };
@@ -100,6 +101,9 @@ export default function Progress() {
       <div className="g-list">
         {SECTIONS.map(x => <button key={x.id} className={`g-row sec c-${x.id}`} onClick={() => go(`/${x.id}`)}><Sign id={x.id} /><span className="grow"><b>{x.name}</b><span className="pr-bar"><i style={{ width: `${rows[x.id][0] / rows[x.id][1] * 100}%` }} /></span></span><span className="pr-n">{rows[x.id][0].toLocaleString(LOCALE)} <small>/ {rows[x.id][1].toLocaleString(LOCALE)}</small></span></button>)}
       </div>
+
+      <h2 className="section-title">{tr('Level test')}</h2>
+      <div className="g-list"><TestHistory /><TestRow /></div>
 
       {work && <><h2 className="section-title">{tr('What to work on')}</h2>
       <div className="card">

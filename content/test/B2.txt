@@ -1,0 +1,80 @@
+== 1
+G b2-cond-3 | If you ___ me about the traffic, I would have taken the train. | had told | told | would have told | have told
+G b2-have-done | We're going to ___ next spring. We can't do it ourselves. | have the roof repaired | repair the roof by somebody | have repaired the roof | get repaired the roof
+V | The job is well paid, but it's extremely ___. She comes home exhausted every day. | demanding | promising | rewarding | outgoing
+R For decades, city planners believed that wider roads would cure traffic jams. The evidence suggests the opposite. When a road is widened, driving becomes more attractive, so people who used to travel by train or at other times of day get back into their cars. Within a few years the new lanes are as crowded as the old ones. Some cities have therefore tried something that sounds absurd: closing lanes. In several cases, part of the traffic simply disappeared.
+? According to the text, why don't wider roads solve the problem? | They encourage more people to drive | They take too long to build | They make drivers less careful | They are too expensive for most cities
+L W: I've read your report, and I'm impressed. / M: I hear a "but" coming. / W: Well, it's forty pages long. The board will read two. If the main recommendation isn't on page one, they'll never see it. / M: So you want me to cut it? / W: No, keep everything. Just write a summary that could stand on its own.
+? What does the woman want the man to do? | Add a short overview | Make the report shorter | Change his recommendation | Present the report to the board
+== 2
+G b2-wish | I wish I ___ so much at the restaurant. I feel awful now. | hadn't eaten | didn't eat | wouldn't eat | haven't eaten
+G b2-deduction | That ___ Peter. He's in Brazil this week. | can't be | mustn't be | shouldn't be | isn't able to be
+V | The police have ___ out a full investigation into the fire. | carried | made | brought | put
+R When we taste food, we believe that the flavor is in our mouth. In one well-known experiment, volunteers ate potato chips while listening to the sound of their own crunching through headphones. When the researchers made the crunch louder and higher, people said the chips were fresher, although all the chips came from the same package. The volunteers were sure that they were judging the chips. In fact, they were judging a sound.
+? What does the experiment show? | Hearing affects how we judge food | Loud noise makes food taste worse | People can easily tell fresh chips from old ones | Headphones make people eat more
+L M: So how's retirement? / W: Everyone asks me that with the same worried face! Honestly, I expected to be bored by March. But I've been asked to teach two evening classes, I'm finally learning to sail, and my grandchildren think I run a hotel. I sometimes wonder how I ever found the time to go to work.
+? How does the woman describe her retirement? | Busier than she expected | Rather boring | Worrying | Lonely without her grandchildren
+== 3
+G b2-it-is-said | The actor ___ to be living in Italy now. | is said | says | is saying | it is said
+G b2-prep-ing | She left the room without ___ goodbye. | saying | to say | say | said
+V | I'm sorry, I didn't do it on ___. It was an accident. | purpose | reason | intention | aim
+R Lena bought the house against everyone's advice. The roof leaked, the garden was a jungle, and the nearest store was nine miles away. Her brother offered to help her sell it within the year. Instead, she taught herself to lay bricks, made friends with the one farmer who owned a tractor, and planted forty apple trees. When her brother finally came to visit, he walked around in silence. "All right," he said at last, "which room is mine?"
+? What does the brother's question suggest? | He has changed his mind about the house | He wants Lena to sell the house as soon as possible | He is angry with Lena | He can't find his way around
+L W: The thing about sleep is that people treat it like a bank account. They borrow all week and pay it back on Saturday. / M: And that doesn't work? / W: Only partly. You may feel better after a long weekend sleep, but your attention stays poor for days. A regular hour for getting up does far more than any lie-in.
+? What does the woman recommend? | Getting up at the same time every day | Sleeping longer on weekends | Going to bed very early on Saturday | Taking short naps at work
+== 4
+G b2-future-forms | This time tomorrow we ___ over the Atlantic. | 'll be flying | 'll have flown | fly | 're going to flying
+G b2-unless | Take an umbrella ___ it rains. | in case | unless | if not | as long as
+V | The new manager ___ to have a lot of experience, but I doubt it. | claims | admits | blames | refuses
+R Online reviews have a hidden problem: the people who write them are not typical. Most customers who are fairly satisfied say nothing at all. Those who take the time to write are usually delighted or furious. As a result, a product with many five-star and one-star reviews may in fact be perfectly average. Experts suggest reading the three-star reviews first, since they tend to mention both strengths and weaknesses.
+? Why are three-star reviews useful? | They are more balanced | They are written by experts | They are the most common | They are shorter and clearer
+L M: I can't believe you turned the job down. Twice the salary! / W: And twice the travel. I'd be on a plane every Monday. / M: You love traveling. / W: I love vacations. Sitting in airport hotels eating cold sandwiches isn't the same thing. Besides, I've only just started to feel at home here.
+? Why did the woman refuse the job? | She didn't want to be away so often | The salary was lower than she expected | She is afraid of flying | She has found a better offer
+== 5
+G b2-used-to | After a year in Norway, she still hasn't got used to ___ in the dark. | getting up | get up | got up | be getting up
+G b2-relative-nd | He passed all his exams, ___ surprised his teachers. | which | that | what | who
+V | Her explanation didn't make ___ to me, so I asked her to repeat it. | sense | mind | reason | meaning
+R The word "deadline" has a dark history. During the American Civil War, it was a real line around a prison camp. Prisoners who crossed it could be shot. Later, printers used the word for a line on the press: anything outside it would not appear on the page. From there it moved to newspapers, where a story that came in too late was not printed. Only in the twentieth century did it become the harmless, if stressful, word we know today.
+? What do all the older meanings have in common? | Going past the line had a bad result | They come from the world of newspapers | They describe a period of time | They were used only in prisons
+L W: We've got three hundred people signed up for the conference, and the hall holds two hundred and fifty. / M: Don't worry. It's free, isn't it? At free events, about a third never turn up. / W: And if they all do? / M: They won't. But if it makes you feel better, we can put a screen in the cafe next door.
+? Why isn't the man worried? | He expects many people not to come | The hall is bigger than she thinks | Most people will watch from the cafe | He has found another hall
+== 6
+G b2-modal-past | You ___ have called me! I was waiting for hours. | should | must | can | would
+G b2-linkers | My brother is very outgoing, ___ I prefer to stay at home with a book. | whereas | despite | due to | so that
+V | The concert was ___ off because the singer had lost her voice. | called | taken | turned | set
+R Learning to juggle changes the brain, and it does so at any age. In one study, adults who practiced juggling for three months showed growth in the areas that deal with movement and vision. When they stopped practicing, most of the growth disappeared. Interestingly, how well people juggled hardly mattered. What counted was that they had been learning something new.
+? What does the study suggest? | Trying something new matters more than doing it well | Only people who start young can benefit from juggling | The changes in the brain are permanent | Good jugglers have larger brains from birth
+L M: Is this your first time at the market? / W: Yes, and I'm slightly overwhelmed. / M: Here's a tip from someone who's sold cheese here for thirty years. Don't buy anything for the first half hour. Walk around, taste everything, smile a lot. Then come back to the one you can't stop thinking about. / W: And if it's yours? / M: Then you've got excellent taste.
+? What advice does the man give? | Look around before you choose | Buy early, before things sell out | Compare the prices first | Only buy from people you know
+== 7
+G b2-passive | The results ___ at the moment. We'll know more tomorrow. | are being checked | are checking | have checked | are been checked
+G b2-ing-to-meaning | Please remember ___ the door when you leave. | to lock | locking | lock | having locked
+V | There has been a sharp ___ in the number of tourists, and many hotels have had to close. | decline | increase | growth | rise
+R The Dutch town of Drachten once decided to remove the traffic lights and most of the signs from its busiest square. Many people predicted chaos. What happened was the reverse: drivers slowed down, looked at one another, and accidents fell. Without signs to tell them what to do, people had to pay attention. Traffic engineers now call this idea "shared space," though critics point out that it can be frightening for blind people, who rely on clear edges and signals.
+? What is the critics' concern? | The system may not suit everybody | Drivers go too fast | There are more accidents than before | The signs cost too much to remove
+L W: My son wants to quit the violin. He's been playing for six years! / M: Does he say why? / W: He says it's become homework. He used to make up his own tunes, and now it's all exams. / M: Then maybe it isn't the violin he wants to quit. / W: You know, I hadn't thought of it like that.
+? What does the man mean? | The boy dislikes the exams, not the music | The boy should choose another instrument | The boy is too young to decide | The mother should find a stricter teacher
+== 8
+G b2-participle | ___ by a famous architect, the library attracts thousands of visitors. | Designed | Designing | Having designed | To design
+G b2-mixed | If I had studied medicine, I ___ a doctor now. | would be | would have been | will be | had been
+V | I can't ___ up with this noise any longer. I'm going to complain. | put | keep | come | catch
+R Bees are often described as the workers that feed the world, and honeybees get most of the praise. Yet many crops depend mainly on wild bees, which live alone and make no honey. A single wild orchard bee can do the work of about a hundred honeybees, because it visits flowers in cold weather and is, frankly, rather messy with its pollen. Placing more honeybee hives in the countryside, a popular gesture, may even harm wild bees by leaving them less food.
+? What is the writer's point about honeybees? | They get more credit than they deserve | They are disappearing faster than wild bees | They work better in cold weather | They are harmful to most crops
+L M: You've reached Dr. Patel's office. We're closed until Monday, January sixth. If you need a repeat prescription, please use our website rather than leaving a message, as the mailbox isn't checked during the holidays. In an emergency, hang up and dial 911.
+? What should patients do to get their usual medicine? | Order it online | Leave a message | Wait until January sixth | Call the emergency number
+== 9
+G b2-rather | I'd rather you ___ anyone about this. | didn't tell | don't tell | not tell | won't tell
+G b2-past-perf-cont | Her eyes were red because she ___. | had been crying | has been crying | was crying since | had been cried
+V | The two reports are very similar, so it's hard to ___ between them. | distinguish | separate out | recognize | divide
+R My grandmother kept a notebook of every meal she served to guests: who came, what they ate, and what they left on the plate. I used to laugh at it. After she died, I read it from cover to cover. There were no feelings in it at all, and yet I could see everything: the year my uncle stopped coming, the week of four dinners for one, the sudden birthday cake in November 1969 for someone whose name she never wrote down.
+? What does the writer discover about the notebook? | It tells the story of her grandmother's life | It contains useful recipes | It was written for the family to read | It describes her grandmother's feelings in detail
+L W: Everyone says you need ten thousand steps a day. Is there any science behind that? / M: Surprisingly little. The number comes from a Japanese step counter sold in the sixties. Its name meant "ten-thousand-step meter." It sounded good. / W: So we can all sit down again? / M: Not quite! The benefits are real. They just seem to start much earlier, at around four thousand.
+? What does the man say about the number ten thousand? | It began as a product name | It was chosen by scientists | It is too low to be healthy | It is right only for Japan
+== 10
+G b2-reporting-verbs | He accused me ___ his idea. | of stealing | for stealing | to steal | that I stole
+G b2-comparison | ___ you practice, the better you'll get. | The more | More | The most | As much
+V | The evidence wasn't strong enough, so the judge ___ the case. | dismissed | resigned | fired | rejected from
+R Tourists in Kyoto often ask where they can find a "real" geisha. The question annoys Ms. Mori, who has studied the profession for years. "They want a photograph, not an answer," she says. Real geisha are hard to see precisely because they are at work, in private rooms, with guests who would never take out a camera. The women posing by the temple gates are usually visitors themselves, in rented costumes, being photographed by other visitors.
+? What is ironic about the situation in the text? | Tourists often take pictures of other tourists | Geisha no longer live in Kyoto | Ms. Mori has never met a geisha | Cameras are not allowed anywhere near the temples
+L M: How was the talk? / W: Mixed feelings. The speaker clearly knows his subject, and some of the slides were beautiful. But he read every word from his notes. I kept thinking, just put those down and talk to us! When someone asked a question at the end, he suddenly came alive. I wish we'd started there.
+? When was the speaker at his best? | When he answered a question | When he showed his slides | When he read his notes | When he began his talk

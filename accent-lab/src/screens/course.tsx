@@ -7,6 +7,7 @@ import { markStep, setCourseLevel, touch, useStore } from '../lib/store';
 import { back, go } from '../router';
 import { tr, trx } from '../i18n';
 import type { SectionId } from '../components/Section';
+import { TestFacts, TestStart } from './LevelTest';
 
 const COLOR: Record<Step['id'], SectionId> = { s: 'sounds', w: 'words', g: 'grammar', r: 'reading' };
 
@@ -26,13 +27,31 @@ export function LevelList({ value, onPick }: { value?: Level; onPick: (l: Level)
     </div>
   );
 }
-/** the only question before the first lesson */
+/** the first screen after the start page: the level test, or the level without a test */
 export function FirstLevel() {
+  const [open, setOpen] = useState(false);
+  const last = useStore(s => s.ltest[s.ltest.length - 1]);
+  const pick = (l: Level) => { setCourseLevel(l); window.scrollTo(0, 0); };
   return (
     <div className="screen lv-first">
-      <h1>{tr('How much English do you know?')}</h1>
-      <p className="lead">{tr('We’ll put lessons together for you. Not sure? Take the easier one: you can change it any time.')}</p>
-      <LevelList onPick={l => { setCourseLevel(l); window.scrollTo(0, 0); }} />
+      {last ? <>
+        <h1>{tr('Your level is about {0}', last.level)}</h1>
+        <p className="lead">{tr('The lessons and all sections will open at this level. You can change it any time.')}</p>
+        <button className="btn primary block lt-main" onClick={() => pick(last.level)}>{tr('Start from level {0}', last.level)}</button>
+      </> : <>
+        <h1>{tr('Let’s find your level')}</h1>
+        <p className="lead">{tr('We’ll put lessons together for your level.')}</p>
+        <TestFacts />
+        <TestStart />
+      </>}
+      <div className="lt-other">
+        <button className="btn block" onClick={() => setOpen(true)}>{last ? tr('Choose another level') : tr('I know my level')}</button>
+        {!last && <button className="btn block" onClick={() => pick('A1')}>{tr('[level]I’m starting from zero')}</button>}
+      </div>
+      <Sheet open={open} onClose={() => setOpen(false)} label={tr('My level')}>
+        <h2 style={{ fontSize: 24, marginBottom: 12 }}>{tr('How much English do you know?')}</h2>
+        <LevelList value={last?.level} onPick={pick} />
+      </Sheet>
     </div>
   );
 }
@@ -45,6 +64,7 @@ export function LevelButton() {
       <Sheet open={open} onClose={() => setOpen(false)} label={tr('My level')}>
         <h2 style={{ fontSize: 24, marginBottom: 12 }}>{tr('My level')}</h2>
         <LevelList value={level} onPick={l => { setCourseLevel(l); setOpen(false); }} />
+        <button className="btn block" style={{ marginTop: 12 }} onClick={() => { setOpen(false); go('/test'); }}>{tr('Take the level test')}</button>
       </Sheet>
     </>
   );
