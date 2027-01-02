@@ -4,6 +4,7 @@ const RU: Record<string, string> = {
   "Go back": "Назад",
   "{0} Your progress is saved. Go back and try again.{1}": "{0} Ваш прогресс сохранён. Вернитесь назад и попробуйте ещё раз.{1}",
   "Side view of the mouth showing tongue, lips and airflow for this sound": "Рот сбоку: положение языка и губ и поток воздуха для этого звука",
+  "[settings]Language": "Язык",
   "nasal cavity": "полость носа",
   "vocal folds": "голосовые связки",
   "soft palate": "мягкое нёбо",

@@ -23,7 +23,7 @@ export function VerbCard({ v }: { v: Verb }) {
         {v.c && <><PlayButton clip={v.c} label={tr('Play {0}', v.w)} /><PlayButton clip={v.c} slow label={tr('Play {0} slowly', v.w)} /></>}
       </div>
       <p className="pv-mean">{meaning(v.entry)}</p>
-      {LANG === 'ru' && <p className="pv-def" lang="en">{v.d}</p>}
+      {LANG !== 'en' && <p className="pv-def" lang="en">{v.d}</p>}
       {v.f && <p className="pv-use"><Form f={v.f} /></p>}
       <ul className="pv-ex">{v.e.map((e, i) => <li key={i} lang="en">{v.ec?.[i] && <PlayButton clip={v.ec[i]} label={tr('Play the example')} />}<span><Rich t={e} /></span></li>)}</ul>
     </article>

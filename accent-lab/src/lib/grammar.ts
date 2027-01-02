@@ -1,5 +1,5 @@
 // Grammar course: shapes of data/grammar/*.json and the small amount of logic shared by lessons and games.
-import { loadRu, url } from '../data/load';
+import { loadLocal, url } from '../data/load';
 import { LEVELS, type Level } from '../data/types';
 import { shuffle } from './text';
 import { LANG, tr } from '../i18n';
@@ -50,10 +50,10 @@ function localize(ts: Topic[], ru: Record<string, string>): Topic[] {
 const local = new Map<GLevel, Promise<Topic[]>>();
 export function loadGrammar(l: GLevel): Promise<Topic[]> {
   if (LANG === 'en') return get<Topic[]>(l);
-  if (!local.has(l)) { const p = Promise.all([get<Topic[]>(l), loadRu(`grammar-${l}`)]).then(([d, ru]) => localize(d, ru)); p.catch(() => local.delete(l)); local.set(l, p); }
+  if (!local.has(l)) { const p = Promise.all([get<Topic[]>(l), loadLocal(`grammar-${l}`)]).then(([d, ru]) => localize(d, ru)); p.catch(() => local.delete(l)); local.set(l, p); }
   return local.get(l)!;
 }
-export const loadGrammarIndex = () => Promise.all([get<Record<GLevel, TopicMeta[]>>('index'), loadRu('grammar-index')]).then(([d, ru]) => {
+export const loadGrammarIndex = () => Promise.all([get<Record<GLevel, TopicMeta[]>>('index'), loadLocal('grammar-index')]).then(([d, ru]) => {
   const r = (s: string) => ru[s] ?? s;
   return Object.fromEntries(GLEVELS.map(l => [l, d[l].map(t => ({ ...t, t: r(t.t), k: r(t.k), g: r(t.g) }))])) as Record<GLevel, TopicMeta[]>;
 });

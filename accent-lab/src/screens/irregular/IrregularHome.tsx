@@ -63,7 +63,7 @@ function Table({ level }: { level: Level }) {
   const list = useMemo(() => {
     const s = q.trim().toLowerCase(), all = (data || []).flat();
     const vs = (s ? all : all.filter(u => u.level === level)).flatMap(u => u.v);
-    return (s ? vs.filter(v => [v.w, ...v.p.split(' / '), v.pp].some(f => f.startsWith(s)) || v.ru.toLowerCase().includes(s)) : vs).sort((a, b) => a.w.localeCompare(b.w));
+    return (s ? vs.filter(v => [v.w, ...v.p.split(' / '), v.pp].some(f => f.startsWith(s)) || v.means.ru.toLowerCase().includes(s)) : vs).sort((a, b) => a.w.localeCompare(b.w));
   }, [data, level, q]);
   if (error) return <ErrorBox text={error} onRetry={() => location.reload()} />;
   if (!data) return <Loading lines={4} />;

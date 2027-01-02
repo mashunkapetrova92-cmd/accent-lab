@@ -90,7 +90,7 @@ export default function MouthDiagram({ d, color = '#0E7C86' }: { d: Diagram; col
       {/* head outline: nose, nasal cavity, palate, pharynx */}
       <path d="M 50 92 C 46 74, 36 62, 30 48 C 26 38, 34 30, 44 34 C 70 40, 120 46, 214 58 C 228 62, 232 72, 230 90 L 228 228" fill="none" stroke="#C4CCD8" strokeWidth="2" />
       <path d="M 58 92 C 90 72, 160 70, 214 80" fill="none" stroke="#DCE2EA" strokeWidth="1.5" strokeDasharray="4 4" />
-      <text x="120" y={LANG === 'ru' ? 60 : 68} fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('nasal cavity')}</text>
+      <text x="120" y={LANG !== 'en' ? 60 : 68} fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('nasal cavity')}</text>
       {/* hard palate and alveolar ridge */}
       <path d="M 58 104 C 64 100, 70 94, 78 96 C 86 98, 92 92, 104 88 C 128 82, 150 82, 168 86 L 166 96 C 148 92, 126 92, 106 98 C 94 102, 86 106, 76 104 C 70 104, 64 108, 60 112 Z" fill="#E8D7CF" stroke="#C9AFA3" strokeWidth="1" />
       <path d={velum} fill="#E8C9BF" stroke="#C9AFA3" strokeWidth="1" />
@@ -124,7 +124,7 @@ export default function MouthDiagram({ d, color = '#0E7C86' }: { d: Diagram; col
       {d.puff && <g fill="#5B5BD6" opacity=".7"><circle cx="16" cy="114" r="3" /><circle cx="10" cy="120" r="2.5" /><circle cx="16" cy="127" r="3" /></g>}
       {a.contact && <circle cx={a.contact[0]} cy={a.contact[1]} r="5" fill="#CF3F4F" stroke="#fff" strokeWidth="1.5" />}
       {a.gap && <circle cx={a.gap[0]} cy={a.gap[1]} r="5" fill="none" stroke="#CF3F4F" strokeWidth="2" strokeDasharray="2 2" />}
-      <text x={LANG === 'ru' ? 194 : 198} y={LANG === 'ru' ? 226 : 210} textAnchor={LANG === 'ru' ? 'end' : undefined} fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('vocal folds')}</text>
+      <text x={LANG !== 'en' ? 194 : 198} y={LANG !== 'en' ? 226 : 210} textAnchor={LANG !== 'en' ? 'end' : undefined} fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('vocal folds')}</text>
       <text x="170" y="78" fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('soft palate')}</text>
       <text x="84" y="80" fontSize="9" fill="#9AA4B8" fontFamily="inherit">{tr('hard palate')}</text>
     </svg>

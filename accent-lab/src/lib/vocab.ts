@@ -1,28 +1,29 @@
-// Words with their meanings: the Russian translation in the Russian interface, a simple English definition in the English one.
-import { loadTextRu, loadTextWords, loadVocab, loadVocabRu } from '../data/load';
+// Words with their meanings: the translation into the interface language, a simple English definition in the English interface.
+import { loadTextTr, loadTextWords, loadVocab, loadVocabTr } from '../data/load';
 import type { Level, VocabItem } from '../data/types';
 import { LANG } from '../i18n';
 import { shuffle } from './text';
 
+/** ru: the translation (of the interface language; Russian in the English interface, where it is not shown) */
 export interface Entry { k: string; l: Level; x: VocabItem; ru: string }
 export const keyOf = (l: Level, x: VocabItem) => `${l}|${x.w}|${x.p}`;
 export const POS_NAME: Record<string, string> = { n: 'noun', v: 'verb', adj: 'adjective', adv: 'adverb', prep: 'preposition', det: 'determiner', pron: 'pronoun', conj: 'conjunction', num: 'number', modal: 'modal verb', interj: 'interjection', particle: 'particle' };
 
 /** full: the translations are needed even in English (the games use them to keep words with the same meaning apart) */
 export function loadEntries(l: Level, full = false): Promise<Entry[]> {
-  return Promise.all([loadVocab(l), full || LANG === 'ru' ? loadVocabRu(l) : Promise.resolve({} as Record<string, string>)])
+  return Promise.all([loadVocab(l), full || LANG !== 'en' ? loadVocabTr(l) : Promise.resolve({} as Record<string, string>)])
     .then(([xs, ru]) => xs.map(x => ({ k: keyOf(l, x), l, x, ru: ru[`${x.w}|${x.p}`] || '' })));
 }
 
 /** words added from the texts that the dictionary does not have (their keys start with "+") */
 export const fromText = (k: string) => k.startsWith('+|');
-export const loadTextEntries = (): Promise<Entry[]> => Promise.all([loadTextWords(), loadTextRu()]).then(([xs, ru]) => xs.map(x => ({ k: x.k, l: x.l, x, ru: ru[`${x.w}|${x.d}`] || '' })));
+export const loadTextEntries = (): Promise<Entry[]> => Promise.all([loadTextWords(), loadTextTr()]).then(([xs, ru]) => xs.map(x => ({ k: x.k, l: x.l, x, ru: ru[`${x.w}|${x.d}`] || '' })));
 
 /** the meaning shown to the learner */
-export const meaning = (e: Entry): string => LANG === 'ru' && e.ru ? e.ru : e.x.d;
+export const meaning = (e: Entry): string => LANG !== 'en' && e.ru ? e.ru : e.x.d;
 /** a shorter one for buttons: only the first sense of a long definition */
 export function brief(e: Entry): string {
-  if (LANG === 'ru' && e.ru) return e.ru;
+  if (LANG !== 'en' && e.ru) return e.ru;
   const d = e.x.d;
   return d.length > 46 ? d.replace(/(?:;|, usually) .*$/, '') : d;
 }

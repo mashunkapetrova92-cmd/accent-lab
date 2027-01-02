@@ -51,7 +51,7 @@ export default function GlossCard({ story, tok, g, anchor, onClose, onMore }: { 
         {clip || tok.n.length === 1 ? <PlayButton clip={clip || null} label={tr('Play the word')} />
           : <button className={`play${ctx ? ' playing' : ''}`} aria-label={tr('Play the word')} onClick={inText}><Icon name={ctx ? 'pause' : 'play'} /></button>}
       </div>
-      <p className="gl-mean">{base && <span lang="en">{base}: </span>}{LANG === 'ru' && g.r ? g.r : g.d}</p>
+      <p className="gl-mean">{base && <span lang="en">{base}: </span>}{LANG !== 'en' && g.r ? g.r : g.d}</p>
       <p className="gl-ex" lang="en">{ex ? <>{ex[0]}<b>{ex[1]}</b>{ex[2]}</> : g.e}</p>
       <div className="gl-foot">
         <button className="gl-more" onClick={onMore}>{tr('Pronunciation')}<Icon name="next" size={14} /></button>

@@ -31,10 +31,11 @@
 #welcome *{box-sizing:border-box;margin:0}
 #welcome .w-page{min-height:100%;max-width:440px;margin:0 auto;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 16px) 24px calc(env(safe-area-inset-bottom,0px) + 28px)}
 #welcome .w-top{display:flex;justify-content:flex-end}
-#welcome .w-lang{display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(255,255,255,.14)}
+#welcome .w-lang{position:relative;display:inline-flex;align-items:center;min-height:48px;padding:0 14px 0 6px;cursor:pointer;border-radius:999px;background:rgba(255,255,255,.14)}
 #welcome .w-lang svg{width:18px;height:18px;margin:0 6px 0 8px;opacity:.85}
-#welcome .w-lang button{font:inherit;font-weight:650;font-size:15px;letter-spacing:.04em;color:#fff;background:none;border:0;min-width:48px;min-height:40px;border-radius:999px;cursor:pointer;opacity:.75}
-#welcome .w-lang button[aria-pressed="true"]{background:#fff;color:#1E2048;opacity:1}
+#welcome .w-lang select{font:inherit;font-weight:650;font-size:17px;color:#fff;background:none;border:0;min-height:48px;padding:0 26px 0 2px;margin-right:-24px;border-radius:999px;cursor:pointer;-webkit-appearance:none;appearance:none}
+#welcome .w-lang option{color:#1E2048}
+#welcome .w-lang .w-down{margin:0;pointer-events:none}
 #welcome .w-hero{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 0}
 #welcome .w-mark{font-family:"Bricolage Grotesque Variable","Source Sans 3 Variable",system-ui,sans-serif;font-weight:700;font-size:176px;line-height:.8;letter-spacing:-.04em;padding-bottom:18px;color:#FF8A3D}
 #welcome .w-bars{display:flex;align-items:center;gap:11px;height:52px;margin-top:22px}
@@ -63,11 +64,11 @@
     <div id="welcome">
       <main class="w-page">
         <div class="w-top">
-          <div class="w-lang" role="group" aria-label="Language">
+          <label class="w-lang" aria-label="Language">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/></svg>
-            <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
-            <button type="button" data-lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
-          </div>
+            <select id="w-lang"></select>
+            <svg class="w-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg>
+          </label>
         </div>
         <section class="w-hero">
           <div class="w-mark" aria-hidden="true">æ</div>
@@ -89,19 +90,23 @@
   if(/^#\/admin/.test(location.hash)){close();return}
   if(theme)theme.content="#1E2048";
   var T={
-    en:{tag:"American English, out loud.",register:"Registration",start:"Start",soon:"Registration opens soon."},
-    ru:{tag:"Американский английский вслух.",register:"Регистрация",start:"Старт",soon:"Регистрация скоро откроется."}
+    en:{name:"English",tag:"American English, out loud.",register:"Registration",start:"Start",soon:"Registration opens soon."},
+    es:{name:"Español",tag:"Inglés americano en voz alta.",register:"Registrarse",start:"Empezar",soon:"El registro se abrirá pronto."},
+    ru:{name:"Русский",tag:"Американский английский вслух.",register:"Регистрация",start:"Старт",soon:"Регистрация скоро откроется."}
   };
   var KEY="accentlab.lang",lang;
   try{lang=localStorage.getItem(KEY)}catch(e){}
-  if(!T[lang])lang=/^ru/i.test(navigator.language||"")?"ru":"en";
+  if(!T[lang])lang=(navigator.language||"").slice(0,2).toLowerCase();
+  if(!T[lang])lang="en";
+  var pick=document.getElementById("w-lang");
+  Object.keys(T).forEach(function(l){var o=document.createElement("option");o.value=l;o.lang=l;o.textContent=T[l].name;pick.appendChild(o)});
   function apply(l){
     lang=l;
     el.querySelectorAll("[data-i18n]").forEach(function(n){n.textContent=T[l][n.dataset.i18n]});
-    el.querySelectorAll("[data-lang]").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.lang===l))});
+    pick.value=l;el.lang=l;
     try{localStorage.setItem(KEY,l)}catch(e){}
   }
-  el.querySelectorAll("[data-lang]").forEach(function(b){b.addEventListener("click",function(){apply(b.dataset.lang)})});
+  pick.addEventListener("change",function(){apply(pick.value)});
   var toast=document.getElementById("w-toast"),timer;
   var api="%VITE_API_URL%",accounts=!!api&&api.indexOf("%")<0;
   function go(mode){

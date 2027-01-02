@@ -1,12 +1,10 @@
 // Phrasal verbs: shapes of data/phrasal/*.json and what the lessons and games share.
 import { loadPhrasalFile } from '../data/load';
 import { LEVELS, type Clip, type Level } from '../data/types';
-import { LANG } from '../i18n';
+import { localPairs, type Two } from './pairs';
 import { shuffle } from './text';
 import type { Entry } from './vocab';
 
-/** both interface languages: [English, Russian] */
-type Two = [string, string];
 /** f: how it is used ("turn sth off = turn off sth"); d: meaning; e: two examples with the verb in *stars*; o: [right, wrong] place of a pronoun */
 interface RawVerb { w: string; f: string; i: string; d: string; ru: string; e: string[]; o?: [string, string]; c?: Clip; ec?: Clip[] }
 interface RawUnit { id: string; t: Two; i: Two; h: Two; k: Two[][]; v: RawVerb[]; s: { t: Two; x: string; c?: Clip } }
@@ -15,27 +13,26 @@ export interface Verb extends RawVerb { key: string; entry: Entry }
 export interface Unit { id: string; level: Level; t: string; i: string; h: string; k: string[][]; v: Verb[]; s: { t: string; x: string; c?: Clip } }
 export interface UnitMeta { id: string; t: string; w: string[] }
 
-const L = LANG === 'ru' ? 1 : 0;
 const bare = (s: string) => s.replace(/\*/g, '');
 export const levelOfUnit = (id: string) => id.slice(0, 2).toUpperCase() as Level;
 const cache = new Map<Level, Promise<Unit[]>>();
 export function loadPhrasal(l: Level): Promise<Unit[]> {
   if (!cache.has(l)) {
-    const p = loadPhrasalFile<RawUnit[]>(l).then(us => us.map(u => ({
-      id: u.id, level: l, t: u.t[L], i: u.i[L], h: u.h[L], k: u.k.map(r => r.map(c => c[L])), s: { ...u.s, t: u.s.t[L] },
+    const p = Promise.all([loadPhrasalFile<RawUnit[]>(l), localPairs('phrasal')]).then(([us, t]) => us.map(u => ({
+      id: u.id, level: l, t: t.two(u.t), i: t.two(u.i), h: t.two(u.h), k: u.k.map(r => r.map(t.two)), s: { ...u.s, t: t.two(u.s.t) },
       v: u.v.map(v => {
         const m = v.e[0].split('*'), key = `${u.id}|${v.w}`;
         // one piece of the example can become a gap; "talked me into it" cannot
         const g = m.length === 3 ? m as [string, string, string] : undefined;
-        return { ...v, key, entry: { k: key, l, ru: v.ru, x: { w: v.w, p: 'v', i: v.i, d: v.d, e: bare(v.e[0]), c: v.c, g } } };
+        return { ...v, key, entry: { k: key, l, ru: t.verb(key, v.ru), x: { w: v.w, p: 'v', i: v.i, d: v.d, e: bare(v.e[0]), c: v.c, g } } };
       }),
     })));
     p.catch(() => cache.delete(l)); cache.set(l, p);
   }
   return cache.get(l)!;
 }
-export const loadPhrasalIndex = () => loadPhrasalFile<Record<Level, { id: string; t: Two; w: string[] }[]>>('index')
-  .then(d => Object.fromEntries(LEVELS.map(l => [l, d[l].map(u => ({ ...u, t: u.t[L] }))])) as Record<Level, UnitMeta[]>);
+export const loadPhrasalIndex = () => Promise.all([loadPhrasalFile<Record<Level, { id: string; t: Two; w: string[] }[]>>('index'), localPairs('phrasal')])
+  .then(([d, t]) => Object.fromEntries(LEVELS.map(l => [l, d[l].map(u => ({ ...u, t: t.two(u.t) }))])) as Record<Level, UnitMeta[]>);
 
 // ---------------------------------------------------------------- the small word: which one?
 const PARTS: string[][] = [

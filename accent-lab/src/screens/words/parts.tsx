@@ -15,9 +15,9 @@ export function Dots({ n }: { n: number }) {
 export function Sub({ e, level }: { e: Entry; level?: boolean }) {
   return <div className="vw-sub"><span className="ipa">{e.x.i}</span><span className="vw-pos">{tr(POS_NAME[e.x.p] || e.x.p)}</span>{level && <span className="pill">{e.l}</span>}</div>;
 }
-/** translation first in the Russian interface, with the English explanation under it */
+/** translation first in every interface but English, with the English explanation under it */
 export function Meaning({ e }: { e: Entry }) {
-  if (LANG !== 'ru' || !e.ru) return <p className="vw-def">{e.x.d}</p>;
+  if (LANG === 'en' || !e.ru) return <p className="vw-def">{e.x.d}</p>;
   return <><p className="vw-def ru">{e.ru}</p><p className="vw-def en" lang="en">{e.x.d}</p></>;
 }
 /** the word as it is shown after an answer */

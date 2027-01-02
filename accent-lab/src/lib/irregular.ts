@@ -1,12 +1,10 @@
 // Irregular verbs: shapes of data/irregular/*.json and what the lessons and games share.
 import { loadIrregularFile } from '../data/load';
 import { LEVELS, type Clip, type Level } from '../data/types';
-import { LANG } from '../i18n';
+import { localPairs, type Two } from './pairs';
 import { shuffle } from './text';
 import type { Entry } from './vocab';
 
-/** both interface languages: [English, Russian] */
-type Two = [string, string];
 /** w, p, pp: the three forms; x: other correct forms; i: their transcriptions; d: meaning; e: an example with the second and with the third form in *stars*; n: note */
 interface RawVerb { w: string; p: string; pp: string; x?: string[]; i: [string, string, string]; d: string; ru: string; e: [string, string]; n?: Two; c?: Clip; ec?: Clip[] }
 interface RawUnit { id: string; t: Two; i: Two; h: Two; k: Two[][]; v: RawVerb[]; s: { t: Two; x: string; a: string[]; c?: Clip } }
@@ -15,25 +13,25 @@ export interface Verb extends Omit<RawVerb, 'n'> { key: string; n?: string; mean
 export interface Unit { id: string; level: Level; t: string; i: string; h: string; k: string[][]; v: Verb[]; s: { t: string; x: string; a: string[]; c?: Clip } }
 export interface UnitMeta { id: string; t: string; w: string[] }
 
-const L = LANG === 'ru' ? 1 : 0;
 export const levelOfUnit = (id: string) => id.slice(0, 2).toUpperCase() as Level;
 const cache = new Map<Level, Promise<Unit[]>>();
 export function loadIrregular(l: Level): Promise<Unit[]> {
   if (!cache.has(l)) {
-    const p = loadIrregularFile<RawUnit[]>(l).then(us => us.map(u => ({
-      id: u.id, level: l, t: u.t[L], i: u.i[L], h: u.h[L], k: u.k.map(r => r.map(c => c[L])), s: { ...u.s, t: u.s.t[L] },
+    const p = Promise.all([loadIrregularFile<RawUnit[]>(l), localPairs('irregular')]).then(([us, t]) => us.map(u => ({
+      id: u.id, level: l, t: t.two(u.t), i: t.two(u.i), h: t.two(u.h), k: u.k.map(r => r.map(t.two)), s: { ...u.s, t: t.two(u.s.t) },
       v: u.v.map(v => {
         const key = `${u.id}|${v.w}`, x = { w: v.w, p: 'v', i: `/${v.i.join(' – ')}/`, e: v.e[0].replace(/\*/g, ''), c: v.c, g: v.e[0].split('*') as [string, string, string] };
         const f = `${v.p}, ${v.pp}`;
-        return { ...v, n: v.n?.[L], key, means: { k: key, l, ru: v.ru, x: { ...x, d: v.d } }, forms: { k: key, l, ru: f, x: { ...x, d: f } } };
+        const ru = t.verb(key, v.ru);
+        return { ...v, ru, n: v.n && t.two(v.n), key, means: { k: key, l, ru, x: { ...x, d: v.d } }, forms: { k: key, l, ru: f, x: { ...x, d: f } } };
       }),
     })));
     p.catch(() => cache.delete(l)); cache.set(l, p);
   }
   return cache.get(l)!;
 }
-export const loadIrregularIndex = () => loadIrregularFile<Record<Level, { id: string; t: Two; w: string[] }[]>>('index')
-  .then(d => Object.fromEntries(LEVELS.map(l => [l, d[l].map(u => ({ ...u, t: u.t[L] }))])) as Record<Level, UnitMeta[]>);
+export const loadIrregularIndex = () => Promise.all([loadIrregularFile<Record<Level, { id: string; t: Two; w: string[] }[]>>('index'), localPairs('irregular')])
+  .then(([d, t]) => Object.fromEntries(LEVELS.map(l => [l, d[l].map(u => ({ ...u, t: t.two(u.t) }))])) as Record<Level, UnitMeta[]>);
 
 // ---------------------------------------------------------------- wrong forms
 export type Which = 'p' | 'pp';

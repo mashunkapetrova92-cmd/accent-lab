@@ -5,15 +5,19 @@ const DATA = 'data-' + VERSION;
 const MEDIA = 'media-v2';
 const RUNTIME = 'runtime-v1';
 const PRECACHE = __PRECACHE__;
+/** files of each interface language; only the one in use is saved. Its name is kept in the LANG cache between versions */
+const LANGS = __LANGS__;
+const LANG = 'lang-v1', langKey = () => new URL('./__lang', self.registration.scope).href;
+const savedLang = async () => { const r = await (await caches.open(LANG)).match(langKey()); return r ? r.text() : ''; };
 
 self.addEventListener('install', e => {
   // straight from the server, not the browser's HTTP cache, which may still hold the previous version for a few minutes
-  e.waitUntil(caches.open(SHELL).then(c => c.addAll(PRECACHE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  e.waitUntil(Promise.all([caches.open(SHELL), savedLang()]).then(([c, l]) => c.addAll([...PRECACHE, ...(LANGS[l] || [])].map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    const keep = new Set([SHELL, DATA, MEDIA, RUNTIME, 'transformers-cache']);
+    const keep = new Set([SHELL, DATA, MEDIA, RUNTIME, LANG, 'transformers-cache']);
     const keys = await caches.keys();
     // older data caches are dropped: they could reference recordings that no longer exist
     await Promise.all(keys.filter(k => !keep.has(k)).map(k => caches.delete(k)));
@@ -83,6 +87,14 @@ self.addEventListener('fetch', e => {
 });
 
 self.addEventListener('message', e => {
+  if (e.data?.type === 'lang') {
+    e.waitUntil((async () => {
+      await (await caches.open(LANG)).put(langKey(), new Response(e.data.lang));
+      const c = await caches.open(SHELL);
+      for (const u of LANGS[e.data.lang] || []) if (!(await c.match(u))) { const r = await fetch(new Request(u, { cache: 'reload' })).catch(() => null); if (r?.ok) await c.put(u, r); }
+    })());
+    return;
+  }
   if (e.data?.type !== 'cache-all') return;
   const urls = e.data.urls; const client = e.source;
   (async () => {

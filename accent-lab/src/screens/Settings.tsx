@@ -11,7 +11,7 @@ import { LEVELS, type Level } from '../data/types';
 import { back } from '../router';
 import { LevelButton } from './course';
 import { ACCOUNTS_ON, deleteAccount, errorText, fmtDate, removeDevice, signOut, useAccount } from '../lib/account';
-import { LANG, setLang, tr, trx } from '../i18n';
+import { LANG, LANGS, setLang, tr, trx, type Lang } from '../i18n';
 
 type Files = { files: [string, number][]; levels?: Record<string, string[]> };
 type Dl = { done: number; total: number; bytes: number; err?: string; group?: string };
@@ -72,11 +72,11 @@ export default function Settings() {
     <div className="screen">
       <div className="topbar"><button className="icon-btn" onClick={() => back('/home')} aria-label={tr('Back')}><Icon name="back" /></button><div className="title-sm">{tr('Settings')}</div></div>
 
-      <h2 className="section-title" style={{ marginTop: 6 }}>{LANG === 'ru' ? 'Язык' : 'Language'}</h2>
+      <h2 className="section-title" style={{ marginTop: 6 }}>{tr('[settings]Language')}</h2>
       <div className="card stack">
-        <div className="seg" role="group" aria-label={LANG === 'ru' ? 'Язык' : 'Language'}>
-          <button aria-pressed={LANG === 'en'} onClick={() => setLang('en')} lang="en">English</button>
-          <button aria-pressed={LANG === 'ru'} onClick={() => setLang('ru')} lang="ru">Русский</button>
+        <div className="lang-pick">
+          <select value={LANG} onChange={e => setLang(e.target.value as Lang)} aria-label={tr('[settings]Language')}>{LANGS.map(l => <option key={l.id} value={l.id} lang={l.id}>{l.name}</option>)}</select>
+          <Icon name="next" />
         </div>
         <p className="small muted">{tr('Menus and explanations change language. Texts, examples and exercises stay in English.')}</p>
       </div>
