@@ -332,7 +332,7 @@ export const dayKey = today;
 /** days in a row with at least a minute of study */
 export function dayStreak(act: Record<string, number>): number {
   let n = 0; const d = new Date();
-  if (!act[today()]) d.setDate(d.getDate() - 1);
+  if ((act[today()] || 0) < 60) d.setDate(d.getDate() - 1);
   for (;;) {
     const k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     if ((act[k] || 0) >= 60) { n++; d.setDate(d.getDate() - 1); } else break;

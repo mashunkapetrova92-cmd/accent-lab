@@ -68,7 +68,7 @@ f Young {despite>though} she is, she runs the whole company. :: adjective + thou
 f This book {have I>I have} read three times, but that one I've never opened. :: No inversion after a fronted object.
 f {However he may try as>Try as he may}, he can't whistle. :: Try as he may.
 o Gone are the days of free parking. :: Participle first.
-o Talented as she is she still gets nervous. :: adjective + as + clause.
+o Talented as she is she still gets nervous. = She still gets nervous talented as she is. :: adjective + as + clause.
 d The toast. You're the best man at a wedding. You've had one glass too many.
 - Your turn! Say something! | *Strange as it may seem, I introduced them. | Strangely as it may seem, I introduced them. | Strange despite it may seem, I introduced them. :: adjective + as + clause.
 - How did it go? | *I said he'd fall in love, and fall he did. | I said he'd fall in love, and fall did he it. | I said he'd fall in love, and he fell did. :: Verb first + subject + did.
@@ -110,7 +110,7 @@ f {Without your help is>Without your help}, we would never have finished. :: Wit
 f If you {will to>will} take a seat, the doctor won't be long. :: Polite "will" + base verb.
 f She must have left. {If not>Otherwise}, the lights would be on. :: Unreal opposite of a fact: otherwise.
 o Few if any of the guests noticed the mistake. :: few, if any.
-o But for the seat belt he would have died. :: but for = if it hadn't been for.
+o But for the seat belt he would have died. = He would have died but for the seat belt. :: but for = if it hadn't been for.
 d The movie pitch. You're selling an idea to a producer who has thirty seconds.
 - Go. | *Imagine you woke up as a pigeon. | Imagine you would woke up as a pigeon. | Imagine if you had wake up as a pigeon. :: Imagine + past form.
 - A pigeon. Why would I watch that? | *Given a chance, everyone would love to fly. | Giving a chance, everyone would love to fly. | Given to a chance, everyone would love to fly. :: = If they were given a chance.
@@ -152,7 +152,7 @@ f She couldn't walk, {let alone to run>let alone run}. :: Same form: walk ... ru
 f Come {whatever>what} may, we'll stay together. :: Fixed phrase.
 f {Far it be>Far be it} from me to interfere. :: Fixed order.
 o Suffice it to say that we never went back. :: suffice it to say.
-o I would not lend him my umbrella let alone my car. :: Negative + let alone.
+o I would not lend him my umbrella let alone my car. = I would not lend him my car let alone my umbrella. :: Negative + let alone.
 d The family lawyer. Your eccentric uncle has left everything to his parrot.
 - The parrot inherits the house. | *Be that as it may, we'd like to read the will. | Be it that as may, we'd like to read the will. | That be as it may is, we'd like to read the will. :: Fixed phrase.
 - Your uncle was quite clear. | *He couldn't find his glasses, let alone write a will! | He couldn't find his glasses, let alone to writing a will! | He could find his glasses, let alone write a will! :: Negative + let alone.
@@ -234,8 +234,8 @@ t For all I ___ (know), he could be a spy. = know :: Fixed: for all I know = I r
 f No matter {how you say>what you say}, I won't change my mind. :: You say *what*.
 f {Regardless the>Regardless of the} weather, the game will go on. :: regardless of.
 f However {hardly>hard} he works, he's always broke. :: hard = with effort.
-o However late it is you can always call me. :: However + adjective + clause.
-o No matter where we eat he orders pancakes. :: no matter where.
+o However late it is you can always call me. = You can always call me however late it is. :: However + adjective + clause.
+o No matter where we eat he orders pancakes. = He orders pancakes no matter where we eat. :: no matter where.
 d Defending a terrible idea. You want to open a restaurant for dogs. The bank isn't sure.
 - Dogs don't have money. | *Granted, but their owners do. | Granting, but their owners do. | Grant it, but their owners do. :: Granted = I admit that.
 - It's very risky. | *Whatever the risk, I believe in it. | However the risk, I believe in it. | No matter the what risk, I believe in it. :: Whatever + noun.
@@ -315,7 +315,7 @@ t The hotel wasn't cheap. Nor, for that matter, ___ (be) the food. = was :: nor 
 f Although {he exhausted>exhausted}, he kept smiling. :: although + adjective, or a full clause.
 f I don't know where {he's>he is}. :: No contraction at the end.
 f The plan, {as it originally proposed>as originally proposed}, was too expensive. :: as + participle.
-o Although expensive the course was worth it. :: although (it was) expensive.
+o Although expensive the course was worth it. = The course was worth it although expensive. = The course although expensive was worth it. :: although (it was) expensive.
 o He ordered soup and I a salad. = I ordered soup and he a salad. :: Gapping: the repeated verb is left out.
 d Text messages. You're running late. Your thumbs are fast, and your grammar is short.
 - Where are you?? | *On my way. Seen my text? | On my way. Seeing my text? | On my way. Saw my text have? :: (Have you) seen.
@@ -400,8 +400,8 @@ t ___ (able / opposite) to pay the rent, they moved out. = Unable :: Adjective c
 f {It being no buses>There being no buses}, we had to walk. :: There being = because there were.
 f He stood at the door, his hat {was in>in} his hand. :: No finite verb.
 f Although {being a not>not a} professional, he plays beautifully. :: although + noun phrase.
-o Her voice trembling she read the letter aloud. :: noun + -ing.
-o Too tired to argue I agreed to everything. :: Adjective clause.
+o Her voice trembling she read the letter aloud. = She read the letter aloud her voice trembling. = Her voice trembling she read aloud the letter. :: noun + -ing.
+o Too tired to argue I agreed to everything. = I agreed to everything too tired to argue. :: Adjective clause.
 d The nature documentary. You're recording the narration. The star is a penguin named Greg.
 - And... action! | *Winter approaching, the penguins gather. | Winter is approaching, the penguins gather. | Winter approaches it, the penguins gather. :: noun + -ing.
 - Lovely. Introduce Greg. | *A born leader, Greg walks into a rock. | Is a born leader, Greg walks into a rock. | Being of a leader born is, Greg walks into a rock. :: Noun phrase first.
@@ -442,7 +442,7 @@ t She got the neighbors ___ (turn) down the music. = to turn :: get somebody to.
 f I'll have the driver {to pick>pick} you up at six. :: have somebody + base verb.
 f Can you get the printer {work>working}? :: get something working.
 f She {made>got} him to confess. :: "make" takes no "to" here.
-o We had the whole street dancing by midnight. :: have somebody + -ing.
+o We had the whole street dancing by midnight. = By midnight we had the whole street dancing. :: have somebody + -ing.
 o This kitchen could do with a good clean. :: could do with = need.
 d The movie star's assistant. It's your first day. She wants everything, now.
 - My coffee is cold. | *I'll have someone bring you a new one. | I'll have someone to bring you a new one. | I'll have someone brought you a new one. :: have somebody + base verb.
@@ -520,7 +520,7 @@ Comparing *two descriptions of one thing*, use *more*, even with short adjective
 ? I read the instructions, but I was ___ the wiser. | *none | no | nothing :: none the wiser = I still didn't understand.
 %
 c- The interview was ___ but relaxing. He shouted at me for an hour. | *anything | nothing | everything :: anything but = not at all.
-c- By midnight, the streets were ___ but deserted. | *all | anything | none :: all but = almost.
+c- By midnight, the streets were ___ but deserted. We met only one taxi. | *all | anything | none :: all but = almost.
 c He's no more a doctor ___ I am. | *than | as | that :: Neither of us is a doctor.
 c She's more shy ___ unfriendly. | *than | as | but :: more A than B: one person, two descriptions.
 t This apartment is no ___ (big) than my old closet. = bigger :: no + comparative + than.
@@ -529,8 +529,8 @@ t I was ill for a week, but I'm ___ the worse for it now. (not at all) = none ::
 f He's {cleverer than wise>more clever than wise}. :: Two descriptions: more A than B.
 f It was nothing short {than>of} a disaster. :: nothing short of.
 f He's {not so much rude than>not so much rude as} shy. :: not so much A as B.
-o He is not so much a friend as a colleague. :: not so much A as B.
-o If anything the sequel was even worse. :: If anything = in fact, the opposite of better.
+o He is not so much a friend as a colleague. = He is not so much a colleague as a friend. :: not so much A as B.
+o If anything the sequel was even worse. = The sequel was if anything even worse. = The sequel was even worse if anything. :: If anything = in fact, the opposite of better.
 d The restaurant critics. You and a rival are judging a cooking contest.
 - What did you think of the soup? | *It was not so much soup as warm water. | It was not so much soup than warm water. | It was not so soup much as warm water. :: not so much A as B.
 - And the steak? | *Anything but tender. | Nothing but not tender. | All but tender a lot, dry. :: anything but = not at all.
@@ -574,7 +574,7 @@ t All workers must dress in accordance ___ the rules. = with :: in accordance wi
 f He got the job by virtue {from>of} his experience. :: by virtue of.
 f The suspect was released pending {of further>further} investigation. :: pending + noun, no "of".
 f In {the terms of>terms of} quality, it's the best. :: in terms of.
-o He retired early on account of his health. :: on account of = because of.
+o He retired early on account of his health. = On account of his health he retired early. :: on account of = because of.
 o Success came at the expense of his family life. :: at the expense of = harming.
 d The insurance claim. A cow fell on your car. The insurance company needs a formal statement.
 - What's the reason for your claim? | *The car was damaged owing to a falling cow. | The car was damaged owing a falling cow. | The car was damaged owe to a falling cow. :: owing to + noun.

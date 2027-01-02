@@ -16,8 +16,11 @@ const langs = {};
 for (const p of shell.filter(langOf).sort()) (langs[langOf(p)] ||= []).push('./' + p);
 const common = shell.filter(p => !langOf(p));
 const hash = createHash('sha1');
-for (const f of shell.sort()) hash.update(f + statSync(join(dist, f)).size);
+// by content: a corrected letter must reach the learners too
+for (const f of shell.sort()) hash.update(f).update(readFileSync(join(dist, f)));
+const texts = createHash('sha1');
+for (const p of walk(join(dist, 'data/stories')).sort()) texts.update(relative(dist, p)).update(readFileSync(p));
 hash.update(readFileSync(join(dist, 'data/files.json')));
 const tpl = readFileSync(new URL('./sw-template.js', import.meta.url), 'utf8');
-writeFileSync(join(dist, 'sw.js'), tpl.replace('__VERSION__', hash.digest('hex').slice(0, 10)).replace('__PRECACHE__', JSON.stringify(common.map(f => './' + f))).replace('__LANGS__', JSON.stringify(langs)));
+writeFileSync(join(dist, 'sw.js'), tpl.replace('__VERSION__', hash.digest('hex').slice(0, 10)).replace('__PRECACHE__', JSON.stringify(common.map(f => './' + f))).replace('__LANGS__', JSON.stringify(langs)).replace('__TEXTS__', texts.digest('hex').slice(0, 10)));
 console.log('sw.js precache', common.length, 'files;', Object.entries(langs).map(([l, f]) => `${l} ${f.length}`).join(', '));

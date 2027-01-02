@@ -24,6 +24,7 @@ export function useRecorder() {
   const stopping = useRef(false);
   const stopAsked = useRef(false);
   const alive = useRef(true);
+  const turn = useRef(0); // grows with every new or dropped recording: a late answer to an old one is thrown away
 
   const fail = (e: unknown) => {
     const code = (e as { code?: string }).code || '';
@@ -35,16 +36,17 @@ export function useRecorder() {
     if (!session.current) { stopAsked.current = true; return; }
     if (stopping.current) return;
     stopping.current = true;
+    const my = turn.current;
     setState('analyzing'); setLevel(0);
     try {
       const r = await session.current.stop();
-      if (!alive.current) return;
+      if (!alive.current || my !== turn.current) return;
       if (r.checked !== false) learnFrom(r);
       (window as unknown as { __lastResult?: Assessment }).__lastResult = r; // read by the automated tests
       setResult(r); setState('done');
     } catch (e) {
-      if (alive.current) fail(e);
-    } finally { session.current = null; stopping.current = false; }
+      if (alive.current && my === turn.current) fail(e);
+    } finally { if (my === turn.current) { session.current = null; stopping.current = false; } }
   }, []);
 
   const start = useCallback(async (reference: string, refKeys: string[], mode: Mode, word?: { alt?: string[]; check?: 'p' | 'o' | 'n'; ref?: number; phones?: string[] }) => {
@@ -53,25 +55,28 @@ export function useRecorder() {
     if (!can.ok) { setError(can.reason!); setErrorCode('unsupported'); setState('error'); return; }
     setResult(null); setError(''); setErrorCode(''); setPartial(''); setState('starting');
     stopAsked.current = false;
+    const my = ++turn.current; stopping.current = false;
     const engine = pickEngine(mode);
     setEngineId(engine.id);
     try {
-      session.current = await engine.start({
+      const s = await engine.start({
         reference, refKeys, mode, alternatives: word?.alt, check: mode === 'word' ? word?.check : undefined, ref: word?.ref, phones: word?.phones,
         onPartial: t => setPartial(t),
         onLevel: v => setLevel(v),
-        onEnded: () => { stop(); },
+        onEnded: () => { if (my === turn.current) stop(); },
       });
-      if (!alive.current) { session.current.cancel(); return; }
+      if (!alive.current || my !== turn.current) { s.cancel(); return; }
+      session.current = s;
       setState('listening');
       if (stopAsked.current) stop();
     } catch (e) {
+      if (my !== turn.current) return;
       session.current = null;
       if (alive.current) fail(e);
     }
   }, [stop]);
 
-  const reset = useCallback(() => { session.current?.cancel(); session.current = null; setState('idle'); setResult(null); setError(''); setPartial(''); }, []);
+  const reset = useCallback(() => { turn.current++; stopping.current = false; session.current?.cancel(); session.current = null; setState('idle'); setResult(null); setError(''); setPartial(''); }, []);
   useEffect(() => { alive.current = true; return () => { alive.current = false; session.current?.cancel(); }; }, []);
   return { state, level, partial, result, error, errorCode, engineId, start, stop, reset };
 }

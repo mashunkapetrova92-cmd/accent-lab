@@ -32,7 +32,7 @@ t Be quiet for a second. I ___ (try) to hear the announcement. = am trying ; 'm 
 f I {am drinking>drink} two cups of coffee every morning. :: A daily habit needs the simple form.
 f She {don't>doesn't} live here anymore. :: He, she, it → doesn't.
 f Look! It {snows>is snowing}! :: "Look!" points at something happening now.
-o We are looking for a new apartment at the moment. :: are + -ing for a temporary situation.
+o We are looking for a new apartment at the moment. = At the moment we are looking for a new apartment. :: are + -ing for a temporary situation.
 o How often does your brother call you? :: Question word + does + subject + base verb.
 d New in the office. It's Monday. A colleague stops at your desk.
 - So, what do you do here? | *I design the company's websites. | I'm designing the company's websites every day. | I designing websites. :: A job is a permanent fact.
@@ -116,8 +116,8 @@ t I ___ (not / see) the stop sign, officer. = didn't see ; did not see :: Past s
 f She {was knowing>knew} the truth all along. :: "Know" is a state verb: no -ing.
 f I didn't {heard>hear} you come in. :: did + base verb.
 f While I {waited>was waiting} for the train, it suddenly started to rain. :: "While" + action in progress.
-o What were you doing when the police arrived? :: Continuous for the background, simple for the event.
-o He fell asleep while he was watching the game. :: Event + background.
+o What were you doing when the police arrived? = When the police arrived what were you doing? :: Continuous for the background, simple for the event.
+o He fell asleep while he was watching the game. = While he was watching the game he fell asleep. :: Event + background.
 d The missing cake. Someone ate your boss's birthday cake. Now she's asking questions.
 - Where were you at three o'clock? | *I was sitting at my desk. | I sat down at my desk since morning. | I am sitting at my desk. :: In progress at three o'clock.
 - Did you see anyone near the fridge? | *Yes, Mark was standing there with a fork. | Yes, Mark stands there with a fork. | Yes, Mark were standing there with a fork. :: Mark → was.
@@ -197,7 +197,7 @@ f I {have started>started} this job in May. :: "In May" is a finished time.
 f How long {did you know>have you known} your best friend? :: You're still friends: up to now.
 f Shakespeare {has written>wrote} "Hamlet". :: That time is over.
 s Past simple: yesterday; two hours ago; in 2018; last summer; when I was ten || Present perfect: so far; since Monday; up to now; lately
-o I have lived in five different countries so far. :: "So far" = up to now.
+o I have lived in five different countries so far. = So far I have lived in five different countries. = I have so far lived in five different countries. :: "So far" = up to now.
 d Job interview. You really want this job.
 - I see you've worked in sales. | *Yes, I worked for a travel agency from 2018 to 2021. | Yes, I've worked for a travel agency from 2018 to 2021. | Yes, I work for a travel agency from 2018 to 2021. :: The period has ended.
 - And what do you do now? | *I run a small online store. I've had it for two years. | I run a small online store. I had it for two years. | I run a small online store. I have it for two years. :: Still true now: have had.
@@ -237,7 +237,7 @@ f I {am waiting>have been waiting} here since noon. :: "Since" needs the present
 f She's been a doctor {since>for} twelve years. :: Twelve years is a period.
 f How long {do you have>have you had} this phone? :: Up to now: have had.
 s for: ten years; a long time; five minutes; ages; two weeks || since: Monday; 2019; lunchtime; we met; last June
-o They have been arguing since breakfast. :: have been + -ing + since.
+o They have been arguing since breakfast. = Since breakfast they have been arguing. :: have been + -ing + since.
 d At the doctor's. You don't feel great.
 - How long have you had this headache? | *I've had it since Tuesday. | I have it since Tuesday. | I've had it for Tuesday. :: Starting point: since.
 - Have you been sleeping well? | *Not really. I've been working late for weeks. | Not really. I work late since weeks. | Not really. I've been work late for weeks. :: have been + -ing, for + period.
@@ -274,7 +274,7 @@ f When we arrived, the movie {has>had} already started. :: Two past events: past
 f He was angry because I {have>had} lost his umbrella. :: Before he was angry.
 f I had never {saw>seen} so much snow before that winter. :: see → saw → seen.
 o They realized that they had taken the wrong road. :: had + participle for the earlier event.
-o The bank had closed by the time I got there. :: First it closed, then I got there.
+o The bank had closed by the time I got there. = By the time I got there the bank had closed. :: First it closed, then I got there.
 d The worst trip ever. A friend wants to know why you came home a day early.
 - What went wrong at the airport? | *I got there and realized I had left my passport at home. | I got there and realized I have left my passport at home. | I got there and realize I had left my passport at home. :: Leaving it came first.
 - Oh no! Did you catch the next flight? | *Yes, but my friends had already checked in without me. | Yes, but my friends have already checked in without me. | Yes, but my friends had already check in without me. :: Before you arrived.
@@ -348,7 +348,7 @@ t What time ___ (we / meet) the clients tomorrow? It's in your calendar. = are w
 f I think it {is raining>will rain} next week. :: A prediction: will.
 f He'll {to call>call} you tonight. :: will + base verb, no "to".
 f We {going to>are going to} sell the car. :: Don't forget the verb be.
-o I am going to start running next month. :: be + going to + base verb.
+o I am going to start running next month. = Next month I am going to start running. :: be + going to + base verb.
 o Will you marry me or not? :: will + subject + base verb.
 d Planning the weekend. Your friend calls. You already have some plans.
 - Are you free on Saturday? | *No, I'm moving to my new apartment. | No, I move to my new apartment. | No, I'll moving to my new apartment. :: It's arranged.
@@ -385,8 +385,8 @@ t She'll call you as soon as she ___ (land). = lands ; has landed ; 's landed ::
 f If you {will see>see} Dan, say hi. :: No will after "if".
 f I'll wait until you {will be>are} ready. :: Present after "until".
 f When I {will retire>retire}, I'm going to travel. :: No will after "when".
-o I will give you the money when I get paid. :: Will in one half, present in the other.
-o Call me as soon as you find your keys. :: Present after "as soon as".
+o I will give you the money when I get paid. = When I get paid I will give you the money. :: Will in one half, present in the other.
+o Call me as soon as you find your keys. = As soon as you find your keys call me. :: Present after "as soon as".
 d The nervous traveler. Your mother is flying alone for the first time.
 - What do I do first? | *When you get to the airport, look for the check-in desk. | When you will get to the airport, look for the check-in desk. | When you got to the airport, look for the check-in desk. :: Present after "when".
 - And if my bag is too heavy? | *If it's too heavy, you'll pay extra. | If it will be too heavy, you'll pay extra. | When it's too heavy, you pay yesterday. :: If + present, will.
@@ -425,7 +425,7 @@ f He can {to play>play} the drums. :: can + base verb.
 f I {didn't can>couldn't} hear the speaker from the back row. :: The past of can't is couldn't.
 f The burglar {was able>was able to} climb through the window. :: Don't lose "to".
 o We managed to fix the car by ourselves. :: managed to + base verb.
-o You will be able to see the whole city from up there. :: will be able to.
+o You will be able to see the whole city from up there. = From up there you will be able to see the whole city. :: will be able to.
 d Locked out. It's midnight, and you're standing outside your building.
 - Hello, FastKeys. What's the problem? | *I can't get into my apartment. | I don't can get into my apartment. | I can't to get into my apartment. :: can't + base verb.
 - Have you tried your neighbors? | *Yes, but I haven't been able to wake anyone up. | Yes, but I haven't could wake anyone up. | Yes, but I haven't can wake anyone up. :: have been able to.
@@ -463,7 +463,7 @@ t She ___ (not / have to) work tomorrow. It's a holiday. = doesn't have to ; doe
 f You don't have {pay>to pay} now. You can pay later. :: have to + verb.
 f I {must to>must} finish this report today. :: must + base verb.
 f He {don't have to>doesn't have to} shave for work. :: He → doesn't.
-o You will have to show your passport at the border. :: will have to.
+o You will have to show your passport at the border. = At the border you will have to show your passport. :: will have to.
 o Did you have to wait very long? :: Past question with did.
 d Airport security. You're in a hurry. The officer isn't.
 - Please take off your belt. | *Do I have to take off my shoes too? | Have I to take off my shoes too? | Must I to take off my shoes too? :: Do I have to...?
@@ -539,7 +539,7 @@ t He isn't answering. He might ___ (drive) right now. = be driving :: In progres
 f It might {to be>be} a good idea to call first. :: No "to" after might.
 f They {maybe>may be} on vacation. :: A verb is needed here.
 f The plan {mights>might} work. :: No -s on modals.
-o There might be some milk in the fridge. :: there might be.
+o There might be some milk in the fridge. = In the fridge there might be some milk. :: there might be.
 o We may not have enough time for dessert. :: may not + base verb.
 d A strange noise. It's 2 a.m. You and your roommate hear something.
 - What was that? | *It might be the wind. | It might the wind. | It maybe the wind. :: might + be.
@@ -577,8 +577,8 @@ t Water ___ (freeze) if the temperature drops below zero Celsius. = freezes :: A
 f If you {will press>press} this button, the machine stops. :: Present in both parts.
 f I'll be surprised if he {will remember>remembers} my birthday. :: Present after "if".
 f If she {don't>doesn't} answer, leave a message. :: She → doesn't.
-o If you help me now, I will cook dinner tonight. :: if + present, will.
-o You can stay with us if the hotel is full. :: "Can" in the main part.
+o If you help me now, I will cook dinner tonight. = I will cook dinner tonight if you help me now. = Tonight I will cook dinner if you help me now. = If you help me now tonight I will cook dinner. = If you help me tonight I will cook dinner now. = I will cook dinner now if you help me tonight. :: if + present, will.
+o You can stay with us if the hotel is full. = If the hotel is full you can stay with us. :: "Can" in the main part.
 d Negotiating with a teenager. Your son wants to go to a concert.
 - Can I go? Please! | *If you clean your room, I'll think about it. | If you will clean your room, I'll think about it. | If you clean your room, I thought about it. :: if + present, will.
 - And if I clean the whole house? | *If you do that, I'll buy the ticket myself. | If you'll do that, I'll buy the ticket myself. | If you do that, I buying the ticket myself. :: if + present, will.
@@ -614,8 +614,8 @@ t Where would you go if you ___ (can) go anywhere? = could :: can → could.
 f If I {would be>were} rich, I'd buy an island. :: No would after "if".
 f If she {has>had} time, she would help us. :: would → past form after "if".
 f I'd {to call>call} him if I had his number. :: would + base verb.
-o If I were you, I would talk to a lawyer. :: Advice.
-o Life would be boring if everyone agreed. :: would + if + past.
+o If I were you, I would talk to a lawyer. = I would talk to a lawyer if I were you. :: Advice.
+o Life would be boring if everyone agreed. = If everyone agreed life would be boring. :: would + if + past.
 d Coffee break questions. Your colleague loves "what if" games.
 - What would you do if you won the lottery? | *I'd quit tomorrow. | I'll quit tomorrow. | I quitted tomorrow. :: Imaginary result: would.
 - Really? You wouldn't miss us? | *If I had a private island, I wouldn't miss anyone. | If I would have a private island, I wouldn't miss anyone. | If I have a private island, I wouldn't miss anyone. :: if + past.
@@ -654,7 +654,7 @@ t The bridge ___ (not / build) until 1932. = wasn't built ; was not built :: Pas
 f We {didn't invited>weren't invited} to the wedding. :: be + not + participle.
 f My wallet was {stole>stolen} on the subway. :: steal → stole → stolen.
 f The show {was appeared>appeared} on TV in the 90s. :: "Appear" has no passive.
-o The meeting was canceled because of the snow. :: was + participle.
+o The meeting was canceled because of the snow. = Because of the snow the meeting was canceled. :: was + participle.
 o Where are these shoes made? :: Question: be before the subject.
 d The hotel complaint. Nothing is right in your room.
 - Good evening. How can I help? | *My room wasn't cleaned today. | My room didn't cleaned today. | My room isn't clean by today. :: Past passive, negative.
@@ -695,7 +695,7 @@ f She {said>told} me that she was sick. :: tell + person.
 f He told {to me>me} that he had a problem. :: tell someone, no "to".
 f They said they {will>would} call back, but they never did. :: will → would.
 o She told me that she had never been abroad. :: have been → had been.
-o He said he would pay me back on Friday. :: will → would.
+o He said he would pay me back on Friday. = He said on Friday he would pay me back. = On Friday he said he would pay me back. :: will → would.
 d Office gossip. You were in the meeting. Your colleague wasn't.
 - So, what did the boss say? | *She said we were working too slowly. | She said us we were working too slowly. | She told we were working too slowly. :: said, no person.
 - Oh no. About the bonus? | *She told us we would get it in December. | She told us we will got it in December. | She said us we would get it in December. :: tell + person; will → would.
@@ -938,7 +938,7 @@ f We need to buy some new {furnitures>furniture}. :: Uncountable.
 f There {are>is} too much traffic downtown. :: Traffic is uncountable.
 f I have {a few>a little} money left, so lunch is on me. :: Money is uncountable.
 s Countable: suggestion; job; suitcase; coin; fact || Uncountable: advice; work; luggage; money; information
-o There isn't much milk left in the fridge. :: Uncountable: not much.
+o There isn't much milk left in the fridge. = In the fridge there isn't much milk left. :: Uncountable: not much.
 o Only a few people know about this place. :: Countable: a few.
 d Dinner in an empty kitchen. Guests arrive in an hour. You're on the phone with your partner.
 - How much food do we have? | *Not much. There are a few eggs. | Not many. There are a few eggs. | Not much. There are a little eggs. :: food → much; eggs → a few.
@@ -1062,7 +1062,7 @@ f He worked very {hardly>hard} and finished early. :: hard = with a lot of effor
 f The kids were {exciting>excited} about the trip. :: Feeling: -ed.
 f She speaks perfect French, but she writes {terrible>terribly}. :: How she writes: adverb.
 o The end of the movie was really disappointing. :: Cause: -ing.
-o He quickly put the phone in his pocket. = He put the phone in his pocket quickly. = He put the phone quickly in his pocket. :: Adverb for the action.
+o He quickly put the phone in his pocket. = He put the phone in his pocket quickly. = He put the phone quickly in his pocket. = Quickly he put the phone in his pocket. :: Adverb for the action.
 d After the movie. You and a friend walk out of the theater. You hated it.
 - So? What did you think? | *I was so bored. | I was so boring. | I was so bore. :: Your feeling: -ed.
 - Really? The ending was amazing! | *It was too confusing for me. | It was too confused for me. | It was too confuse for me. :: Cause: -ing.
@@ -1100,7 +1100,7 @@ t This is the house ___ I was born. = where :: Place: where.
 f The keys that you lost {them>} are under the sofa. :: No extra "them".
 f The waiter {which>who} served us was very funny. :: People: who.
 f That's all {what>that} I know. :: After "all", use that or nothing.
-o The people we met on vacation were very friendly. :: Object: "who" is left out.
+o The people we met on vacation were very friendly. = The people we met were very friendly on vacation. :: Object: "who" is left out.
 o I have a cousin who works for a circus. :: Subject: who is necessary.
 d Finding someone at a party. You're looking for the host.
 - Who are you looking for? | *The woman who invited me. | The woman which invited me. | The woman who she invited me. :: People: who.
@@ -1140,7 +1140,7 @@ t We had ___ a good time that we forgot to call. = such :: such a + adjective + 
 f He isn't {enough experienced>experienced enough} for this job. :: adjective + enough.
 f It's {too much>too} expensive for us. :: too + adjective.
 f It was {so>such} terrible weather that we stayed in. :: weather is a noun: such.
-o I was too tired to cook last night. :: too + adjective + to.
+o I was too tired to cook last night. = Last night I was too tired to cook. :: too + adjective + to.
 o She has such a nice voice. :: such a + adjective + noun.
 d At the tailor's. You're trying on a suit for your friend's wedding.
 - How does it feel? | *The jacket is too tight. | The jacket is too much tight. | The jacket is tight too. :: too + adjective.
@@ -1178,8 +1178,8 @@ t Despite ___ (feel) sick, he went to work. = feeling :: despite + -ing.
 f We stayed home {because of>because} it was snowing. :: because + subject + verb.
 f Despite {of the rain>the rain}, we had fun. :: despite without "of".
 f Even though I was tired, {but I>I} finished the report. :: One linker is enough.
-o Although the restaurant was full, we got a table. :: although + subject + verb.
-o He lost his job because of one stupid email. :: because of + noun.
+o Although the restaurant was full, we got a table. = We got a table although the restaurant was full. :: although + subject + verb.
+o He lost his job because of one stupid email. = Because of one stupid email he lost his job. :: because of + noun.
 d The bad hotel review. Your friend wants to know if she should book it.
 - You gave it five stars? But you complained every day! | *I loved it, although the room was tiny. | I loved it, despite the room was tiny. | I loved it, because the room was tiny although. :: although + subject + verb.
 - Was it quiet? | *We didn't sleep because of the nightclub downstairs. | We didn't sleep because the nightclub downstairs. | We didn't sleep so the nightclub downstairs. :: because of + noun.
@@ -1220,8 +1220,8 @@ f We arrived {to>at} the airport too early. :: arrive at a place.
 f I'll see you {in>at} the party. :: Events: at.
 f He goes to the gym {on every>every} Tuesday. :: No preposition before "every".
 s at: midnight; the bus stop; lunchtime; home || on: Monday; the wall; my birthday; the plane || in: July; bed; the morning; 2010
-o The meeting starts at nine on Monday morning. = The meeting starts on Monday morning at nine. :: at + time, on + day.
-o I have to pay the rent by the end of the month. :: by = not later than.
+o The meeting starts at nine on Monday morning. = The meeting starts on Monday morning at nine. = On Monday morning the meeting starts at nine. :: at + time, on + day.
+o I have to pay the rent by the end of the month. = By the end of the month I have to pay the rent. :: by = not later than.
 d Meeting a friend in a big city. Your battery is at two percent.
 - Where are you? | *I'm at the bus stop. | I'm in the bus stop. | I'm on the bus stop. :: A point: at.
 - Which one? What can you see? | *There's a big clock on the wall across the street. | There's a big clock in the wall across the street. | There's a big clock at the wall across the street. :: Surface: on.

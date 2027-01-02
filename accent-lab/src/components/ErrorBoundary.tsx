@@ -1,4 +1,5 @@
 import { Component, type ReactNode } from 'react';
+import { back } from '../router';
 import { tr, trx } from '../i18n';
 
 export default class ErrorBoundary extends Component<{ children: ReactNode; resetKey: string }, { error: Error | null }> {
@@ -10,7 +11,7 @@ export default class ErrorBoundary extends Component<{ children: ReactNode; rese
     return (
       <div className="screen">
         <div className="notice bad" role="alert" style={{ marginTop: 24 }}>
-          {trx('{0} Your progress is saved. Go back and try again.{1}', <b>{tr('Something went wrong on this screen.')}</b>, <div style={{ marginTop: 10 }}><button className="btn small" onClick={() => { this.setState({ error: null }); history.back(); }}>{tr('Go back')}</button></div>)}
+          {trx('{0} Your progress is saved. Go back and try again.{1}', <b>{tr('Something went wrong on this screen.')}</b>, <div style={{ marginTop: 10 }}><button className="btn small" onClick={() => { this.setState({ error: null }); back('/home'); }}>{tr('Go back')}</button></div>)}
         </div>
       </div>
     );

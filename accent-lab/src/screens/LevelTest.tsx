@@ -7,7 +7,7 @@ import { loadGrammarIndex } from '../lib/grammar';
 import { SKIP, TOTAL, loadTest, nextVariant, order, place, score, tooHard, type TestItem } from '../lib/leveltest';
 import { addLevelResult, setCourseLevel, setLevelRun, touch, useAsync, useStore, type LevelResult, type LevelRun } from '../lib/store';
 import { stop } from '../lib/audio';
-import { back, go } from '../router';
+import { back, go, replace } from '../router';
 import { Gapped } from './grammar/parts';
 import { LevelList } from './course';
 import { LOCALE, tr } from '../i18n';
@@ -77,7 +77,7 @@ function Run({ run }: { run: LevelRun }) {
   const finish = (a: number[], tx?: number) => {
     const { th, level } = score(a), t = Date.now();
     addLevelResult({ t, v: run.v, seed: run.seed, a, th, level, tx });
-    location.replace(`#/test/result/${t}`);
+    replace(`/test/result/${t}`);
   };
   const answer = (x: number, text: boolean) => {
     touch();

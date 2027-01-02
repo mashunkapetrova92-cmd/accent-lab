@@ -73,7 +73,7 @@ const T: Record<string, string> = {
   "Paid until {0}": "Pagado hasta el {0}",
   "Lock": "Bloquear",
   "Paid for a month": "Pagado por un mes",
-  "When a school pays, press {0}. New students get 7 free days, then use the school's paid month.": "Cuando una escuela pague, pulsa {0}. Los alumnos nuevos tienen 7 días gratis y luego usan el mes pagado por la escuela.",
+  "When a school pays, press {0}. New students get 7 free days, then use the school's paid month.": "Cuando una escuela pague, toca {0}. Los alumnos nuevos tienen 7 días gratis y luego usan el mes pagado por la escuela.",
   "No school codes yet. Create the first one below.": "Todavía no hay códigos de escuelas. Crea el primero abajo.",
   "Copy": "Copiar",
   "· {0} on the free week": "· {0} en la semana gratis",
@@ -1102,5 +1102,7 @@ const T: Record<string, string> = {
   "Verbs you get wrong in groups and games are collected here.": "Aquí se reúnen los verbos que fallas en los grupos y los juegos.",
   "Search all verbs": "Buscar en todos los verbos",
   "Nothing found.": "No se encontró nada.",
+  "Files not saved: {0}. Check your internet connection and the free space on your phone, then press the button again.": "Archivos no guardados: {0}. Revisa tu conexión a internet y el espacio libre del teléfono, y toca el botón otra vez.",
+  "The app could not be loaded. Check your internet connection and try again.": "No se pudo cargar la aplicación. Revisa tu conexión a internet e inténtalo de nuevo.",
 };
 export default T;

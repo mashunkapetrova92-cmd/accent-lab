@@ -1,7 +1,9 @@
 /* Foxaloud service worker: offline shell, saved lessons and recordings, and the speech-model runtime. */
 const VERSION = '__VERSION__';
 const SHELL = 'shell-' + VERSION;
-const DATA = 'data-' + VERSION;
+/** the texts: this cache lives on through versions that do not change them */
+const DATA = 'data-__TEXTS__';
+const isText = u => u.includes('/data/stories/') && !u.endsWith('/index.json');
 const MEDIA = 'media-v2';
 const RUNTIME = 'runtime-v1';
 const PRECACHE = __PRECACHE__;
@@ -19,7 +21,9 @@ self.addEventListener('activate', e => {
   e.waitUntil((async () => {
     const keep = new Set([SHELL, DATA, MEDIA, RUNTIME, LANG, 'transformers-cache']);
     const keys = await caches.keys();
-    // older data caches are dropped: they could reference recordings that no longer exist
+    // older texts are dropped: they could reference recordings that no longer exist. The ones saved for offline use are saved again
+    const again = new Set();
+    for (const k of keys) if (k.startsWith('data-') && k !== DATA) for (const r of await (await caches.open(k)).keys()) if (isText(r.url)) again.add(r.url);
     await Promise.all(keys.filter(k => !keep.has(k)).map(k => caches.delete(k)));
     // recordings are stored under content-hashed names; remove the ones this version no longer uses
     try {
@@ -32,6 +36,9 @@ self.addEventListener('activate', e => {
       }
     } catch { /* offline: prune next time */ }
     await self.clients.claim();
+    const dc = await caches.open(DATA), list = [...again];
+    const next = async () => { for (let u; (u = list.pop());) try { if (!(await dc.match(u))) { const r = await fetch(u, { cache: 'no-cache' }); if (r.ok) await dc.put(u, r); } } catch { /* offline or no space */ } };
+    await Promise.all([next(), next(), next()]);
   })());
 });
 
@@ -55,7 +62,7 @@ async function cacheFirst(cacheName, req, key) {
   if (!hit) {
     const res = await fetch(key);
     if (!res.ok) return res;
-    await cache.put(key, res.clone());
+    await cache.put(key, res.clone()).catch(() => { /* no space left: it still plays */ });
     hit = res;
   }
   return hit;
@@ -72,14 +79,24 @@ self.addEventListener('fetch', e => {
   if (u.pathname.includes('/audio/')) { e.respondWith(cacheFirst(MEDIA, req, key).then(r => rangeResponse(req, r.clone()))); return; }
   if (u.pathname.includes('/ort/')) { e.respondWith(cacheFirst(RUNTIME, req, key)); return; }
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).catch(() => caches.match(new URL('./index.html', self.registration.scope).href)));
+    // the newest page from the server; the saved one when there is no connection or it is too slow
+    e.respondWith((async () => {
+      const c = await caches.open(SHELL), own = u.pathname.endsWith('.html') && await c.match(u.origin + u.pathname);
+      const saved = own || await c.match(new URL('./index.html', self.registration.scope).href);
+      const net = fetch(req);
+      if (!saved) return net;
+      return Promise.race([net.then(r => r.status >= 500 ? saved.clone() : r, () => saved.clone()), new Promise(z => setTimeout(() => z(saved.clone()), 4000))]);
+    })());
     return;
   }
   if (u.pathname.includes('/data/')) {
-    e.respondWith(caches.open(DATA).then(async c => {
-      const hit = (await c.match(req)) || (await caches.match(req));
-      const net = fetch(req).then(r => { if (r.ok) c.put(req, r.clone()); return r; }).catch(() => hit || Response.error());
-      return hit || net;
+    // files of this version never change; the texts have their own cache
+    e.respondWith(caches.open(isText(key) ? DATA : SHELL).then(async c => {
+      const hit = await c.match(key);
+      if (hit) return hit;
+      const r = await fetch(req).catch(() => null);
+      if (r?.ok) c.put(key, r.clone()).catch(() => {});
+      return r || Response.error();
     }));
     return;
   }
@@ -97,20 +114,20 @@ self.addEventListener('message', e => {
   }
   if (e.data?.type !== 'cache-all') return;
   const urls = e.data.urls; const client = e.source;
-  (async () => {
-    const mc = await caches.open(MEDIA), dc = await caches.open(DATA);
-    let done = 0, bytes = 0, i = 0;
+  e.waitUntil((async () => {
+    const mc = await caches.open(MEDIA), dc = await caches.open(DATA), sc = await caches.open(SHELL);
+    let done = 0, bytes = 0, failed = 0, i = 0;
     const worker = async () => {
       while (i < urls.length) {
         const u = urls[i++];
         try {
-          const c = u.includes('/audio/') ? mc : dc;
-          if (!(await c.match(u))) { const r = await fetch(u); if (r.ok) { bytes += Number(r.headers.get('content-length') || 0); await c.put(u, r); } }
-        } catch (err) { /* keep going */ }
+          const c = u.includes('/audio/') ? mc : isText(u) ? dc : sc;
+          if (!(await c.match(u))) { const r = await fetch(u); if (r.ok) { bytes += Number(r.headers.get('content-length') || 0); await c.put(u, r); } else failed++; }
+        } catch (err) { failed++; /* keep going */ }
         done++;
-        if (done % 5 === 0 || done === urls.length) client?.postMessage({ type: 'cache-progress', done, total: urls.length, bytes });
+        if (done % 5 === 0 || done === urls.length) client?.postMessage({ type: 'cache-progress', done, total: urls.length, bytes, failed });
       }
     };
     await Promise.all([worker(), worker(), worker(), worker()]);
-  })();
+  })());
 });

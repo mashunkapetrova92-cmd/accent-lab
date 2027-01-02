@@ -69,7 +69,7 @@ t While we were waiting, a man ___ (ask) us for money. = asked :: The short acti
 f I {were>was} reading when the lights went out. :: I → was. ~~ I → was.
 f She {was cut>cut} her finger while she was cooking. :: The short action: cut. ~~ Короткое действие: cut.
 o What were you doing in my room? :: were + you + doing. ~~ were + you + doing.
-o He was walking the dog when he met Eva. :: Long + when + short. ~~ Длинное + when + короткое.
+o He was walking the dog when he met Eva. = When he met Eva he was walking the dog. :: Long + when + short. ~~ Длинное + when + короткое.
 d The broken vase. Your grandmother's vase is broken. She asks everybody questions. ~~ Разбитая ваза. Бабушкина ваза разбита. Она всех допрашивает.
 - Who broke my vase? What were you doing at five? | *I was doing my homework, Grandma. | I did doing my homework, Grandma. | I were doing my homework, Grandma. :: At five: was doing. ~~ В пять часов: was doing.
 - And your sister? | *She was playing with the dog when I saw her. | She was playing with the dog when I was see her. | She playing with the dog when I saw her. :: Long: was playing. Short: saw. ~~ Длинное: was playing. Короткое: saw.
@@ -105,7 +105,7 @@ t She ___ (start) her new job next week. = is starting ; 's starting ; starts ::
 t ___ (you / do) anything this evening? = Are you doing :: Are + you + doing. ~~ Are + you + doing.
 f What {do>are} you doing on New Year's Eve? :: are + you + doing. ~~ are + you + doing.
 f We {having>are having} a party on Friday. :: You need are. ~~ Нужен are.
-o I am not going out tonight. :: am + not + going. ~~ am + not + going.
+o I am not going out tonight. = Tonight I am not going out. :: am + not + going. ~~ am + not + going.
 o Who are you bringing to the wedding? :: are + you + bringing. ~~ are + you + bringing.
 o What time does your plane arrive tomorrow? :: A timetable: present simple. ~~ Расписание: Present Simple.
 d Your busy cousin. You want to visit your cousin. ~~ Занятая кузина. Вы хотите навестить двоюродную сестру.
@@ -142,7 +142,7 @@ t ___ (you / invite) your boss? Use "going to". = Are you going to invite :: Are
 t It ___ (not / be) easy. Use "going to". = isn't going to be ; is not going to be ; 's not going to be :: isn't + going to + be. ~~ isn't + going to + be.
 f Are you going {phone>to phone} him? :: going to + verb. ~~ going to + глагол.
 f They {going>are going} to have a baby! :: You need are. ~~ Нужен are.
-o What are you going to do now? :: are + you + going to. ~~ are + you + going to.
+o What are you going to do now? = Now what are you going to do? :: are + you + going to. ~~ are + you + going to.
 o I am going to sleep all day. :: am + going to + sleep. ~~ am + going to + sleep.
 d New Year's resolutions. It's December 31st. You and a friend talk about the new year. ~~ Новогодние обещания. 31 декабря. Вы с другом говорите о планах на год.
 - So, what are you going to change this year? | *I'm going to get up at six every day. | I going to get up at six every day. | I'm going get up at six every day. :: am + going to + get up. ~~ am + going to + get up.
@@ -184,7 +184,7 @@ t I promise I ___ (not / forget) your birthday. = won't forget ; will not forget
 t When ___ (you / be) ready? = will you be :: will + you + be. ~~ will + you + be.
 f She will {calls>call} you tomorrow. :: After will: no -s. ~~ После will нет -s.
 f I think they {not will>won't} come. :: will + not = won't. ~~ will + not = won't.
-o I think it will be cold tomorrow. :: I think + will. ~~ I think + will.
+o I think it will be cold tomorrow. = I think tomorrow it will be cold. :: I think + will. ~~ I think + will.
 o Will you marry me next year? :: Will + you + marry. ~~ Will + you + marry.
 d The fortune teller. You pay ten dollars. A woman looks at your hand. ~~ Гадалка. Вы платите десять долларов. Женщина смотрит на вашу ладонь.
 - I see a long trip... | *Really? Where will I go? | Really? Where I will go? | Really? Where will I going? :: will + I + go. ~~ will + I + go.
@@ -265,7 +265,7 @@ t ___ (you / pay) yet? = Have you paid ; Did you pay :: Have + you + paid. ~~ Ha
 f We have {yet>already} bought the tickets. :: Positive sentence: already. ~~ Утверждение: already.
 f He hasn't {did>done} his homework yet. :: do – did – done. ~~ do – did – done.
 o I have just seen your sister. :: have + just + seen. ~~ have + just + seen.
-o They haven't decided on a name yet. :: Yet at the end. ~~ Yet в конце.
+o They haven't decided on a name yet. = They haven't yet decided on a name. :: Yet at the end. ~~ Yet в конце.
 d Before the trip. Your taxi to the airport is coming in ten minutes. ~~ Перед поездкой. Такси в аэропорт приедет через десять минут.
 - Have you packed your bag yet? | *Yes, I've already packed it. | Yes, I've packed it yet. | Yes, I already have pack it. :: have + already + packed. ~~ have + already + packed.
 - Good. And the passports? | *I haven't found them yet! | I haven't yet find them! | I haven't found them already! :: Negative + yet at the end. ~~ Отрицание + yet в конце.
@@ -304,7 +304,7 @@ f They've been in Spain {since>for} two weeks. :: Two weeks = how long. ~~ Two w
 f I {am>have been} a teacher since 2005. :: Since → present perfect. ~~ Since → Present Perfect.
 o She has been on the phone for an hour. :: for + an hour. ~~ for + an hour.
 o How long have you lived in Boston? :: How long + have you lived. ~~ How long + have you lived.
-o I met my husband six years ago. :: Past simple + ago. ~~ Past Simple + ago.
+o I met my husband six years ago. = Six years ago I met my husband. :: Past simple + ago. ~~ Past Simple + ago.
 s for: ten minutes; a long time; two days || since: Friday; 2015; last summer; I was ten
 d The old friends. You meet a neighbor on the stairs. He asks about your friend. ~~ Старые друзья. Вы встретили на лестнице соседа. Он расспрашивает о вашем друге.
 - Is that your friend? How long have you known him? | *I've known him for thirty years. | I know him for thirty years. | I've known him since thirty years. :: have known + for. ~~ have known + for.
@@ -457,7 +457,7 @@ t There ___ (might / be) a problem with your ticket. = might be :: There might b
 f He might {is>be} at the gym. :: might + be. ~~ might + be.
 f We might {going>go} out tonight. :: might + base verb. ~~ might + начальная форма.
 o It might not be a good idea. :: might + not + be. ~~ might + not + be.
-o I might have a coffee after lunch. :: might + have. ~~ might + have.
+o I might have a coffee after lunch. = After lunch I might have a coffee. :: might + have. ~~ might + have.
 d The strange box. There's a box at your door. No name, no letter. ~~ Странная коробка. У вашей двери стоит коробка. Ни имени, ни письма.
 - What is it? | *I don't know. It might be a present. | I don't know. It might is a present. | I don't know. It might to be a present. :: might + be. ~~ might + be.
 - Or something dangerous! | *You're right. We might need the police. | You're right. We might needs the police. | You're right. We might to need the police. :: might + need. ~~ might + need.
@@ -495,7 +495,7 @@ f How about {order>ordering} a pizza? :: How about + -ing. ~~ How about + -ing.
 f Why {we don't>don't we} ask a policeman? :: Why don't we. ~~ Why don't we.
 f Let's {to stay>stay} at home tonight. :: let's + verb. ~~ let's + глагол.
 o Shall I make you some tea? :: Shall + I + make. ~~ Shall + I + make.
-o Let's not talk about work tonight. :: let's + not + verb. ~~ let's + not + глагол.
+o Let's not talk about work tonight. = Let's not talk tonight about work. :: let's + not + verb. ~~ let's + not + глагол.
 d Saturday night. You and your husband try to plan the evening. ~~ Субботний вечер. Вы с мужем пытаетесь придумать, чем заняться.
 - I'm bored. What shall we do? | *How about going to a concert? | How about go to a concert? | How about to go to a concert? :: How about + -ing. ~~ How about + -ing.
 - Too loud. | *Then why don't we go to a museum? | Then why we don't go to a museum? | Then why don't we going to a museum? :: Why don't we + verb. ~~ Why don't we + глагол.
@@ -577,7 +577,7 @@ f What {does your sister>is your sister} like? Is she friendly? :: What is she l
 f How long {takes it>does it take} by train? :: does + it + take. ~~ does + it + take.
 o How far is your office from here? :: How far + is. ~~ How far + is.
 o What was your first teacher like? :: What + was + ... + like. ~~ What + was + ... + like.
-o It takes an hour to make this cake. :: It takes + time + to. ~~ It takes + время + to.
+o It takes an hour to make this cake. = To make this cake it takes an hour. :: It takes + time + to. ~~ It takes + время + to.
 d Planning a trip. You're at a travel agency. ~~ Планируем поездку. Вы в турагентстве.
 - We have a wonderful hotel on an island. | *What's the island like? | How is the island like? | What does the island like? :: What + is + it + like. ~~ What + is + it + like.
 - It's small and very green. | *How long does it take to get there? | How long it takes to get there? | How long does it takes to get there? :: does + it + take. ~~ does + it + take.
@@ -655,7 +655,7 @@ t "I'm a twin." "Really? ___ (be) you?" = Are :: I'm → Are you? ~~ I'm → Are
 t Leo doesn't speak French, but his sister ___ . = does :: doesn't – but she does. ~~ doesn't – but she does.
 f "I'm not cold." "I'm not {too>either}." :: Negative + either. ~~ Отрицание + either.
 f "I work at night." "{Are>Do} you?" :: I work → Do you? ~~ I work → Do you?
-o My father can't cook but my mother can. :: can't – but she can. ~~ can't – but she can.
+o My father can't cook but my mother can. = My mother can cook but my father can't. = My father can cook but my mother can't. = My mother can't cook but my father can. :: can't – but she can. ~~ can't – but she can.
 o I don't like the new boss either. :: Negative + either. ~~ Отрицание + either.
 s Me too ~~ Me too: I'm tired; I love dogs; I want tea || Me neither ~~ Me neither: I can't drive; I don't smoke; I'm not sure
 d A blind date. You talk to a stranger in a restaurant. You want to have something in common! ~~ Свидание вслепую. Вы беседуете в ресторане с незнакомцем. Так хочется найти что-то общее!
@@ -697,7 +697,7 @@ t There isn't ___ (much / many) food in the house. = much :: Food: can't count. 
 f I have only a {little>few} friends here. :: Friends: can count. ~~ Friends считаем.
 f He has {many>a lot of} money. :: Money: can't count. ~~ Money не считаем.
 o How much luggage do you have? :: Luggage: can't count. ~~ Luggage не считаем.
-o There are not many parks in our city. :: not many + parks. ~~ not many + parks.
+o There are not many parks in our city. = In our city there are not many parks. :: not many + parks. ~~ not many + parks.
 s much: sugar; information; work; time || many: hours; chairs; mistakes; women
 d Too much luggage. You're at the airport. Your suitcase is enormous. ~~ Слишком много вещей. Вы в аэропорту с огромным чемоданом.
 - Good morning. How many bags do you have? | *Just one bag, but I have a lot of clothes. | Just one bag, but I have much clothes. | Just one bag, but I have a lot clothes. :: a lot of + clothes. ~~ a lot of + clothes.
@@ -784,7 +784,7 @@ f That red car is {our>ours}. :: Alone: ours. ~~ Отдельно: ours.
 f He's an old friend of {my>mine}. :: a friend of mine. ~~ a friend of mine.
 f {Who's>Whose} idea was this? :: Who is the owner? → whose. ~~ «Чья?» = whose.
 o Whose glasses are on the table? :: Whose + glasses. ~~ Whose + glasses.
-o Is this seat yours or mine? :: Alone: yours, mine. ~~ Отдельно: yours, mine.
+o Is this seat yours or mine? = Is this seat mine or yours? :: Alone: yours, mine. ~~ Отдельно: yours, mine.
 d Lost and found. You left your suitcase on the train. A man shows you two suitcases. ~~ Бюро находок. Вы забыли чемодан в поезде. Сотрудник показывает вам два чемодана.
 - Which one is yours? | *The black one is mine. | The black one is my. | The black one is me. :: Alone: mine. ~~ Отдельно: mine.
 - Are you sure? There's a wedding dress in it. | *Oh! Then it isn't mine. Whose is it? | Oh! Then it isn't my. Whose is it? | Oh! Then it isn't mine. Who's is it? :: mine; whose. ~~ mine; whose.
@@ -824,7 +824,7 @@ f I don't want this cake. I want {that ones>that one}. :: One cake: that one. ~~
 f Both hotels {is>are} near the beach. :: both → are. ~~ both → are.
 o Which one do you like best? :: Which one + do you like. ~~ Which one + do you like.
 o Neither of my parents can drive. :: neither of + my parents. ~~ neither of + my parents.
-o Can I have a bigger one, please? :: a + adjective + one. ~~ a + прилагательное + one.
+o Can I have a bigger one, please? = Please can I have a bigger one? :: a + adjective + one. ~~ a + прилагательное + one.
 d The hat shop. You need a hat for a wedding. ~~ Магазин шляп. Вам нужна шляпа на свадьбу.
 - Good morning! We have two beautiful hats today. | *Can I see the white one, please? | Can I see the white, please? | Can I see the white ones, please? :: One hat: the white one. ~~ Одна шляпа: the white one.
 - Here you are. And the yellow one? | *Hmm. They're both very big. | Hmm. They're either very big. | Hmm. They both very big. :: Hat 1 + hat 2: both. ~~ Обе шляпы: both.
@@ -907,7 +907,7 @@ f He taught {him>himself} to play the guitar. :: The same person: himself. ~~ Т
 f I {relax myself>relax} on Sundays. :: relax, no "myself". ~~ relax без "myself".
 f They know {themselves>each other} from school. They were in the same class. :: He knows her, she knows him. ~~ Он знает её, она знает его.
 o I made this dress by myself. :: by myself = alone. ~~ by myself = сама, одна.
-o We see each other every day. :: I see you, you see me. ~~ each other = друг друга.
+o We see each other every day. = Every day we see each other. :: I see you, you see me. ~~ each other = друг друга.
 d The new kitchen. You show your friend your new kitchen. ~~ Новая кухня. Вы показываете подруге свою новую кухню.
 - It's beautiful! Who built it? | *We built it ourselves! | We built it ourself! | We built it us! :: we → ourselves. ~~ we → ourselves.
 - Wow! And that hole in the wall? | *Oh, my husband did that himself. | Oh, my husband did that hisself. | Oh, my husband did that him. :: he → himself. ~~ he → himself.
@@ -993,7 +993,7 @@ t She's ___ (thin) than her sister. = thinner :: thin → thinner. ~~ thin → t
 f This exercise is {more easy>easier} than the last one. :: easy → easier. ~~ easy → easier.
 f I'm not as young {than>as} you think. :: as ... as. ~~ as ... as.
 o My sister is much taller than me. :: much + taller + than. ~~ much + taller + than.
-o Tea is not as strong as coffee. :: not as ... as. ~~ not as ... as.
+o Tea is not as strong as coffee. = Coffee is not as strong as tea. :: not as ... as. ~~ not as ... as.
 s -er ~~ -er: small; happy; cheap; big || more: beautiful; dangerous; comfortable; famous
 d City or village? Your husband wants to move to a village. You don't. ~~ Город или деревня? Муж хочет переехать в деревню. Вы — нет.
 - Houses are cheaper there. | *Yes, but the city is more interesting. | Yes, but the city is interestinger. | Yes, but the city is most interesting than. :: Long word: more. ~~ Длинное слово: more.
@@ -1115,8 +1115,8 @@ t They worked ___ (hard) all day. = hard :: hard → hard. ~~ hard → hard.
 f You speak English very {good>well}! :: Speak how? Well. ~~ Говорить как? Well.
 f She looks {sadly>sad} today. :: look + adjective. ~~ look + прилагательное.
 f He answered the question {correct>correctly}. :: Answered how? Correctly. ~~ Ответил как? Correctly.
-o My grandmother walks very slowly now. :: walks + slowly. ~~ walks + slowly.
-o You can easily find our house. :: easy → easily. ~~ easy → easily.
+o My grandmother walks very slowly now. = Now my grandmother walks very slowly. = My grandmother now walks very slowly. :: walks + slowly. ~~ walks + slowly.
+o You can easily find our house. = You can find our house easily. :: easy → easily. ~~ easy → easily.
 d The talent show. You and a friend watch a show on TV. ~~ Шоу талантов. Вы с подругой смотрите шоу по телевизору.
 - Wow, that girl sings beautifully! | *Yes, and she dances very well. | Yes, and she dances very good. | Yes, and she dances very goodly. :: Dances how? Well. ~~ Танцует как? Well.
 - And this man? He plays the guitar with his feet! | *He plays badly, but he looks happy! | He plays bad, but he looks happily! | He plays badly, but he looks happily! :: plays badly; looks happy. ~~ plays badly; looks happy.
@@ -1193,7 +1193,7 @@ t I sat down ___ (rest) for a minute. = to rest :: to + verb. ~~ to + глаго
 t Mom asked ___ (I / buy) some bread. = me to buy :: ask + me + to buy. ~~ ask + me + to buy.
 f He went to the bank {for get>to get} some money. :: to + verb. ~~ to + глагол.
 f I want {that she comes>her to come} with us. :: want + her + to. ~~ want + her + to.
-o I use my phone to learn new words. :: to + learn. ~~ to + learn.
+o I use my phone to learn new words. = To learn new words I use my phone. :: to + learn. ~~ to + learn.
 o The doctor told him to drink more water. :: told + him + to. ~~ told + him + to.
 o Do you want me to help you? :: want + me + to. ~~ want + me + to.
 d The birthday cake. Your sister is planning a surprise party. ~~ Именинный торт. Ваша сестра готовит вечеринку-сюрприз.
@@ -1282,7 +1282,7 @@ t Math is hard, but don't give ___ ! = up :: give up = stop trying. ~~ give up =
 f This is our stop. Let's {get out from>get off} the bus. :: get off a bus. ~~ get off a bus.
 f The radio is too loud. {Turn off it>Turn it off}! :: it in the middle. ~~ it в середине.
 o What time did you wake up today? :: wake up = stop sleeping. ~~ wake up = проснуться.
-o Please take off your shoes at the door. :: take off = clothes off. ~~ take off = снять.
+o Please take off your shoes at the door. = Please take your shoes off at the door. = Take off your shoes at the door please. = Take your shoes off at the door please. = At the door please take off your shoes. :: take off = clothes off. ~~ take off = снять.
 o He went out and never came back. :: go out, come back. ~~ go out, come back.
 d The new babysitter. You're a babysitter for the first time. The mother gives you instructions. ~~ Новая няня. Вы впервые сидите с ребёнком. Мама даёт указания.
 - He usually wakes up at seven. | *OK. And when does he get up? | OK. And when does he get off? | OK. And when does he stand on? :: get up = leave the bed. ~~ get up = встать с кровати.
@@ -1323,8 +1323,8 @@ t I bought a present ___ my wife. = for :: buy something for somebody. ~~ buy so
 t Please tell ___ (he) the truth. = him :: tell + him. ~~ tell + him.
 f I {love very much my job>love my job very much}. :: verb + object + how. ~~ глагол + дополнение + как.
 f She gave {to me>me} a kiss. :: Person first: no "to". ~~ Сначала человек: без "to".
-o I met my wife in Italy in 2010. :: What + place + time. ~~ Кого + место + время.
-o We usually have lunch at work. :: What + place. ~~ Что + место.
+o I met my wife in Italy in 2010. = In 2010 I met my wife in Italy. :: What + place + time. ~~ Кого + место + время.
+o We usually have lunch at work. = Usually we have lunch at work. :: What + place. ~~ Что + место.
 o Can you send me your address? :: send + me + your address. ~~ send + me + your address.
 d The love letter. Your grandfather is writing a letter in English. You help him. ~~ Любовное письмо. Дедушка пишет письмо по-английски. Вы ему помогаете.
 - "Dear Rose, I like very much your eyes." Is it good? | *No, Grandpa. "I like your eyes very much." | No, Grandpa. "I very much your eyes like." | No, Grandpa. "I like your very much eyes." :: verb + object + how. ~~ глагол + дополнение + как.
@@ -1365,8 +1365,8 @@ t If you eat all that, you ___ (be) sick. = will be ; 'll be :: The other part: 
 t We'll start when everybody ___ (be) here. = is ; 's :: everybody → is. ~~ everybody → is.
 f If he {will ask>asks} me, I'll say yes. :: if + present. ~~ if + настоящее время.
 f I'll wait until you {will finish>finish}. :: until + present. ~~ until + настоящее время.
-o If you need help I will come. :: if + present, will. ~~ if + настоящее время, will.
-o What will you do when you retire? :: will; when + present. ~~ will; when + настоящее время.
+o If you need help I will come. = I will come if you need help. :: if + present, will. ~~ if + настоящее время, will.
+o What will you do when you retire? = When you retire what will you do? :: will; when + present. ~~ will; when + настоящее время.
 d Mom's rules. You're going to a party. You're 40, but your mother still worries. ~~ Мамины правила. Вы идёте на вечеринку. Вам 40, но мама всё равно волнуется.
 - When will you be back? | *I'll come home when the party finishes. | I'll come home when the party will finish. | I come home when the party will finishes. :: when + present. ~~ when + настоящее время.
 - And if there are no taxis? | *If there are no taxis, I'll call you. | If there will be no taxis, I'll call you. | If there are no taxis, I calling you. :: if + present, will. ~~ if + настоящее время, will.
@@ -1443,7 +1443,7 @@ t The letter ___ (write) a hundred years ago. = was written :: was + written. ~~
 t My car ___ (steal) last week. = was stolen :: steal – stole – stolen. ~~ steal – stole – stolen.
 f The museum is {close>closed} on Mondays. :: is + third form: closed. ~~ is + третья форма: closed.
 f When {did this house built>was this house built}? :: was + this house + built. ~~ was + this house + built.
-o Two people were hurt in the accident. :: were + hurt. ~~ were + hurt.
+o Two people were hurt in the accident. = In the accident two people were hurt. :: were + hurt. ~~ were + hurt.
 o The new school was opened by the president. :: was opened + by. ~~ was opened + by.
 d A tour of the castle. You're a guide in an old castle. A tourist asks questions. ~~ Экскурсия по замку. Вы гид в старинном замке. Турист задаёт вопросы.
 - When was the castle built? | *It was built in 1350. | It built in 1350. | It was build in 1350. :: was + built. ~~ was + built.
@@ -1522,8 +1522,8 @@ t He fell asleep ___ (during / while) the lesson. = during :: during + noun. ~~ 
 t After ___ (watch) the news, she went to bed. = watching :: after + -ing. ~~ after + -ing.
 f I lived there {during>for} ten years. :: How long: for. ~~ Как долго: for.
 f Don't talk {during>while} I'm driving! :: while + sentence. ~~ while + предложение.
-o The bank is open from nine to four. :: from ... to. ~~ from ... to.
-o I can stay here until tomorrow morning. :: until = up to this time. ~~ until = до этого времени.
+o The bank is open from nine to four. = The bank is open from four to nine. :: from ... to. ~~ from ... to.
+o I can stay here until tomorrow morning. = Until tomorrow morning I can stay here. :: until = up to this time. ~~ until = до этого времени.
 s during: the night; the war; my vacation || while: I was cooking; we were away; she was singing
 d The strict teacher. It's your first English exam. The teacher explains the rules. ~~ Строгая учительница. Ваш первый экзамен по английскому. Вам объясняют правила.
 - The test is from ten to twelve. | *Can we leave before twelve? | Can we leave before to twelve? | Can we leave until before twelve? :: before + time. ~~ before + время.
@@ -1615,8 +1615,8 @@ t I'm very bad ___ math. = at :: bad at. ~~ bad at.
 t Thank you for ___ (invite) us. = inviting :: for + -ing. ~~ for + -ing.
 f My life is different {than of>from} yours. :: different from. ~~ different from.
 f Are you interested in {learn>learning} Chinese? :: in + -ing. ~~ in + -ing.
-o What are you thinking about right now? :: think about. ~~ think about.
-o He went out without closing the door. :: without + -ing. ~~ without + -ing.
+o What are you thinking about right now? = Right now what are you thinking about? :: think about. ~~ think about.
+o He went out without closing the door. = Without closing the door he went out. :: without + -ing. ~~ without + -ing.
 o It depends on the price of the tickets. :: depend on. ~~ depend on.
 d The job interview. You want to work in a zoo. ~~ Собеседование. Вы хотите работать в зоопарке.
 - Why do you want to work here? | *I'm interested in animals. | I'm interested by animals. | I interested with animals. :: interested in. ~~ interested in.

@@ -966,7 +966,7 @@ const RU: Record<string, string> = {
   "[step]Words": "Слова",
   "Ten new words at a time, with games": "По десять новых слов за раз, с играми",
   "One short rule, then practice": "Короткое правило, потом тренировка",
-  "Listen, read aloud, see your mistakes": "Послушайте, прочитайте вслух, увидьте ошибки",
+  "Listen, read aloud, see your mistakes": "Послушайте, прочитайте вслух и узнайте, где ошибки",
   "Sound": "Звук",
   "You’ve finished level {0}": "Вы прошли уровень {0}",
   "Go to level {0}": "Перейти на уровень {0}",
@@ -1101,5 +1101,7 @@ const RU: Record<string, string> = {
   "Verbs you get wrong in groups and games are collected here.": "Здесь собираются глаголы, в которых вы ошиблись.",
   "Search all verbs": "Искать среди всех глаголов",
   "Nothing found.": "Ничего не найдено.",
+  "Files not saved: {0}. Check your internet connection and the free space on your phone, then press the button again.": "Не сохранено файлов: {0}. Проверьте интернет и свободное место на телефоне и нажмите кнопку ещё раз.",
+  "The app could not be loaded. Check your internet connection and try again.": "Не удалось загрузить приложение. Проверьте интернет и попробуйте ещё раз.",
 };
 export default RU;

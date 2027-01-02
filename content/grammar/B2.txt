@@ -27,7 +27,7 @@ t They ___ (close) three offices since the summer. = have closed ; 've closed ::
 f He's {been owning>owned} the bar since 2009. :: State verb.
 f I've {been seeing>seen} this movie six times. :: A number of times takes the simple.
 f She's out of breath because she's {run>been running}. :: The recent activity explains it.
-o I have been thinking about your offer all weekend. :: Duration: continuous.
+o I have been thinking about your offer all weekend. = All weekend I have been thinking about your offer. = I have been thinking all weekend about your offer. :: Duration: continuous.
 d The project deadline. Your client calls. Nothing is finished.
 - How's the website going? | *We've been working on it day and night. | We've worked on it being day and night. | We're working on it since day and night. :: Ongoing activity.
 - Great. How many pages are ready? | *We've finished two so far. | We've been finishing two so far. | We've been finished two so far. :: Number: simple.
@@ -64,7 +64,7 @@ t They ___ (date) for ten years before they finally got married. = had been dati
 f When we met, she {has>had} been living in Madrid for a year. :: Past reference point: had.
 f I {had been believing>had believed} him until I saw the photos. :: State verb.
 f He was sweating because he {has>had} been running. :: Before a past moment.
-o We had been looking for the cat all morning. :: had been + -ing.
+o We had been looking for the cat all morning. = All morning we had been looking for the cat. :: had been + -ing.
 o She realized that he had been lying for years. :: Activity up to the moment she realized.
 d The detective's story. A detective explains how she caught the thief.
 - How did you know he was guilty? | *His shoes were wet. He'd been walking in the garden. | His shoes were wet. He's been walking in the garden. | His shoes were wet. He'd been walked in the garden. :: Activity before the past moment.
@@ -103,8 +103,8 @@ t You can't visit them at nine. The kids ___ (sleep). = will be sleeping ; 'll b
 f By Friday I will have {finish>finished} painting. :: will have + participle.
 f This time tomorrow we'll {being fly>be flying} over Greenland. :: will be + -ing.
 f By the time you {will arrive>arrive}, I'll have gone. :: No will after "by the time".
-o Will you be staying in the hotel or with friends? :: Neutral question about plans.
-o By tonight they will have repaired the elevator. :: Completed by tonight.
+o Will you be staying in the hotel or with friends? = Will you be staying with friends or in the hotel? :: Neutral question about plans.
+o By tonight they will have repaired the elevator. = They will have repaired the elevator by tonight. :: Completed by tonight.
 d The big move. You're moving to another country. Your friend can't believe it.
 - So where will you be this time next month? | *I'll be living in a tiny apartment in Lisbon. | I'll have lived in a tiny apartment in Lisbon. | I live in a tiny apartment in Lisbon. :: In progress at a future time.
 - Wow. Have you sold your car? | *Not yet, but I'll have sold it by then. | Not yet, but I'll be selling it by then finished. | Not yet, but I'll have sell it by then. :: Completed by then.
@@ -257,8 +257,8 @@ t If we had booked earlier, we ___ (pay) half the price. = would have paid ; 'd 
 f If I {would have>had} studied, I would have passed. :: No would after "if".
 f She would {had>have} come if you had invited her. :: would + have.
 f If you had told me, I would {help>have helped} you. :: would have + participle.
-o If I had woken up earlier, I would have caught the bus. :: Two unreal past actions.
-o I would never have met her if I had stayed home. :: Unreal past.
+o If I had woken up earlier, I would have caught the bus. = I would have caught the bus if I had woken up earlier. :: Two unreal past actions.
+o I would never have met her if I had stayed home. = If I had stayed home I would never have met her. :: Unreal past.
 d Lucky escape. You missed your plane, and it changed your life.
 - Is it true you met your wife because of a traffic jam? | *Yes. If I hadn't missed my flight, I wouldn't have met her. | Yes. If I didn't missed my flight, I wouldn't have met her. | Yes. If I wouldn't have missed my flight, I hadn't met her. :: Both parts unreal past.
 - That's so romantic! What if the road had been clear? | *I would have caught the plane and gone to Oslo alone. | I had caught the plane and gone to Oslo alone. | I would caught the plane and went to Oslo alone. :: would have + participle.
@@ -295,7 +295,7 @@ t If they ___ (not / fix) the roof last month, we'd be wet now. = hadn't fixed ;
 f If I hadn't broken my leg, I would {have skied>be skiing} with you today. :: The result is today.
 f If he {would be>were} more organized, he would have remembered your birthday. :: A general fact: past form after if.
 f If you {listened>had listened} to me this morning, we wouldn't be standing here in the rain. :: Past cause: had + participle.
-o If I had learned to drive, I wouldn't need this bus. :: Past cause, present result.
+o If I had learned to drive, I wouldn't need this bus. = I wouldn't need this bus if I had learned to drive. :: Past cause, present result.
 d Stuck. Your car is in a snowdrift. You and your partner are waiting for help.
 - This is your fault! | *My fault? If you'd checked the weather, we wouldn't be here. | My fault? If you checked the weather, we wouldn't have been here now. | My fault? If you would check the weather, we wouldn't be here. :: Past cause, present result.
 - You wanted to take the scenic route! | *If you weren't so slow, we would have left before the storm. | If you wouldn't be so slow, we had left before the storm. | If you aren't so slow, we would have left before the storm. :: General fact, past result.
@@ -335,8 +335,8 @@ t I'm not sure ___ to laugh or cry. = whether :: whether + to.
 f Unless you {don't stop>stop}, I'll call the police. :: "Unless" is already negative.
 f As long as you {will promise>promise} not to tell, I'll show you. :: No will.
 f I don't know {if to go>whether to go} or stay. :: whether + to, never "if to".
-o Take some cash in case they don't accept cards. :: A precaution.
-o You can stay here as long as you wash the dishes. :: Only if.
+o Take some cash in case they don't accept cards. = In case they don't accept cards take some cash. :: A precaution.
+o You can stay here as long as you wash the dishes. = As long as you wash the dishes you can stay here. :: Only if.
 d Renting out your apartment. A tourist wants to stay for a week. You have rules.
 - Can I have a party? | *Not unless you invite the neighbors. | Not unless you don't invite the neighbors. | Not as long as you invite the neighbors unless. :: Except if.
 - And smoking? | *Fine, as long as you do it on the balcony. | Fine, unless you do it on the balcony. | Fine, as long as you'll do it on the balcony. :: Only if.
@@ -374,7 +374,7 @@ t I wish I ___ (know) the answer, but I don't. = knew :: Present: past form.
 f I wish I {would have>had} a better memory. :: No would about yourself.
 f We wish we {didn't sell>hadn't sold} the house last year. :: "Last year": past perfect.
 f If only he {can>could} see me now! :: Present: could.
-o I wish you would listen to me for once. :: Someone else's behavior.
+o I wish you would listen to me for once. = I wish for once you would listen to me. = I wish you would for once listen to me. = For once I wish you would listen to me. :: Someone else's behavior.
 o If only I had learned to say no. :: Regret about the past.
 d Reunion with an old friend. You haven't seen each other in twenty years.
 - You haven't changed at all! | *Thanks, but I wish I had more hair. | Thanks, but I wish I have more hair. | Thanks, but I wish I would have more hair. :: Present: past form.
@@ -454,8 +454,8 @@ t We ___ (have) a new kitchen put in last year. = had :: Past: had + object + pa
 f I need to have {repaired my watch>my watch repaired}. :: Object before the participle.
 f She's having her portrait {paint>painted}. :: Participle.
 f Did you {had>have} your ears pierced? :: did + base verb.
-o We are having our kitchen painted this week. :: have + object + participle.
-o I had my hair cut on Friday. :: Someone else cut it.
+o We are having our kitchen painted this week. = This week we are having our kitchen painted. :: have + object + participle.
+o I had my hair cut on Friday. = On Friday I had my hair cut. :: Someone else cut it.
 d Big changes. You meet a friend, and you both look different.
 - Wow, your hair! Did you do that yourself? | *No, I had it done at a salon. | No, I had done it at a salon. | No, I did it at a salon by them. :: have + object + participle.
 - It looks great. And new teeth? | *I had them whitened in Turkey. | I had whitened them in Turkey. | I have them whiten in Turkey. :: have + object + participle.
@@ -495,7 +495,7 @@ t It ___ (believe) that the ship sank in 1720. = is believed :: Passive: it is b
 f He {is suppose to>is supposed to} call me tonight. :: supposed with -d.
 f {It is said to be>It is said that} the hotel is haunted. :: It is said + that + sentence.
 f They are thought {that they left>to have left} the country. :: subject + are thought + to have.
-o The storm is expected to reach the coast tonight. :: subject + is expected to.
+o The storm is expected to reach the coast tonight. = Tonight the storm is expected to reach the coast. = The storm is expected tonight to reach the coast. :: subject + is expected to.
 o It is thought that the fire started in the kitchen. :: it is thought that.
 d Celebrity news. You and your colleague read gossip instead of working.
 - Look! That singer got married again. | *He's said to have married his chef. | He's said that he married his chef. | He says to have married his chef, people. :: Earlier event: to have + participle.
@@ -575,7 +575,7 @@ t After medical school, she went on ___ (win) a Nobel Prize. = to win :: Did som
 f Taking that job means {to move>moving} to another city. :: Mean = involve + -ing.
 f I'll never forget {to meet>meeting} you on that rainy day. :: A memory: -ing.
 f He stopped {to smoke>smoking} years ago, and he feels great. :: Quit: stop + -ing.
-o The windows need cleaning before the party. :: Need + -ing = passive meaning.
+o The windows need cleaning before the party. = Before the party the windows need cleaning. :: Need + -ing = passive meaning.
 o I tried to open the jar, but it was impossible. :: An effort: try to.
 d Before the trip. You and your partner are already in the taxi to the airport.
 - Did you lock the door? | *Yes, I remember locking it. | Yes, I remember to lock it. | Yes, I remember lock it. :: A memory: -ing.
@@ -691,8 +691,8 @@ t The words ___ (use) in this contract are hard to understand. = used :: Passive
 f The man {sat>sitting} next to me on the plane talked for six hours. :: that was sitting → sitting.
 f {Being not>Not being} a lawyer, I can't give you advice. :: not + -ing.
 f The jobs {creating>created} by the new factory went to locals. :: Passive: that were created.
-o She sat by the window drinking tea. :: Two things at the same time.
-o Having missed the last bus, we walked home. :: Finished first.
+o She sat by the window drinking tea. = She sat drinking tea by the window. :: Two things at the same time.
+o Having missed the last bus, we walked home. = We walked home having missed the last bus. :: Finished first.
 d The witness. You saw something strange at the bank. The police are taking notes.
 - Tell me what you saw. | *I saw a man wearing a rabbit mask. | I saw a man worn a rabbit mask. | I saw a man wore a rabbit mask. :: He was wearing it: active.
 - Was he alone? | *No, there was a woman waiting in a car. | No, there was a woman waited in a car. | No, there was a woman who waiting in a car. :: She was waiting: active.
@@ -733,7 +733,7 @@ f {Unemployed>The unemployed} need more support. :: the + adjective.
 f We flew over {Alps>the Alps} at sunset. :: Mountain ranges take "the".
 f I'm going to {the bed>bed}. Good night! :: go to bed.
 s the: Netherlands; Pacific; Andes; Amazon; British Museum || no article: Lake Victoria; Africa; Fifth Avenue; Mexico; Central Park
-o The elderly are often more active than we think. :: the + adjective + plural verb.
+o The elderly are often more active than we think. = Often the elderly are more active than we think. :: the + adjective + plural verb.
 d The quiz night. Your team needs four points to win.
 - What's the longest river in Africa? | *The Nile. | Nile. It's river. | A Nile. :: Rivers take "the".
 - Correct! Where is Amsterdam? | *In the Netherlands. | In Netherlands. | In a Netherlands. :: Plural country names take "the".
@@ -772,7 +772,7 @@ f {All of>All} people need love. :: In general: no "of".
 f I ate {all the cake whole>the whole cake} by myself. :: the whole + singular noun.
 f Either you apologize {nor>or} I'm leaving. :: either ... or.
 o Neither of us remembered to bring the tickets. :: neither of + pronoun.
-o Both the soup and the bread were cold. :: both ... and.
+o Both the soup and the bread were cold. = Both the bread and the soup were cold. :: both ... and.
 d Ordering for a group. You're at a restaurant with four picky friends.
 - Are you ready to order? | *Almost. Most of us want the fish. | Almost. Most us want the fish. | Almost. The most of us want the fish. :: most of + pronoun.
 - We have two kinds, grilled or fried. | *Either is fine. | Both is fine or. | Every is fine. :: One or the other.
@@ -811,7 +811,7 @@ t The ___ (bad) the weather, the better the TV. = worse :: the + comparative.
 f He earns twice {more than>as much as} me. :: twice as much as.
 f The {most>more} you give, the more you receive. :: Comparative, not superlative.
 f It's getting {more and more dark>darker and darker}. :: Short adjective: -er and -er.
-o The more I sleep, the more tired I feel. :: the more ..., the more ...
+o The more I sleep, the more tired I feel. = The more tired I feel the more I sleep. :: the more ..., the more ...
 o This city is nowhere near as crowded as Tokyo. :: nowhere near as ... as.
 d Buying a used car. The salesman is very, very friendly.
 - This one is a classic! | *The more you talk, the less I believe you. | More you talk, less I believe you. | The more you talk, the least I believe you. :: the more ..., the less ...
@@ -898,7 +898,7 @@ f {Due to>Since} I didn't have a ticket, I couldn't get in. :: "Due to" needs a 
 f She swims {as>like} a fish. :: Similar to: like.
 f The report was late. {Because of>As a result}, the client was angry. :: New sentence: result.
 o You look as though you need a vacation. :: as though + clause.
-o Since nobody was listening, I stopped talking. :: since = because.
+o Since nobody was listening, I stopped talking. = I stopped talking since nobody was listening. :: since = because.
 d The business presentation. You have to explain why sales went down.
 - So, why did sales fall in June? | *It was due to the bad weather. | It was due the bad weather. | It was since the bad weather. :: due to + noun.
 - But our competitors did well. | *They sell umbrellas, whereas we sell ice cream. | They sell umbrellas, despite we sell ice cream. | They sell umbrellas, due to we sell ice cream. :: Comparing two facts.
@@ -938,7 +938,7 @@ t I'd rather ___ (not / talk) about it. = not talk :: would rather not + base ve
 f He'd rather die {that>than} apologize. :: would rather ... than ...
 f I'd prefer to stay {than going>rather than go} out. :: prefer to ... rather than.
 f It's time {to we leave>for us to leave}. :: It's time for somebody to do.
-o I would rather have a cat than a roommate. :: would rather A than B.
+o I would rather have a cat than a roommate. = I would rather have a roommate than a cat. :: would rather A than B.
 o Would you rather I waited outside? :: Another subject: past form.
 d The difficult guest. Your cousin has been sleeping on your couch for three weeks.
 - Can I invite a few friends over tonight? | *I'd rather you didn't. | I'd rather you to not. | I'd rather you won't. :: Another person: past form.
@@ -983,7 +983,7 @@ f I {go always>always go} there on foot. :: Before the main verb.
 f Their new house is {very enormous>absolutely enormous}. :: Extreme adjective.
 s very: cold; tired; big; angry; hungry || absolutely: freezing; exhausted; enormous; furious; starving
 o I still haven't received your email. :: still before the negative.
-o He can hardly walk after yesterday's marathon. :: can + hardly + verb.
+o He can hardly walk after yesterday's marathon. = After yesterday's marathon he can hardly walk. :: can + hardly + verb.
 d Bad connection. You're having an online meeting from a mountain cabin.
 - Can you hear me? | *I can hardly hear anything. | I can't hardly hear anything. | I can hard hear nothing. :: hardly = almost not.
 - Is it cold up there? | *It's absolutely freezing! | It's very freezing! | It's a bit freezing cold absolutely! :: Extreme adjective.

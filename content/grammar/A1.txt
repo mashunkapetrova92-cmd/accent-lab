@@ -161,7 +161,7 @@ t ___ (it / be) Sunday today. The bank is closed. = It's ; It is :: It's + day. 
 t ___ (it / be) far from the hotel to the beach? = Is it :: In a question the verb goes first. ~~ В вопросе глагол идёт первым.
 f {Is>It's} very dark. Where is the light? :: It is always there in English. ~~ В английском it обязательно.
 f What day {it is>is it} today? :: Question: is + it. ~~ Вопрос: is + it.
-o It is very windy today. :: It is for weather. ~~ It is — о погоде.
+o It is very windy today. = Today it is very windy. :: It is for weather. ~~ It is — о погоде.
 o It is not late for coffee. :: It + is + not. ~~ It + is + not.
 o Is it warm in your city? :: The verb goes first. ~~ Глагол идёт первым.
 d A call from home. You're on vacation. Your mother calls. ~~ Звонок из дома. Вы в отпуске. Звонит мама.
@@ -246,7 +246,7 @@ t Two ___ (coffee), please! = coffees :: Two cups: coffees. ~~ Две чашки
 t There are ten ___ (box) in the car. = boxes :: -x: add -es. ~~ -x: добавляем -es.
 f I have two {baby>babies}. :: y → ies. ~~ y → ies.
 f These {mans>men} are from Brazil. :: man → men. ~~ man → men.
-o I have two brothers and one sister. :: two → -s; one → no -s. ~~ two → -s; one → без -s.
+o I have two brothers and one sister. = I have one sister and two brothers. :: two → -s; one → no -s. ~~ two → -s; one → без -s.
 o The children are in the park. :: Children is plural: are. ~~ Children — множественное число: are.
 s One ~~ Один: child; tooth; woman; knife || Two or more ~~ Два и больше: people; men; wives; feet; cities
 d The family photo. You show a friend your family photo. ~~ Семейное фото. Вы показываете подруге семейную фотографию.
@@ -446,7 +446,7 @@ t There ___ (not / be) a cloud in the sky. = isn't ; is not :: One: isn't. ~~ О
 f {It is>There is} a spider in the bathroom! :: Something new: there is. ~~ Что-то новое: there is.
 f There {is>are} many tourists here. :: many → are. ~~ many → are.
 o There is a letter for you. :: There is + one thing. ~~ There is + один предмет.
-o There are no eggs in the fridge. :: There are no + plural. ~~ There are no + множественное число.
+o There are no eggs in the fridge. = In the fridge there are no eggs. :: There are no + plural. ~~ There are no + множественное число.
 d Renting an apartment. You call the owner of an apartment. ~~ Снимаем квартиру. Вы звоните хозяину квартиры.
 - Hello! Yes, the apartment is free. | *Great. Is there a washing machine? | Great. There is a washing machine? | Great. Is it a washing machine? :: Question: Is there...? ~~ Вопрос: Is there...?
 - Yes, there is. It's in the bathroom. | *And how many rooms are there? | And how many rooms there are? | And how many rooms is there? :: are + there. ~~ are + there.
@@ -488,7 +488,7 @@ t ___ (you / have) a brother? = Do you have :: Do + you + have. ~~ Do + you + ha
 f Does he {has>have} children? :: After does: have. ~~ После does: have.
 f My friends {has>have} a boat. :: friends = they → have. ~~ friends — это they → have.
 o Do you have a room for two? :: Do + you + have. ~~ Do + you + have.
-o She has green eyes and dark hair. :: she → has. ~~ she → has.
+o She has green eyes and dark hair. = She has dark hair and green eyes. :: she → has. ~~ she → has.
 d A new pet. You're at an animal shelter. You want a dog. ~~ Новый питомец. Вы в приюте для животных и хотите собаку.
 - Hello! Do you have a big apartment? | *No, but I have a garden. | No, but I has a garden. | No, but at me is a garden. :: I → have. ~~ I → have.
 - Good. Do you have other animals? | *Yes. My daughter has a rabbit. | Yes. My daughter have a rabbit. | Yes. My daughter is a rabbit. :: she → has. ~~ she → has.
@@ -532,7 +532,7 @@ t He ___ (finish) work at six. = finishes :: -sh: add -es. ~~ -sh: добавл�
 f Tom {live>lives} with his parents. :: he → lives. ~~ he → lives.
 f We {eats>eat} dinner at home. :: we → eat. ~~ we → eat.
 o My sister works in a small shop. :: she → works. ~~ she → works.
-o They drink tea with milk. :: they → drink. ~~ they → drink.
+o They drink tea with milk. = They drink milk with tea. :: they → drink. ~~ they → drink.
 s I, you, we, they ~~ I, you, we, they: eat; go; study; have || he, she, it ~~ he, she, it: eats; goes; studies; has
 d A long flight. The woman next to you wants to talk. ~~ Долгий перелёт. Соседка хочет поговорить.
 - So, what's your job? | *I work in a school. | I works in a school. | I am work in a school. :: I → work. ~~ I → work.
@@ -569,7 +569,7 @@ t I ___ (not / like) cold weather. = don't like ; do not like :: I → don't. ~~
 t It ___ (not / rain) here in summer. = doesn't rain ; does not rain :: it → doesn't. ~~ it → doesn't.
 f She {don't>doesn't} understand me. :: she → doesn't. ~~ she → doesn't.
 f My dog doesn't {bites>bite}. :: After doesn't: no -s. ~~ После doesn't нет -s.
-o I don't drink coffee in the evening. :: don't + drink. ~~ don't + drink.
+o I don't drink coffee in the evening. = In the evening I don't drink coffee. :: don't + drink. ~~ don't + drink.
 o He doesn't want a new job. :: doesn't + want. ~~ doesn't + want.
 d Dinner at a friend's house. Your friend cooks dinner. You are a difficult guest. ~~ Ужин у подруги. Она приготовила ужин, а вы трудный гость.
 - Here you are! Chicken with rice. | *Oh, sorry! I don't eat meat. | Oh, sorry! I not eat meat. | Oh, sorry! I'm not eat meat. :: I → don't + eat. ~~ I → don't + eat.
@@ -693,8 +693,8 @@ t My boss ___ (always / be) busy. = is always ; 's always :: be first, then alwa
 t She ___ (sometimes / walk) to work. = sometimes walks :: sometimes + verb with -s. ~~ sometimes + глагол с -s.
 f He {goes never>never goes} to the dentist. :: never + verb. ~~ never + глагол.
 f I {don't never>never} watch TV. :: One negative is enough. ~~ Хватает одного отрицания.
-o I usually have lunch at one. :: usually + verb. ~~ usually + глагол.
-o Trains are often late in winter. :: are + often. ~~ are + often.
+o I usually have lunch at one. = Usually I have lunch at one. :: usually + verb. ~~ usually + глагол.
+o Trains are often late in winter. = In winter trains are often late. = Trains in winter are often late. = Often trains are late in winter. :: are + often. ~~ are + often.
 d At the doctor's. The doctor asks about your habits. ~~ У врача. Врач расспрашивает о ваших привычках.
 - How often do you exercise? | *I sometimes run. | I run sometimes never. | I am sometimes run. :: sometimes + verb. ~~ sometimes + глагол.
 - Hmm. And what time do you go to bed? | *I usually go to bed at two. | I go usually to bed at two. | I'm usually go to bed at two. :: usually + verb. ~~ usually + глагол.
@@ -738,7 +738,7 @@ t We're in the kitchen. Come and sit with ___ (we). = us :: with + us. ~~ with +
 t My parents live far away. I miss ___ (they). = them :: After the verb: them. ~~ После глагола: them.
 f I see {she>her} every morning. :: After the verb: her. ~~ После глагола: her.
 f {Me>I} like your hat. :: Before the verb: I. ~~ До глагола: I.
-o Please call me in the evening. :: call + me. ~~ call + me.
+o Please call me in the evening. = Call me in the evening please. = In the evening please call me. :: call + me. ~~ call + me.
 o He always sits next to us. :: next to + us. ~~ next to + us.
 s Before the verb ~~ До глагола: I; he; we; they || After the verb ~~ После глагола: me; him; us; them
 d A love story. Your friend is in love and asks for help. ~~ История любви. Ваш друг влюбился и просит помощи.
@@ -785,7 +785,7 @@ t Why ___ (you / laugh)? = are you laughing :: are + you + laughing. ~~ are + yo
 f The children {playing>are playing} outside. :: You need are. ~~ Нужен are.
 f She's {siting>sitting} next to me. :: sit → sitting. ~~ sit → sitting.
 o What are you looking for? :: What + are + you + -ing. ~~ What + are + you + -ing.
-o My phone isn't working today. :: isn't + working. ~~ isn't + working.
+o My phone isn't working today. = Today my phone isn't working. :: isn't + working. ~~ isn't + working.
 d A video call. Your friend calls you. It's very loud. ~~ Видеозвонок. Вам звонит подруга. Вокруг очень шумно.
 - Hi! What are you doing? | *I'm cooking. What about you? | I cooking. What about you? | I'm cook. What about you? :: am + cooking. ~~ am + cooking.
 - I'm sitting in a café. What's that noise? | *My neighbors are having a party. | My neighbors having a party. | My neighbors is having a party. :: are + having. ~~ are + having.
@@ -863,7 +863,7 @@ f {To turn>Turn} off your phones, please. :: No "to". ~~ Без "to".
 f {Not>Don't} open the window. It's cold. :: don't + open. ~~ don't + open.
 f Let's {dancing>dance}! :: let's + verb. ~~ let's + глагол.
 o Don't forget your umbrella today. :: don't + forget. ~~ don't + forget.
-o Go straight and turn right. :: Two verbs, no "to". ~~ Два глагола, без "to".
+o Go straight and turn right. = Turn right and go straight. :: Two verbs, no "to". ~~ Два глагола, без "to".
 d The driving lesson. You're the teacher. Your student drives for the first time. ~~ Урок вождения. Вы инструктор, а ученик за рулём впервые.
 - OK, I'm ready! What do I do? | *Start the car, please. | To start the car, please. | Starts the car, please. :: Only the verb. ~~ Только глагол.
 - Great! Now I close my eyes and... | *No! Don't close your eyes! | No! Not close your eyes! | No! Doesn't close your eyes! :: don't + close. ~~ don't + close.
@@ -938,7 +938,7 @@ f He lives in {the London>London}. :: Cities: no article. ~~ Города без
 f {A sun>The sun} is very hot in July. :: There is only one sun. ~~ Солнце только одно.
 f I love {the music>music}. I can't live without it. :: In general: no article. ~~ Вообще: без артикля.
 o Where is the key to the car? :: We know which key and which car. ~~ Мы знаем, какой ключ и какая машина.
-o She has a son and a daughter. :: New information: a. ~~ Новая информация: a.
+o She has a son and a daughter. = She has a daughter and a son. :: New information: a. ~~ Новая информация: a.
 s the: sun; UK; moon; USA || no article ~~ без артикля: Japan; breakfast; Paris; Spanish
 d A noise in the night. You wake up your husband at three in the morning. ~~ Шум в ночи. Вы будите мужа в три часа ночи.
 - Mmm? What is it? | *There's a man in the garden! | There's man in the garden! | There's an man in the garden! :: New: a man. ~~ Новое: a man.
@@ -978,7 +978,7 @@ t I don't know ___ (some / any) people here. = any :: Negative: any. ~~ Отри
 t Can I have ___ (some / any) water, please? = some :: You ask for something: some. ~~ Вы о чём-то просите: some.
 f I need {a money>some money}. :: Money: can't count. ~~ Money не считаем.
 f There aren't {some>any} chairs. :: Negative: any. ~~ Отрицание: any.
-o There is some juice in the fridge. :: There is + some juice. ~~ There is + some juice.
+o There is some juice in the fridge. = In the fridge there is some juice. :: There is + some juice. ~~ There is + some juice.
 o Are there any good restaurants here? :: Question: any. ~~ Вопрос: any.
 s Can count ~~ Считаем: egg; dollar; tomato; bottle || Can't count ~~ Не считаем: money; water; bread; rice
 d The empty fridge. Friends are coming for dinner. You look in the fridge. ~~ Пустой холодильник. К ужину придут друзья. Вы заглядываете в холодильник.
@@ -1020,8 +1020,8 @@ t I never drink coffee ___ the evening. = in :: in the evening. ~~ in the evenin
 t I work ___ nine to six. = from :: from ... to ... ~~ from ... to ...
 f Let's meet {in>at} 5:30. :: Clock time: at. ~~ Время на часах: at.
 f What are you doing {on this evening>this evening}? :: this: no preposition. ~~ this: без предлога.
-o My son gets up at six every day. :: at six; every day. ~~ at six; every day.
-o The museum is closed on Mondays. :: Days: on. ~~ Дни: on.
+o My son gets up at six every day. = My son gets up every day at six. = Every day my son gets up at six. :: at six; every day. ~~ at six; every day.
+o The museum is closed on Mondays. = On Mondays the museum is closed. :: Days: on. ~~ Дни: on.
 s at: noon; 9:15; night || on: Sunday; June 1st; Friday night || in: March; 2030; spring
 d Two busy people. You try to find time for coffee with a friend. ~~ Два занятых человека. Вы с подругой пытаетесь найти время на кофе.
 - Are you free on Monday? | *No, I work on Mondays. What about Tuesday? | No, I work in Mondays. What about Tuesday? | No, I work at Mondays. What about Tuesday? :: Days: on. ~~ Дни: on.
@@ -1103,8 +1103,8 @@ t I'm eating ___ I'm hungry. = because :: The reason. ~~ Причина.
 t The shop is closed, ___ we can't buy bread. = so :: The result. ~~ Результат.
 f I love summer {so>because} it's warm. :: The reason: because. ~~ Причина: because.
 f Would you like tea {but>or} coffee? :: A choice: or. ~~ Выбор: or.
-o The soup is hot but very good. :: Something different: but. ~~ Противопоставление: but.
-o I can't sleep because it's too loud. :: Because + the reason. ~~ Because + причина.
+o The soup is hot but very good. = The soup is very good but hot. :: Something different: but. ~~ Противопоставление: but.
+o I can't sleep because it's too loud. = Because it's too loud I can't sleep. :: Because + the reason. ~~ Because + причина.
 d The excuse. It's Sunday. Your friend invites you to run in the park. ~~ Отговорка. Воскресенье. Друг зовёт вас на пробежку в парк.
 - Good morning! Let's run! | *I'd like to, but it's cold. | I'd like to, or it's cold. | I'd like to, because it's cold. :: Yes – no: but. ~~ Да – нет: but.
 - It isn't cold! It's 25 degrees! | *I can't run because my foot hurts. | I can't run so my foot hurts. | I can't run or my foot hurts. :: The reason. ~~ Причина.
@@ -1143,7 +1143,7 @@ t ___ (be) your parents angry? = Were :: they → were. ~~ they → were.
 t We ___ (not / be) hungry after lunch. = weren't ; were not :: we → weren't. ~~ we → weren't.
 f The rooms {was>were} small and dark. :: rooms = they → were. ~~ rooms — это they → were.
 f I {am>was} in Paris last summer. :: Last summer = the past. ~~ Last summer — это прошлое.
-o There was a lot of snow last year. :: There was + snow. ~~ There was + snow.
+o There was a lot of snow last year. = Last year there was a lot of snow. :: There was + snow. ~~ There was + snow.
 o How was your trip to Japan? :: How + was + your trip. ~~ How + was + your trip.
 d Monday morning. A colleague asks about your weekend. ~~ Утро понедельника. Коллега спрашивает о ваших выходных.
 - Hi! How was your weekend? | *It was great! I was at the sea. | It were great! I was at the sea. | It was great! I were at the sea. :: it → was; I → was. ~~ it → was; I → was.
@@ -1189,8 +1189,8 @@ t The baby ___ (cry) all night. = cried :: cry → cried. ~~ cry → cried.
 t They ___ (come) home very late yesterday. = came :: come → came. ~~ come → came.
 f Yesterday I {eat>ate} three pizzas. :: Yesterday: eat → ate. ~~ Yesterday: eat → ate.
 f He {tooked>took} a lot of photos. :: take → took. ~~ take → took.
-o We got a letter from the bank yesterday. :: get → got. ~~ get → got.
-o She said goodbye and closed the door. :: say → said; close → closed. ~~ say → said; close → closed.
+o We got a letter from the bank yesterday. = Yesterday we got a letter from the bank. = We got a letter yesterday from the bank. :: get → got. ~~ get → got.
+o She said goodbye and closed the door. = She closed the door and said goodbye. :: say → said; close → closed. ~~ say → said; close → closed.
 s Now ~~ Сейчас: go; buy; give; do; see || Past ~~ Прошлое: went; took; came; ate; had
 d A terrible day. You come home late. Your wife is waiting. ~~ Ужасный день. Вы поздно вернулись домой. Жена ждёт.
 - It's ten o'clock! What happened? | *I missed the bus. | I miss the bus. | I missd the bus. :: miss → missed. ~~ miss → missed.

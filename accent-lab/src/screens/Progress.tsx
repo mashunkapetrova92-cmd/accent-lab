@@ -37,7 +37,7 @@ export default function Progress() {
     const readAvg = st.reading.length ? Math.round(st.reading.reduce((a, r) => a + r.overall, 0) / st.reading.length) : null;
     // daily averages, last 30 days with data
     const days: Record<string, number[]> = {};
-    for (const p of prod) { const d = new Date(p.t); const k = `${d.getMonth() + 1}/${d.getDate()}`; (days[k] ||= []).push(p.score); }
+    for (const p of prod) { const d = new Date(p.t); const k = d.toLocaleDateString(LOCALE, { day: 'numeric', month: 'short' }); (days[k] ||= []).push(p.score); }
     const series = Object.entries(days).slice(-30).map(([k, v]) => ({ k, v: Math.round(v.reduce((a, b) => a + b, 0) / v.length) }));
     return { time, readIds, mastered, avg, full: full.length, texts, readAvg, attempts: st.reading.length, series };
   }, [st, nodes]);

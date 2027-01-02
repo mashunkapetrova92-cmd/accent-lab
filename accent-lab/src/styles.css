@@ -385,6 +385,7 @@ mark { background: none; color: inherit; }
 .rec.small svg { width: 26px; height: 26px; }
 .rec.small.on::before { inset: -5px; border-width: 2.5px; }
 .dock-next { min-width: 0; padding: 0 12px; }
+@media (max-width: 400px) { :root:lang(es) .dock-next { padding: 0 8px; } :root:lang(es) .dock-next svg { display: none; } }
 .para-dots { flex-wrap: nowrap; gap: 4px; overflow-x: auto; scrollbar-width: none; }
 .para-dots::-webkit-scrollbar { display: none; }
 .para-dots button { min-width: 28px; height: 28px; padding: 0 6px; font-size: 13px; flex: none; }
@@ -526,7 +527,10 @@ mark { background: none; color: inherit; }
 .g-table.c2 th, .g-table.c2 td { width: 50%; }
 .g-table.c3, .g-table.c4 { font-size: 15px; }
 .g-table.c3 th, .g-table.c3 td { padding: 8px 9px; }
-@media (max-width: 360px) { .g-table.c3 th, .g-table.c4 th { font-size: 13.5px; padding: 8px 6px; letter-spacing: -.01em; -webkit-hyphens: auto; hyphens: auto; } }
+/* a table wider than the screen is made tighter step by step (FitTable) */
+.g-table.f1 th, .g-table.f2 th, .g-table.f3 th { font-size: 13.5px; padding: 8px 6px; letter-spacing: -.01em; -webkit-hyphens: auto; hyphens: auto; }
+.g-table.f2, .g-table.f3 { font-size: 14px; } .g-table.f2 td, .g-table.f3 td { padding: 7px 6px; }
+.g-table.f3 { font-size: 13px; } .g-table.f3 th { font-size: 12.5px; padding: 7px 4px; letter-spacing: -.02em; overflow-wrap: anywhere; } .g-table.f3 td { padding: 7px 4px; }
 .g-fix { display: grid; gap: 4px; margin: 2px 0 12px; }
 .g-fix p { display: flex; gap: 8px; align-items: flex-start; font-size: 17px; line-height: 1.4; }
 .g-fix svg { flex: none; width: 19px; height: 19px; margin-top: 3px; }
@@ -851,3 +855,4 @@ html[lang="ru"] { --display: "Onest Variable", "Source Sans 3 Variable", system-
 .g-row b.lv-code { display: grid; font-size: 17px; }
 
 .lang-pick { position: relative; margin-bottom: 12px; } .lang-pick select { width: 100%; min-height: 52px; padding: 0 48px 0 18px; border: 2px solid var(--line-2); border-radius: 18px; background: var(--surface); color: var(--ink); font: inherit; font-size: 18px; font-weight: 700; appearance: none; -webkit-appearance: none; } .lang-pick svg { position: absolute; right: 16px; top: 50%; width: 22px; height: 22px; margin-top: -11px; pointer-events: none; color: var(--muted); transform: rotate(90deg); }
+@media (max-width: 345px) { :root:lang(es) .read-dock { padding-left: 6px; padding-right: 6px; } :root:lang(es) .dock-row { gap: 4px; } :root:lang(es) .dock-spd { padding: 0 7px; } :root:lang(es) .dock-next { padding: 0 2px; font-size: 14px; } }

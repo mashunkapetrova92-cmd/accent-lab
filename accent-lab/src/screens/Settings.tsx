@@ -14,7 +14,7 @@ import { ACCOUNTS_ON, deleteAccount, errorText, fmtDate, removeDevice, signOut, 
 import { LANG, LANGS, setLang, tr, trx, type Lang } from '../i18n';
 
 type Files = { files: [string, number][]; levels?: Record<string, string[]> };
-type Dl = { done: number; total: number; bytes: number; err?: string; group?: string };
+type Dl = { done: number; total: number; bytes: number; failed?: number; err?: string; group?: string };
 
 const ENGINES: { id: EnginePref; title: string; tag: string; text: string }[] = [
   { id: 'auto', title: tr('Automatic'), tag: tr('Recommended'), text: tr('Uses Azure when it is connected. Otherwise single words are checked on this device against the words they are confused with (“sheep” or “ship”), and sentences by the browser’s recognizer where it works well, or on this device.') },
@@ -120,7 +120,7 @@ export default function Settings() {
           <div className="seg small" role="group" aria-label={tr('Level to save')}>{LEVELS.map(L => <button key={L} aria-pressed={L === dlLevel} onClick={() => setDlLevel(L)}>{L}</button>)}</div>
           <button className="btn" onClick={() => download('texts')} disabled={!Object.keys(levelOf).length || (!!dl && !dl.err && dl.done < dl.total)}><Icon name="download" /> {trx('{0} texts{1}', dlLevel, files && Object.keys(levelOf).length ? ` · ${mb('texts')} MB` : '')}</button>
         </div>
-        {dl && (dl.err ? <div className="notice bad">{dl.err}</div> : <div><div className="bar"><i style={{ width: `${dl.total ? dl.done / dl.total * 100 : 0}%` }} /></div><div className="small muted" style={{ marginTop: 6 }}>{trx('{0} of {1} files{2}', dl.done, dl.total, dl.done >= dl.total ? ' ' + tr('— saved') : '')}</div></div>)}
+        {dl && (dl.err ? <div className="notice bad">{dl.err}</div> : <div><div className="bar"><i style={{ width: `${dl.total ? dl.done / dl.total * 100 : 0}%` }} /></div><div className="small muted" style={{ marginTop: 6 }}>{trx('{0} of {1} files{2}', dl.done, dl.total, dl.done >= dl.total && !dl.failed ? ' ' + tr('— saved') : '')}</div>{!!dl.failed && dl.done >= dl.total && <div className="notice bad" style={{ marginTop: 8 }}>{tr('Files not saved: {0}. Check your internet connection and the free space on your phone, then press the button again.', dl.failed)}</div>}</div>)}
       </div>
 
       <h2 className="section-title">{tr('Data')}</h2>

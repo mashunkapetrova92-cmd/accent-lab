@@ -4,7 +4,7 @@ import { ErrorBox, Loading, Sheet } from '../components/ui';
 import { LEVELS, LEVEL_NAME, type Level } from '../data/types';
 import { enterLesson, insideLesson, leaveLesson, useCourse, type Lesson, type Step } from '../lib/course';
 import { markStep, setCourseLevel, touch, useStore } from '../lib/store';
-import { back, go } from '../router';
+import { back, go, replace } from '../router';
 import { tr, trx } from '../i18n';
 import type { SectionId } from '../components/Section';
 import { TestFacts, TestStart } from './LevelTest';
@@ -146,7 +146,7 @@ export function StepBanner({ path }: { path: string }) {
     <div className="step-ok" role="status">
       <Icon name="check" />
       <span className="grow">{next ? tr('Step finished') : tr('Lesson {0} finished!', l.n)}</span>
-      <button onClick={() => { if (next) location.replace('#' + next.href); else { leaveLesson(); go('/home'); } window.scrollTo(0, 0); }}>{next ? tr('Next: {0}', next.name.toLowerCase()) : tr('Home')}<Icon name="next" /></button>
+      <button onClick={() => { if (next) replace(next.href); else { leaveLesson(); go('/home'); } window.scrollTo(0, 0); }}>{next ? tr('Next: {0}', next.name.toLowerCase()) : tr('Home')}<Icon name="next" /></button>
     </div>
   );
 }

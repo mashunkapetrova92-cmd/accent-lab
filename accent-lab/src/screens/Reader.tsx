@@ -172,7 +172,7 @@ function ReaderInner({ story }: { story: Story }) {
 
   const done = Object.keys(best).length;
   const textScore = done === nP ? Math.round(story.paragraphs.reduce((a, p, k) => a + best[k] * p.sents.reduce((n, x) => n + x.toks.length, 0), 0) / toks.length) : null;
-  const recorded = !!result;
+  const recorded = !!result, checking = rec.state === 'analyzing'; // leaving now would lose the recording
   const startRec = () => { stopAudio(); setCur(-1); if (result) setResults(o => { const n = { ...o }; delete n[pi]; return n; }); rec.start(text, keys, 'passage'); };
   const last = pi === nP - 1;
 
@@ -186,10 +186,10 @@ function ReaderInner({ story }: { story: Story }) {
 
       <div className="para-dots" role="group" aria-label={tr('Paragraphs')}>
         {story.paragraphs.map((_, k) => (
-          <button key={k} aria-current={k === pi ? 'step' : undefined} aria-label={tr('Paragraph {0}{1}', k + 1, best[k] !== undefined ? tr(', best score {0}', best[k]) : '')} onClick={() => setPi(k)}
+          <button key={k} disabled={checking} aria-current={k === pi ? 'step' : undefined} aria-label={tr('Paragraph {0}{1}', k + 1, best[k] !== undefined ? tr(', best score {0}', best[k]) : '')} onClick={() => setPi(k)}
             className={best[k] === undefined ? '' : best[k] >= 90 ? 'good' : best[k] >= 70 ? 'warn' : 'bad'}>{k + 1}</button>
         ))}
-        <button aria-current={pi === nP ? 'step' : undefined} aria-label={tr('Summary')} onClick={() => setPi(nP)} className="sum"><Icon name="check" /></button>
+        <button disabled={checking} aria-current={pi === nP ? 'step' : undefined} aria-label={tr('Summary')} onClick={() => setPi(nP)} className="sum"><Icon name="check" /></button>
       </div>
 
       {para ? (<>
@@ -229,11 +229,11 @@ function ReaderInner({ story }: { story: Story }) {
           <RecordButton part="status" mode="passage" rec={rec} onStart={startRec}
             labelIdle={result ? tr('Saved · score {0}. Details below the text', result.r.overall) : playing ? tr('Listening to the model…') : tr('Listen first, then tap the mic and read')} />
           <div className="row dock-row">
-            <button className="icon-btn" disabled={pi === 0} onClick={() => setPi(pi - 1)} aria-label={tr('Previous paragraph')}><Icon name="back" /></button>
+            <button className="icon-btn" disabled={pi === 0 || checking} onClick={() => setPi(pi - 1)} aria-label={tr('Previous paragraph')}><Icon name="back" /></button>
             <button className="dock-play" onClick={toggle} aria-label={playing ? tr('Pause') : tr('Play the model')}><Icon name={playing ? 'pause' : 'play'} /></button>
             <button className="dock-spd" disabled={!story.slowAudio} onClick={switchSpeed} aria-label={slow ? tr('Switch to natural speed') : tr('Switch to the slow recording')}>{slow ? tr('Slow') : '1×'}</button>
             <RecordButton part="button" mode="passage" rec={rec} onStart={startRec} />
-            <button className={`btn grow dock-next${recorded ? ' primary' : ''}`} onClick={() => setPi(pi + 1)} aria-label={last ? tr('Finish the text') : tr('Next paragraph')}>{last ? tr('Finish') : tr('Next')} <Icon name="next" /></button>
+            <button className={`btn grow dock-next${recorded ? ' primary' : ''}`} disabled={checking} onClick={() => setPi(pi + 1)} aria-label={last ? tr('Finish the text') : tr('Next paragraph')}>{last ? tr('Finish') : tr('Next')} <Icon name="next" /></button>
           </div>
         </div>
       </>) : (

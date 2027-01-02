@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Icon from '../../components/Icon';
 import { Sheet } from '../../components/ui';
 import { shuffle } from '../../lib/text';
@@ -8,6 +8,25 @@ import { tr, trx } from '../../i18n';
 /** text with *highlighted* parts */
 export function Rich({ t }: { t: string }) {
   return <>{t.split('*').map((s, i) => i % 2 ? <b key={i} className="g-hl">{s}</b> : <Fragment key={i}>{s}</Fragment>)}</>;
+}
+
+/** places where a long Russian heading may break, with a hyphen (Safari does not find them itself) */
+const V = '[аеёиоуыэюя]', C = '[бвгджзклмнпрстфхцчшщ]';
+const BREAK = new RegExp(`(${V}ль|${V}${C}|${V})(?=${C}${V}.)`, 'gi');
+const soft = (s: string) => s.replace(/[а-яё]{9,}/gi, w => w.replace(BREAK, (m, _a, at: number) => at > 0 ? m + '\u00ad' : m));
+
+/** a table that always fits the width of the screen: long headings (Russian ones above all) get smaller and may break */
+function FitTable({ cols, children }: { cols: number; children: ReactNode }) {
+  const box = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const fit = () => {
+      const b = box.current, t = b?.querySelector('table'); if (!b || !t) return;
+      for (const f of ['', ' f1', ' f2', ' f3']) { t.className = `g-table c${cols}${f}`; if (t.offsetWidth <= b.clientWidth) break; }
+    };
+    fit(); document.fonts?.ready.then(fit);
+    window.addEventListener('resize', fit); return () => window.removeEventListener('resize', fit);
+  }, [cols, children]);
+  return <div className="g-table-wrap" ref={box}><table className={`g-table c${cols}`}>{children}</table></div>;
 }
 
 export function RuleBlocks({ blocks }: { blocks: Block[] }) {
@@ -24,10 +43,10 @@ export function RuleBlocks({ blocks }: { blocks: Block[] }) {
         );
         const cols = b.r[0].length;
         return (
-          <div key={i} className="g-table-wrap"><table className={`g-table c${cols}`}>
-            <thead><tr>{b.r[0].map((c, j) => <th key={j}><Rich t={c} /></th>)}</tr></thead>
+          <FitTable key={i} cols={cols}>
+            <thead><tr>{b.r[0].map((c, j) => <th key={j}><Rich t={soft(c)} /></th>)}</tr></thead>
             {b.r.length > 1 && <tbody>{b.r.slice(1).map((r, k) => <tr key={k}>{r.map((c, j) => <td key={j}><Rich t={c} /></td>)}</tr>)}</tbody>}
-          </table></div>
+          </FitTable>
         );
       })}
     </>
@@ -127,7 +146,7 @@ function TypeEx({ x, done }: { x: Extract<Exercise, { k: 't' }>; done: Done }) {
     if (!v.trim() || ok !== null) return;
     const r = isTyped(v, x.a); setOk(r);
     (document.activeElement as HTMLElement | null)?.blur();
-    done(r, <><p className="g-answer">{fill(noHint(x.q), x.a[0])}</p>{!r && <p>{trx('You wrote: {0}', <s>{v.trim()}</s>)}</p>}{x.a.length > 1 && <p className="small">{trx('Also possible: {0}', x.a.slice(1, 3).join(' / '))}</p>}<p>{x.w}</p></>);
+    done(r, <><p className="g-answer">{fill(x.s ?? noHint(x.q), x.a[0])}</p>{!r && <p>{trx('You wrote: {0}', <s>{v.trim()}</s>)}</p>}{x.a.length > 1 && <p className="small">{trx('Also possible: {0}', x.a.slice(1, 3).join(' / '))}</p>}<p>{x.w}</p></>);
   };
   return (
     <form onSubmit={e => { e.preventDefault(); check(); }}>

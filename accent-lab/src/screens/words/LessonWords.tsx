@@ -3,7 +3,7 @@ import Icon from '../../components/Icon';
 import { ErrorBox, Loading, PlayButton } from '../../components/ui';
 import type { Level } from '../../data/types';
 import { lessonKey, useCourse } from '../../lib/course';
-import { markStep, setKnown, setLearning, touch } from '../../lib/store';
+import { markStep, setKnown, setLearning, touch, waitWord } from '../../lib/store';
 import { meaning, type Entry } from '../../lib/vocab';
 import { back } from '../../router';
 import { Training } from './games';
@@ -38,8 +38,8 @@ export default function LessonWords({ level, n }: { level: string; n: string }) 
       </>}
       {train && <Training set={set} pool={pool || {}} onExit={exit} onFinish={m => {
         markStep(lessonKey(level as Level, Number(n)), 'w', 'done');
-        // right every time: known; with mistakes: goes to "My words" while there is room
-        for (const e of set) if (m[e.k]) { if (m[e.k].bad) setLearning(e.k, true); else setKnown(e.k, true); }
+        // right every time: known; with mistakes: goes to "My words", or waits for a place there
+        for (const e of set) if (m[e.k]) { if (m[e.k].bad) { if (!setLearning(e.k, true)) waitWord(e.k, true); } else setKnown(e.k, true); }
       }} />}
     </div>
   );

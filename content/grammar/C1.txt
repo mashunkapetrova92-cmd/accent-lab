@@ -74,8 +74,8 @@ t It's ___ (likely / opposite) that anyone will notice. = unlikely :: un + likel
 f The new law is due {coming>to come} into effect in March. :: due to + verb.
 f There {is bound be>is bound to be} a mistake somewhere. :: bound to + verb.
 f I was {about calling>about to call} you when you texted. :: about to + verb.
-o The minister is to resign following the scandal. :: Official news: be to.
-o If we are to finish on time, we need help. :: if + be to = in order to.
+o The minister is to resign following the scandal. = Following the scandal the minister is to resign. :: Official news: be to.
+o If we are to finish on time, we need help. = We need help if we are to finish on time. :: if + be to = in order to.
 d Breaking news. You're a TV reporter outside the city hall.
 - What's the latest? | *The mayor is about to make a statement. | The mayor is about making a statement. | The mayor is on about to make a statement. :: Any moment now.
 - Do we know what she'll say? | *She's widely expected to resign. | She's widely expected resigning. | She's wide expected that resign. :: be expected to.
@@ -237,8 +237,8 @@ t Had she not ___ (warn) me, I would have signed. = warned :: had + subject + no
 f {Hadn't I>Had I not} seen it myself, I wouldn't have believed it. :: No contraction in this inversion.
 f Should you {will need>need} a taxi, call reception. :: should + base verb.
 f Were it not {of>for} your help, we'd still be packing. :: Were it not for.
-o Had they listened to the experts, this would never have happened. :: = If they had listened.
-o Should you change your mind, let me know. :: = If you change.
+o Had they listened to the experts, this would never have happened. = This would never have happened had they listened to the experts. :: = If they had listened.
+o Should you change your mind, let me know. = Let me know should you change your mind. :: = If you change.
 d A formal letter. Your landlord wants to raise the rent. You're writing a very polite, very cold reply.
 - How should we begin? | *Had you informed us earlier, we would have understood. | Had you inform us earlier, we would have understood. | You had informed us earlier, we would have understood. :: Had + subject + participle.
 - Good. Now a small threat. | *Were you to raise the rent, we would have to leave. | Were you raise the rent, we would have to leave. | Would you to raise the rent, we would have to leave. :: Were + subject + to.
@@ -278,7 +278,7 @@ t All you have to do ___ (be) sign here. = is :: All you have to do is + verb.
 f It was the butler {which>who} did it. :: Person: who or that.
 f {That>What} I don't understand is why he left. :: What = the thing that.
 f What happened {was the car broke down that>was that the car broke down}. :: What happened was that...
-o What really surprised me was the price. :: What ... was.
+o What really surprised me was the price. = The price was what really surprised me. :: What ... was.
 o It was my grandmother who taught me to cook. :: It was + person + who.
 d Couples therapy. The therapist asks questions. You're honest. Maybe too honest.
 - So, what's the problem? | *What bothers me is the way he eats soup. | That bothers me is the way he eats soup. | What bothers me it's the way he eats soup, is. :: What ... is.
@@ -319,8 +319,8 @@ t Unless otherwise ___ (state), all prices include tax. = stated :: unless + par
 f {Being told>Having been told} the truth years ago, I already knew. :: "Years ago": earlier + passive.
 f On {arrive>arriving} at the hotel, we went straight to bed. :: on + -ing.
 f With prices {rise>rising} every month, people are worried. :: with + subject + -ing.
-o Having lost all his money, he moved back home. :: Finished first.
-o If used correctly, this tool will last for years. :: if + participle.
+o Having lost all his money, he moved back home. = He moved back home having lost all his money. :: Finished first.
+o If used correctly, this tool will last for years. = This tool will last for years if used correctly. :: if + participle.
 d The exam speech. You're the examiner. Your nervous assistant reads the rules back to you.
 - What do they do first? | *Having entered the room, they switch off their phones. | Having been entered the room, they switch off their phones. | Entered the room, they switch off their phones. :: Earlier + active.
 - What if someone is caught cheating? | *If caught, they must leave immediately. | If catching, they must leave immediately. | If they caught, must leave immediately. :: if + participle: passive.
@@ -361,7 +361,7 @@ t The oranges in this market are sweeter than ___ in the supermarket. = those ::
 f "Are you ready?" "I think {yes>so}." :: think so.
 f I didn't want to go, but I {had>had to}. :: had to (go).
 f These shoes are too small. Do you have bigger {one>ones}? :: Plural: ones.
-o You can borrow my car if you want to. :: Stop after "to".
+o You can borrow my car if you want to. = If you want to you can borrow my car. :: Stop after "to".
 o I do not know if she agrees but I suspect not. :: suspect not = suspect she doesn't.
 d On the phone with your mother. She has questions. You have short answers.
 - Are you eating properly? | *I'm trying to. | I'm trying. To. Eat it. | I'm trying to do. :: Stop after "to".
@@ -484,7 +484,7 @@ f I take {for granted that>it for granted that} you'll be there. :: take it for 
 f There's no use {to argue>arguing} with him. :: no use + -ing.
 f {It was>There was} an accident on the highway last night. :: Something new: there.
 o There is bound to be an easier way. :: there is + bound to be.
-o I find it impossible to concentrate in here. :: find it + adjective + to.
+o I find it impossible to concentrate in here. = In here I find it impossible to concentrate. :: find it + adjective + to.
 d Tech support. Your computer is on fire. Not really. But almost.
 - Hello, how may I help? | *There seems to be smoke coming out of my laptop. | It seems to be smoke coming out of my laptop there is. | There seems being smoke coming out of my laptop. :: there seems to be.
 - Have you tried restarting it? | *I find it hard to believe that will help. | I find hard to believe that will help. | I find it's hard to believe that will help it. :: find it + adjective + to.
@@ -513,7 +513,7 @@ Use *whether* (not if) as a *subject*, after *prepositions*, before *to*, and wi
 |*however* + adj|no matter how|
 + *Whoever* did this will pay for it.
 + *However hard* I try, I can't whistle.
-? You can invite ___ you like. | *whoever | who | anyone what :: = anyone (that) you like.
+? You can invite ___ you like. | *whoever | whatever | anyone what :: = anyone (that) you like.
 %
 c ___ surprised me was how calm he was. | *What | That | Which :: The thing that.
 c The question is ___ we can afford it. | *whether | if that | that whether :: Formal and safe after "is": whether.
@@ -645,7 +645,7 @@ t We need ___ better understanding of the problem. = a :: a + adjective + unders
 f She was elected {a mayor>mayor} in 2020. :: Unique role: no article.
 f He made it by {the hand>hand}. :: Fixed: by hand.
 f {The nature>Nature} can be cruel. :: In general: no article.
-o As manager I am responsible for everything. :: as + unique role: no article.
+o As manager I am responsible for everything. = I am responsible for everything as manager. :: as + unique role: no article.
 o They have a good knowledge of wine. :: a knowledge of.
 d At the art gallery. You know nothing about art, but your date is an expert.
 - Is that a Monet? | *Yes, and that's a Picasso next to it. | Yes, and that's Picasso next to it, a painting it. | Yes, and that's an Picasso next to it. :: A work by an artist: a.
@@ -728,8 +728,8 @@ t ___ (admit), it was partly my fault. = Admittedly :: I accept that.
 f {Hopeful>Hopefully}, the rain will stop soon. :: Comment adverb: -ly.
 f {Frank speaking>Frankly speaking}, I was bored. :: adverb + speaking.
 f She {foolish>foolishly} lent him her car. :: Judging her behavior.
-o Theoretically speaking anyone could become president. :: viewpoint + speaking.
-o Presumably they will let us know tomorrow. :: I think so, but I'm not sure.
+o Theoretically speaking anyone could become president. = Anyone could become president theoretically speaking. :: viewpoint + speaking.
+o Presumably they will let us know tomorrow. = They will presumably let us know tomorrow. = They will let us know tomorrow presumably. = Tomorrow presumably they will let us know. :: I think so, but I'm not sure.
 d The honest friend. She's shown you her new tattoo. It's a potato.
 - So, what do you think? | *Frankly, I'm a little confused. | Frank, I'm a little confused. | Frankness, I'm a little confused. :: How I'm speaking: frankly.
 - It's supposed to be a heart. | *Technically, it does have a similar shape. | Technical, it does have a similar shape. | In technically, it does have a similar shape. :: Viewpoint adverb.
@@ -772,8 +772,8 @@ t They agreed to talk on ___ that no journalists were present. (condition) = con
 f {Much I would like>Much as I would like} to help, I'm busy. :: much as + clause.
 f She took a map so as {to not>not to} get lost. :: so as not to.
 f He agreed, {albeit he was reluctant>albeit reluctantly}. :: albeit + adverb, not a clause.
-o Given that nobody was hurt, we were lucky. :: given that = considering.
-o Strange though it may seem, I enjoy ironing. :: adjective + though + clause.
+o Given that nobody was hurt, we were lucky. = We were lucky given that nobody was hurt. :: given that = considering.
+o Strange though it may seem, I enjoy ironing. = I enjoy ironing strange though it may seem. :: adjective + though + clause.
 d The peace talks. Two neighbors have been fighting over a tree for ten years. You're the mediator.
 - His tree is blocking my sun! | *Much as I sympathize, it was there first. | As much I sympathize, it was there first. | Despite I sympathize, it was there first. :: much as + clause.
 - I'll cut one branch. One. | *That's progress, albeit slow. | That's progress, albeit it is being slow it. | That's progress, although of slow. :: albeit + adjective.

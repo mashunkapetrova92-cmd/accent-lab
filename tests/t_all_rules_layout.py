@@ -1,9 +1,10 @@
+import wkfix
 import sys,json,re,glob
 from playwright.sync_api import sync_playwright
 U='http://localhost:8099/'; lang,W=sys.argv[1],int(sys.argv[2]); D='/home/claude/dist-next/data/'; errs=[]; bad=0
 T=[t['id'] for L in 'A1 A2 B1 B2 C1 C2'.split() for t in json.load(open(D+f'grammar/{L}.json'))]; S=[n['id'] for n in json.load(open(D+'sounds.json'))['nodes']]
 with sync_playwright() as pw:
-    b=pw.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']); c=b.new_context(viewport={'width':W,'height':740},service_workers='block'); c.add_init_script(f'sessionStorage.setItem("accentlab.started","1");localStorage.setItem("accentlab.lang","{lang}")')
+    b=(pw.webkit.launch() if __import__('os').environ.get('E')=='wk' else pw.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])); c=b.new_context(viewport={'width':W,'height':740},service_workers='block'); c.add_init_script(f'sessionStorage.setItem("accentlab.started","1");localStorage.setItem("accentlab.lang","{lang}")')
     p=c.new_page(); p.on('pageerror',lambda e:errs.append(str(e)))
     for r in ['grammar/'+t for t in T]+['sounds/'+s for s in S]+['teacher','admin','account','school','login']:
         p.goto(U+'#/'+r); p.wait_for_timeout(160)

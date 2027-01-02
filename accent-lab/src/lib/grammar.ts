@@ -14,7 +14,7 @@ export type Block =
 export interface Point { h: string; b: Block[]; q: Choice }
 export type Exercise =
   | ({ k: 'c' } & Choice)
-  | { k: 't'; q: string; a: string[]; w: string }
+  | { k: 't'; q: string; a: string[]; w: string; /** the sentence without the hint and the instruction */ s?: string }
   | { k: 'f'; a: string; b: string; c: string; z: string; w: string }
   | { k: 'o'; a: string[]; w: string }
   | { k: 's'; b: { h: string; i: string[] }[] };
@@ -32,8 +32,8 @@ function get<T>(f: string): Promise<T> {
   return cache.get(f) as Promise<T>;
 }
 
-/** an instruction at the end of a typing task */
-const HINT = / (Use|Choose|Add|Используйте|Выберите|Добавьте) [^.]*\.(?= |$)/g;
+/** an instruction at the end of a typing task (the file's own, English text) */
+const HINT = / (Use|Choose|Add) [^.]*\.(?= |$)/g;
 /** the finished sentence is shown without the hint in brackets and without the instruction */
 export const noHint = (q: string) => q.replace(/ \([^)]*\)/g, '').replace(HINT, '');
 /** the explanations in the interface language; sentences, options and exercises stay in English */
@@ -43,7 +43,7 @@ function localize(ts: Topic[], ru: Record<string, string>): Topic[] {
   return ts.map(t => ({
     ...t, t: r(t.t), k: r(t.k), g: r(t.g), i: r(t.i),
     p: t.p.map(p => ({ h: r(p.h), b: p.b.map(block), q: { ...p.q, w: r(p.q.w) } })),
-    x: t.x.map(x => x.k === 's' ? { ...x, b: x.b.map(b => ({ ...b, h: r(b.h) })) } : x.k === 't' ? { ...x, q: x.q.replace(/\([^)]*\)/, r).replace(HINT, m => ' ' + r(m.trim())), w: r(x.w) } : { ...x, w: r(x.w) }),
+    x: t.x.map(x => x.k === 's' ? { ...x, b: x.b.map(b => ({ ...b, h: r(b.h) })) } : x.k === 't' ? { ...x, s: noHint(x.q), q: x.q.replace(/\([^)]*\)/, r).replace(HINT, m => ' ' + r(m.trim())), w: r(x.w) } : { ...x, w: r(x.w) }),
     d: { t: r(t.d.t), s: r(t.d.s), l: t.d.l.map(l => ({ ...l, w: r(l.w) })) },
   }));
 }
